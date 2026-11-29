@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T08:53:37.281480+00:00",
+ "checked_at": "2026-11-29T08:42:00.389222+00:00",
  "sources": {
   "google-blog": {
    "top": "New filtering and reporting capabilities in the Search Analytics API",
@@ -92,9 +92,8 @@
    "ts": "2026-11-25T09:48:02.734101+00:00"
   },
   "schema-org": {
-   "hash": "c28ae2197ecacc4469ac00319b179a7f",
-   "ts": "2026-11-20T08:30:05.264715+00:00",
-   "unstable_streak": 0
+   "hash": "77148a1e8e96b49506a4883169899e89",
+   "ts": "2026-11-29T08:41:44.438139+00:00"
   },
   "crux": {
    "hash": "837a78edf4e6a064f862d87c37f69c5d",
@@ -113,12 +112,12 @@
    "ts": "2026-10-11T08:35:05.849665+00:00"
   },
   "statcounter-search": {
-   "hash": "88b0d5d2c1ba52644b22eb9815a7cb6e",
-   "ts": "2026-11-27T09:39:12.197792+00:00"
+   "hash": "b1258db6cbe5d95f56303c855aa38392",
+   "ts": "2026-11-29T08:41:55.988396+00:00"
   },
   "statcounter-ai": {
-   "hash": "6a958683f251e979036e732452bb3ac1",
-   "ts": "2026-11-27T09:39:12.606620+00:00"
+   "hash": "e63db3ae67cea913ed8e32b56af28faf",
+   "ts": "2026-11-29T08:41:56.446324+00:00"
   },
   "semrush-sensor": {
    "hash": "713659c081a51d4ab53b228564d0da4a",
