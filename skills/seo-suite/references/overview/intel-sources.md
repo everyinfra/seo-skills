@@ -22,7 +22,7 @@
 | 12 | [CrUX 发布说明](https://developer.chrome.com/docs/crux/release-notes)注册 `crux`(BigQuery 数据集每月第二个周二更新,页面原文) | 官方 | 月 | hash | CWV 口径 → cwv-playbook |
 | 13 | [Cloudflare Radar · AI Insights](https://radar.cloudflare.com/ai-insights) | 第三方(平台数据) | 周 | API / 页面 | AI bot 流量趋势 → 日志分析;脚本直接请求返回 403,用浏览器或官方 API |
 | 14–15 | [StatCounter 搜索引擎份额](https://gs.statcounter.com/search-engine-market-share)注册 `statcounter-search`、[AI chatbot 份额](https://gs.statcounter.com/ai-chatbot-market-share)注册 `statcounter-ai` | 第三方 | 日 | 页面 hash | 份额数字 → 各市场门户 |
-| 16–18 | [Yandex Webmaster 新功能](https://yandex.com/support/webmaster/ru/new-features)注册 `yandex-wm`(访问时跳转到英文帮助首页)、[Naver Search Advisor](https://searchadvisor.naver.com/)注册 `naver-wm`、[百度搜索资源平台](https://ziyuan.baidu.com/)注册 `baidu-ziyuan` | 官方 | 月 | hash | 三个引擎的生态 → 对应市场 |
+| 16–18 | [Yandex Webmaster 新功能](https://yandex.ru/support/webmaster/ru/service/about.md)注册 `yandex-wm`(2026-11-30 起改盯这页的 Markdown 版;旧地址 `yandex.com/.../new-features` 只跳到帮助首页,哈希变化全是页面框架噪声)、[Naver Search Advisor](https://searchadvisor.naver.com/)注册 `naver-wm`、[百度搜索资源平台](https://ziyuan.baidu.com/)注册 `baidu-ziyuan` | 官方 | 月 | hash | 三个引擎的生态 → 对应市场 |
 | 19 | StatCounter 国家页 × 5(RU / KR / CN / JP / US) | 第三方 | 周 | 抓取 | 市场门户数字 |
 | 20 | [robots.txt 标准 RFC 9309](https://www.rfc-editor.org/rfc/rfc9309) | 官方(IETF) | 年 | 手工 | 爬虫政策底层 |
 | 21 | [Search 文档更新 RSS](https://developers.google.com/search/updates/search_docs_updates.rss)注册 `google-docs-rss`(与第 2 行同源,逐条给标题,比整页 hash 少误报) | 官方 | 周 | RSS | 同第 2 行 |

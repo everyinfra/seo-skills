@@ -15,6 +15,7 @@
 - **规范**:[AI Catalog](https://github.com/Agent-Card/ai-catalog)(Linux Foundation 维护的工作仓)定义目录格式;[ARD v0.91](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md)(Proposal,2026-08-26,Apache 2.0)加检索与联邦。ARD 由 Google 于 2026-06-17 [宣布](https://developers.googleblog.com/announcing-the-agentic-resource-discovery-specification/),Microsoft、Hugging Face、GoDaddy 等参与;ARD 不是 LF 项目,LF 托管的是 AI Catalog。
 - **规则**:路径已分叉:AI Catalog 用 `/.well-known/ai-catalog.json` + `rel="ai-catalog"`;ARD v0.91 用 `/.well-known/ard.json` + `rel="ard"`,读旧路径只是可选兼容。目录 = `specVersion` + `entries`。条目必填 `identifier`(`urn:air:<域名>:…`)、`type`(媒体类型,如 `application/mcp-server-card+json`、`application/a2a-agent-card+json`、`application/agent-skills+zip`)、`url`/`data` 二选一;ARD 另要求 `displayName`,建议 `representativeQueries` 2–5 条。两份规范都没有 `mediaType` 字段。ARD 另有 robots.txt `Agentmap:` 和 DNS `_entries._agents`/`_search._agents`。
 - **签名**:AI Catalog 的 Trust Manifest 用 JCS(RFC 8785)+ detached JWS,签名覆盖条目 identifier、type 和内容 digest;目录级签名没有授权签名者时不算真实性证明。ARD v0.91 不定义签名流程。
+- **identifier 语法统一(2026-11-24,核对 2026-11-30)**:ARD 合并 [ADR-0011](https://github.com/ards-project/ard-spec/commit/41c8712de45185e501b1828d0de90ba1e4514759)(状态 Proposed),改用 AI Catalog 的写法 `urn:air:<publisher>:<name>[:<kind>]`:冒号只分隔发布方域名、名称和可选的一个 kind;名称内部分层用 `/` 或 `.`。旧写法 `urn:air:acme.com:finance:assistant` 现在读作名称 `finance`、kind `assistant`,超过三段即无效,所以命名空间要改成 `urn:air:acme.com:finance/assistant`。比较按整串、区分大小写、含 kind;`urn:air:` 和域名用小写。AI Catalog 侧对应 ADR-0030(2026-11-18 合并,进 v0.9 候选版)。
 - **谁支持**:Hugging Face 在线目录与检索服务(实测只发 `ai-catalog.json`);Google Cloud Agent Registry 宣布将支持。两条路径发同一份文件(本套件口径)。
 
 ## 3. NLWeb(对话式站点问答)— vendor
@@ -22,6 +23,7 @@
 - **规范**:[nlweb-ai/NLWeb](https://github.com/nlweb-ai/NLWeb)(MIT;原 `microsoft/NLWeb`,现 301 到此)+ [REST API 文档](https://github.com/nlweb-ai/NLWeb/blob/main/docs/nlweb-rest-api.md)。
 - **规则**:端点 `/ask` 与 `/mcp`,参数相同。`query` 必填;可选 `site`、`prev`、`decontextualized_query`、`streaming`(默认 true)、`mode`(`list`/`summarize`/`generate`)。返回 JSON:`query_id` + 结果数组(`url`、`name`、`site`、`score`、`description`、`schema_object`)。MCP 核心方法叫 `ask`。旧版的 `answer`+`sources` 结构和 `ask_site` 工具名不是官方写法。
 - **发现**:`<link rel="nlweb">` 只是社区约定(官方仓未定义,IANA 未注册)。未找到 AI 引擎消费 `/ask` 的一手声明。
+- **同类:Cloudflare Search for Agents(vendor,2026-11-25,[博文](https://blog.cloudflare.com/search-for-agents/),核对 2026-11-30)**:Cloudflare 后台一个开关,替站点建 AI Search 索引,在本域 `/.well-known/search?q=` 提供站内检索,返回 Markdown 检索结果、不生成答案;也接受 `QUERY` 方法(RFC 10008),正文为纯文本或 JSON。发现方式是在每个 HTML 页 `<head>` 加 `agent:instructions`、`agent:endpoint`、`agent:method`、`agent:documentation` 四个 meta;开了 Markdown for Agents 时同样信息放在 YAML front matter。全部套餐可用,按 AI Search 计费;访问仍受站点的 bot 管理、AI Crawl Control 和 WAF 约束。这四个 meta 是 Cloudflare 自定的,没有标准组织背书;Cloudflare 称在自家文档站看到 agent 会发现并使用,没有给其他 AI 厂商的支持声明。审计时只记「有 / 没有」,不作为必做项。
 
 ## 4. OKF bundle(整库 Markdown 打包)— vendor
 

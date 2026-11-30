@@ -104,7 +104,9 @@
 来源:[Search Central 博文](https://developers.google.com/search/blog)、[帮助页](https://support.google.com/webmasters/answer/16984139)、[multimodal 博文 2026-09-24](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc)。
 
 - 先给一部分站点,**后对全球所有站点开放**([日期](facts.md#gsc-genai))。Search 报告含 AI Overviews 和 AI Mode;Discover 另有一份独立报告。
-- 默认只给**展示(impressions)**;维度:页面、国家、日期、设备;日期粒度含小时、天、周、月。帮助页只写了导出按钮(图表与表格),没写 API。**2026-10-21 在官方页面找不到 API 说明;自动化前先复核 Search Console API 更新记录。**
+- 默认只给**展示(impressions)**;维度:页面、国家、日期、设备;日期粒度含小时、天、周、月。帮助页只写了导出按钮(图表与表格),没写 API。**2026-10-21 在官方页面找不到 API 说明;自动化前先复核 Search Console API 更新记录。** 2026-11-30 复核:Search Analytics API 的 `type` 取值里仍没有生成式 AI 报告。
+- **2026-11-16 API 新增三项**([博文](https://developers.google.com/search/blog/2026/11/search-analytics-api-update)、[API 文档](https://developers.google.com/webmaster-tools/v1/searchanalytics/query),核对 2026-11-30):`brandedClassification` 品牌 / 非品牌分组和过滤(口径见 [kpi-definitions.md](../monitoring/kpi-definitions.md) 品牌一条);`type: webMultimodal`(Lens、Circle to Search、上传图片);`filterLists` 一次传多个国家或设备(同一维度不能同时出现在 `filters` 和 `filterLists`)。开局取数时,多市场站点用 `filterLists` 一次拉区域,不再逐国请求。
+- **点击数据(未公布,不改口径)**:行业媒体 2026-11-29 引匿名来源称,几周内会给这份报告加点击([SER](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html));「英国 CMA 要求 12-03 前提供」是从业者在社交媒体的说法,CMA 的 fair ranking 要求页上没核到这个日期。2026-11-30 帮助页仍只写展示。上线后先记首个有点击数据的日期,前后不做环比。
 - 同一站点在一次生成式 AI 结果里出现多个链接,图表按属性只算一次展示;按页面分组时按页面聚合。和经典结果的展示口径不同,**不要一比一对比**(本套件口径)。
 - **2026-09-24 起**,效果报告和这份报告都多了「Web: multimodal」搜索类型(Lens、Circle to Search、上传图片、Chrome 右键搜图)。官方没说明历史数据是否回填,所以 9 月前后做环比,先分别按「Web: text-based」和「Web: multimodal」导出再比(本套件口径)。
 - 已知记录:2026-08-13 至 08-17 有日志错误,生成式 AI 报告的展示偏低([数据异常记录](https://support.google.com/webmasters/answer/6211453))。
