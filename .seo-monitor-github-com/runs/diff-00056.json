@@ -1,0 +1,84 @@
+{
+ "generated": "2026-11-30T15:45:00",
+ "site": "https://github.com/everyinfra/seo-skills",
+ "market": null,
+ "curr_run": 56,
+ "prev_run": 43,
+ "baseline_run": 49,
+ "baseline_missing": false,
+ "baseline_kind_mismatch": false,
+ "alerts": [
+  {
+   "level": "info",
+   "code": "latency_spike",
+   "key": "/",
+   "message": "首页 时延 26ms→699ms(+2609%)",
+   "details": {
+    "prev_ms": 25.8,
+    "curr_ms": 698.9
+   },
+   "action": "CWV 分档核对;查最近部署",
+   "boundary": "human"
+  },
+  {
+   "level": "info",
+   "code": "main_content_change",
+   "key": "/",
+   "message": "首页 主内容字数 4621→2997(35%)",
+   "details": {
+    "prev": 4621,
+    "curr": 2997,
+    "pct": 35.1,
+    "threshold_pct": 30.0
+   },
+   "action": "核对内容体量骤变(误发布/被篡改/软 404 变薄/模板丢正文区);无意则回滚(draft PR)",
+   "boundary": "draft_pr"
+  }
+ ],
+ "healed": [],
+ "suppressed": [],
+ "inhibited": [],
+ "accepted": 0,
+ "slo": null,
+ "counts": {
+  "critical": 0,
+  "warn": 0,
+  "info": 2,
+  "low": 0
+ },
+ "persisted": {
+  "inserted": [
+   {
+    "level": "info",
+    "code": "latency_spike",
+    "key": "/",
+    "message": "首页 时延 26ms→699ms(+2609%)",
+    "details_row": {
+     "details": {
+      "prev_ms": 25.8,
+      "curr_ms": 698.9
+     },
+     "action": "CWV 分档核对;查最近部署",
+     "boundary": "human"
+    }
+   },
+   {
+    "level": "info",
+    "code": "main_content_change",
+    "key": "/",
+    "message": "首页 主内容字数 4621→2997(35%)",
+    "details_row": {
+     "details": {
+      "prev": 4621,
+      "curr": 2997,
+      "pct": 35.1,
+      "threshold_pct": 30.0
+     },
+     "action": "核对内容体量骤变(误发布/被篡改/软 404 变薄/模板丢正文区);无意则回滚(draft PR)",
+     "boundary": "draft_pr"
+    }
+   }
+  ],
+  "resolved": []
+ }
+}
