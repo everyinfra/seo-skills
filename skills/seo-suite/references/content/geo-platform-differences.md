@@ -26,6 +26,7 @@
 **近期官方变化**：
 - 2026-10-15，Google 宣布 AI Mode / AI Overviews 增加内联链接并更靠前；测试在回答顶部单列「一两个完成该任务的官方页面」；时效新闻轮播扩到更多国家和语言，并突出用户的 Preferred Sources（官方称使用人数年初至今增长 7 倍以上）；回答末尾相关文章改为带缩略图的链接；AI Mode 视频结果的创作者名可点到 Search profile（[Google 博客](https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/)）。
 - 2026-10 中旬，Bing Webmaster Tools 的 AI Performance 报告新增 Topics Portfolio（Beta），按主题聚合 grounding queries（[Bing 博客](https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/)）。
+- 2026-11-24，Google 发文档[《Attribution and factuality in Search generative AI features》](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality)（核对 2026-11-30），说明 AI Overviews / AI Mode 怎么选链接：网页搜索的 AI Overviews 先看排好序的结果，把其中相关页面的摘要交给模型；模型还会跑相关搜索（query fan-out）取别的页；生成后对每条说法找支撑页并链接（官方叫 corroboration）；展示哪些链接、以什么形式（行内图标、来源卡、可展开轮播），按搜索排名的相关性和质量信号、版面和来源多样性综合决定。敏感的 YMYL 话题或缺乏可靠共识时可能不出 AI 回答。对站点的含义（本套件口径）：进 AI 回答的前提仍是先在相关查询里排得上，再是页面里有能直接支撑一句话的事实。同日的[生成式 AI 控制说明](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)区分训练和 grounding 两种用途，控制项见 [ai-crawler-policy.md](../technical/ai-crawler-policy.md)。
 
 ## 二、第三方观察（不外推为算法）
 

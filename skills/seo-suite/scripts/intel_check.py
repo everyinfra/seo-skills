@@ -40,7 +40,7 @@ SOURCES = {
         "modules": ["technical/schema-templates.md", "technical/schema-examples.md"]},
     "crux": {"url": "https://developer.chrome.com/docs/crux/release-notes/", "type": "hash",
         "modules": ["technical/cwv-playbook.md"]},
-    "yandex-wm": {"url": "https://yandex.com/support/webmaster/ru/new-features", "type": "hash",
+    "yandex-wm": {"url": "https://yandex.ru/support/webmaster/ru/service/about.md", "type": "hash",
         "modules": ["markets/ru.md"]},
     "naver-wm": {"url": "https://searchadvisor.naver.com/", "type": "hash",
         "modules": ["markets/ko.md", "technical/naver-searchadvisor.md"]},

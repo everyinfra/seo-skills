@@ -67,6 +67,10 @@ URL 归一化：scheme/host 小写、去默认端口 80/443、query 参数排序
 - **Review 定损时点**:Google 的官方建议是更新结束后**至少等满一周**再在 Search Console 里分析，并拿这一周与更新开始前一周比较（[核心更新说明](https://developers.google.com/search/updates/core-updates)）。本套件口径取 **10–14 天**，更稳;被冻结的变更解冻后按 [program-management](program-management.md) 的 PRD/ticket 排期执行,不抢跑;
 - **对领导层的话术**:"天气预报不是复盘"——day5≠day14。rollout 中与刚结束的读数只能当天气预报汇报("正在波动,窗口关闭后 10–14 天给定损");把中间读数当复盘交结论=宣布一个还没发生的因果。
 
+> [核对 2026-11-30] 续记(Dashboard 的 incidents.json 直接核对,美国太平洋时间):**2026 年 11 月核心更新** 2026-11-10 至 2026-11-24([事件页](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc))。**2026 年 12 月核心更新已预告、未开始**:2026-11-24 在 Dashboard 发预告([事件页](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)),只说 12 月推出,重点是理解和排序相关内容(包括更长、更复杂的问题),以及开了个性化的用户的个性化结果,适用全部地区和语言。这条记录没有结束时间,看起来像「进行中」;行业媒体称 Google 发言人确认尚未上线、上线当天另行公告([SER 2026-11-24](https://www.seroundtable.com/google-december-2026-core-update-42615.html))。归因窗口从「开始推出」那条更新算起,不从预告日算;时间线 JSON 里预告记 `status:"preannounced"`。
+>
+> **官方预告规则(2026-11-24 新页)**:[How to stay informed](https://developers.google.com/search/docs/ranking/stay-informed) 写明两类变化会提前通知:需要站点调整的政策、技术指南或资格变化;可能造成大范围排名波动的更新(如核心更新)。英国用户可能遇到明显排名变化时,按英国 CMA 的 [fair ranking 行为要求](https://www.gov.uk/find-digital-markets-measures/google-search-fair-ranking-conduct-requirement)提前通知。预告、开始和完成都发在 Dashboard,可订阅 `https://status.search.google.com/en/feed.atom`。评估流量:等 Dashboard 标完成,再加至少一周推出后的数据;对排名变化的意见走[反馈页](https://developers.google.com/search/docs/ranking/submit-feedback)。上面「10–14 天定损」是行业做法,官方下限是完成后至少一周。
+
 **归因流程([官方《Debugging drops》](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)核对 2026-10-21 + 行业实践)**:
 1. 先排除数据假象(GSC data anomalies 页;clicks-only 还是 clicks+impressions 同降);
 2. 下降形态:断崖全站→算法/spam/安全;逐年重复波形→季节性（官方做法:Performance 报告日期选最长范围（[保留期](../overview/facts.md#gsc-retention)），并用 Google Trends 对比查询需求）;单页/单模板→技术;缓慢下滑→内容相关性（后两条是本套件经验）;

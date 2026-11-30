@@ -151,6 +151,7 @@ Disallow: /
 5. **ai.txt 等非标准文件**：未见引擎公开承诺遵守（本套件口径）。有则无害，无则不扣分。
 6. **robots 与 llms.txt 矛盾**：llms.txt 列出的页对搜索类 bot 禁抓，等于白做（本套件口径）。
 7. **改完马上验收**：各家缓存时长不同（第一节第 6 条）。没等够时间就判「没生效」是误判。
+8. **日志里不认识的 Google UA 当成冒充**：Google 2026-11-23 补记了一批早就存在、量大的客户端（[爬虫文档更新记录](https://developers.google.com/crawling/docs/changelog)，核对 2026-11-30）。特殊用途爬虫加了 `Google-analytics-postbacks`、`Google-Calendar-Importer`、`GoogleDocs`、`Google-Edu`、`pageburst`、`PlayStore-Google`；用户触发抓取加了 `AppEngine-Google`、`Google-Apps-Script`、`Google-Cloud-Tasks`、`GoogleImageProxy`、`Google Web Preview`、`Chrome-Lighthouse`。`APIs-Google` 从特殊用途爬虫移到用户触发类：它的 webhook 推送来自用户触发类 IP 段，不看 robots.txt；文档里的 UA 补上了 `APIs-Google` 后漏掉的分号，写死旧串的日志规则要改。判断真假仍按 IP 段反查，不按 UA。2026-11-24 另有 [`Google-Extended` 单独说明页](https://developers.google.com/crawling/docs/google-extended)：官方称遵守方式没变，不影响搜索收录，也不是排名信号。2026-11-17 还发了[放行 `Google-Agent` 的技术指南](https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent)，想让 Google 的 agent 能访问时照它查 WAF 和 bot 规则。
 
 ## 五、探测方法（检查清单）
 
@@ -233,7 +234,7 @@ robots.txt 只有封和放两态。Cloudflare AI Crawl Control（原名 AI Audit
 
 ## 七、来源与已知偏差
 
-**官方来源**：第一节表格的「运营方」列和各节正文里的链接，全部 2026-10-18 打开核对。2026-11-05 补核：OpenAI 训练偏好公告、Cloudflare 2026-07-01 博客、2026-09-15 新闻稿与 Accountable 博客。2026-11-05 补核：Anthropic 爬虫帮助页（2026-10-30 新增训练偏好一节）、Google 共享训练控制博客（2026-10-30）、IETF 草案 draft-kelley-aipref-training-preference-signal-00、[Control what you share](https://developers.google.com/search/docs/crawling-indexing/control-what-you-share)（2026-10-21 更新，列出 Search generative AI control，与第二节第 3 条一致）。另读了 [Google 验证请求文档](https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests)、[Common Crawl FAQ](https://commoncrawl.org/faq)、OpenAI bots 更新 RSS（`/api/docs/bots/rss.xml`，当日没有条目）。2026-11-05 处理信源工单 #10 时读 Anthropic 爬虫帮助页，页首新增托管浏览器说明，链到 [Claude-Agent 说明](https://support.claude.com/en/articles/18234133)，补进第一节表格。2026-11-05 扩信源回放时在 Bing 搜索博客 feed 里发现微软 2026-10-30 训练与 grounding 偏好公告，打开原文核对后写进第二节。
+**官方来源**：第一节表格的「运营方」列和各节正文里的链接，全部 2026-10-18 打开核对。2026-11-05 补核：OpenAI 训练偏好公告、Cloudflare 2026-07-01 博客、2026-09-15 新闻稿与 Accountable 博客。2026-11-05 补核：Anthropic 爬虫帮助页（2026-10-30 新增训练偏好一节）、Google 共享训练控制博客（2026-10-30）、IETF 草案 draft-kelley-aipref-training-preference-signal-00、[Control what you share](https://developers.google.com/search/docs/crawling-indexing/control-what-you-share)（2026-10-21 更新，列出 Search generative AI control，与第二节第 3 条一致）。另读了 [Google 验证请求文档](https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests)、[Common Crawl FAQ](https://commoncrawl.org/faq)、OpenAI bots 更新 RSS（`/api/docs/bots/rss.xml`，当日没有条目）。2026-11-05 处理信源工单 #10 时读 Anthropic 爬虫帮助页，页首新增托管浏览器说明，链到 [Claude-Agent 说明](https://support.claude.com/en/articles/18234133)，补进第一节表格。2026-11-30 处理信源工单 #22 时读 [Google 爬虫文档更新记录](https://developers.google.com/crawling/docs/changelog) 2026-11-17、11-23、11-24 三条，写进第四节第 8 条；同日复读 OpenAI bots 页和 Anthropic 爬虫帮助页，内容与第一节一致。2026-11-05 扩信源回放时在 Bing 搜索博客 feed 里发现微软 2026-10-30 训练与 grounding 偏好公告，打开原文核对后写进第二节。
 
 **第三方**：StatCounter 搜索引擎份额（全平台月度 CSV，2026-01 至 2026-09）；[Mozilla Foundation 2024-02](https://www.mozillafoundation.org/en/research/library/generative-ai-training-data/common-crawl/)（Common Crawl 与生成式 AI 训练数据）。
 
