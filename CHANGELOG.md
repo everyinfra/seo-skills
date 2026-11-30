@@ -3,7 +3,7 @@
 以后内容或结构有变更时,提升版本号并增加一条带日期的记录。
 Future content or structure changes must bump the version and add a dated entry.
 
-## 未发版 / Unreleased
+## 0.48.3 - 2026-11-30
 
 - **信源工单 #22(2026-11-17 至 11-30 共 13 轮)写进参考资料**,每条都打开一手原文核对:
   Intel issue #22 (13 daily reports, 2026-11-17 to 11-30) folded into the references, each item checked against the primary source:
