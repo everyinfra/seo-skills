@@ -147,6 +147,7 @@ AI 检索补充:各 AI 平台怎么选本地商家，官方没有逐平台的说
 ## 五之二、Ask Maps:地图里的对话式答案(核对 2026-11-05)
 
 - **是什么**:Google 地图里的「Ask Maps」按钮,用 Gemini 模型回答复杂的地点问题(例如「现在哪能充电、不用排长队」「今晚哪有开灯的公共网球场」),给出定制地图、路线和来自贡献者的「insider tips」,能直接订位、存列表、分享。2026-03-12 先在美国和印度的 Android、iOS 推出,桌面版随后;官方说它分析 3 亿多个地点和 5 亿多贡献者的评价,并按用户在地图里搜索、保存过的地点做个性化([blog.google 2026-03-12](https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/))。
+- **2026-11-16 进入欧洲**:扩到欧洲 30 多个国家([blog.google](https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/),核对 2026-11-30;原文没列国家名单)。欧洲客户的本地项目同样把 Ask Maps 列为网格测不到的盲区。
 - **2026-08-06 扩展**:澳大利亚、巴西、加拿大、印度尼西亚、日本、墨西哥,外加 150 多个国家和地区的英语版;美国先上线代点外卖(合作方 Square、Toast,Uber Eats 随后,并和伙伴共建 UCP for Food)、酒店比价、活动发现,以及用对话提交地点修改(拍招牌识别新营业时间,用户确认后提交)([blog.google 2026-08-06](https://blog.google/products-and-platforms/products/maps/order-food-in-ask-maps/))。
 - **对本地 SEO 的含义**(本套件口径,官方没有说 Ask Maps 怎么选商家):
   1. 回答依赖评价正文、贡献者提示和商家资料属性里的细节(「安静」「有灯」「后面有停车位」)。资料属性填全、鼓励顾客在评价里写具体场景,比堆关键词有用。

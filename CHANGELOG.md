@@ -3,6 +3,21 @@
 以后内容或结构有变更时,提升版本号并增加一条带日期的记录。
 Future content or structure changes must bump the version and add a dated entry.
 
+## 未发版 / Unreleased
+
+- **信源工单 #22(2026-11-17 至 11-30 共 13 轮)写进参考资料**,每条都打开一手原文核对:
+  Intel issue #22 (13 daily reports, 2026-11-17 to 11-30) folded into the references, each item checked against the primary source:
+  - Search Console:Search Analytics API 2026-11-16 起支持 `brandedClassification`、`type: webMultimodal`、`filterLists`;`kpi-definitions.md` 的品牌口径改为合格属性用官方分类、正则只作兜底;生成式 AI 报告仍只有展示、仍无 API,点击数据的传闻标为未公布(`intake-checklists.md`)。
+    Search Console: the Search Analytics API now supports `brandedClassification`, `type: webMultimodal` and `filterLists`; the brand split in `kpi-definitions.md` uses the official classification for eligible properties and keeps the regex as a fallback; the generative AI report still has impressions only and no API.
+  - 算法更新时间线补 2026 年 11 月核心更新(11-10 至 11-24)和已预告未开始的 12 月核心更新,写进 Google 新的预告规则和「完成后至少再等一周」的评估窗口(`seo-drift-monitoring.md`)。
+    Update timeline adds the November 2026 core update and the pre-announced December 2026 core update, plus Google's new notice rules and the "complete plus at least a week" evaluation window.
+  - Google 文档:404 要不要修和 sitemap 三条旧规则(`http-status-codes.md`、`crawlability.md`);back button hijacking FAQ(`validation-guide.md`);AI Overviews / AI Mode 怎么选链接(`geo-platform-differences.md`);新补记的爬虫与用户触发抓取 UA、`APIs-Google` 改类(`ai-crawler-policy.md`)。
+    Google docs: when to fix 404s and three sitemap rules; the back button hijacking FAQ; how AI Overviews and AI Mode pick links; newly documented crawler and fetcher user agents.
+  - Agent 协议:ARD 改用 AI Catalog 的 `urn:air` 语法;Cloudflare Search for Agents(`agent-protocols.md`)。Ask Maps 进入欧洲(`local-grid-ranking.md`、`site-type-playbooks.md`)。CrUX 软导航补 FCP 和导航类型(`facts.md`、`cwv-playbook.md`)。证据库入 4 篇 arXiv 论文(`geo-evidence-bank.md` 第七节第 17–20 条)。
+    Agent protocols: ARD adopts AI Catalog's `urn:air` grammar; Cloudflare Search for Agents. Ask Maps reaches Europe. CrUX soft-navigation data adds FCP and navigation types. Four arXiv papers added to the evidence bank.
+  - `intel_check.py` 的 `yandex-wm` 改盯 Yandex Webmaster 更新记录的 Markdown 版;旧地址只跳到帮助首页,哈希变化都是噪声。
+    `intel_check.py` now watches the Markdown version of the Yandex Webmaster changelog; the old URL redirected to the help home page and only produced noise.
+
 ## 0.48.2 - 2026-11-23
 
 - **运营单轻检对生产站放慢、按需渲染页抽样**(`ops.py weekly`):
