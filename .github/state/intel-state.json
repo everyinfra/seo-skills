@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T08:42:00.389222+00:00",
+ "checked_at": "2026-11-30T09:49:19.785691+00:00",
  "sources": {
   "google-blog": {
    "top": "New filtering and reporting capabilities in the Search Analytics API",
@@ -36,8 +36,8 @@
    "ts": "2026-11-17T09:10:26.700669+00:00"
   },
   "status-dashboard": {
-   "hash": "69dd1cff06a2df955976f82438f4a7b4",
-   "ts": "2026-11-25T09:47:59.795339+00:00"
+   "hash": "a7f71b0dcaae466cf67c3def88469d96",
+   "ts": "2026-11-30T09:49:03.325246+00:00"
   },
   "lighthouse": {
    "top": "v13.6.0",
@@ -64,8 +64,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "9f6fb62752f960f9602035a4e77d88b4",
-   "ts": "2026-11-28T08:53:19.408512+00:00"
+   "hash": "4657be4404d0beb414e6e756a593634e",
+   "ts": "2026-11-30T09:49:04.443758+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -92,8 +92,8 @@
    "ts": "2026-11-25T09:48:02.734101+00:00"
   },
   "schema-org": {
-   "hash": "77148a1e8e96b49506a4883169899e89",
-   "ts": "2026-11-29T08:41:44.438139+00:00"
+   "hash": "c28ae2197ecacc4469ac00319b179a7f",
+   "ts": "2026-11-30T09:49:05.462572+00:00"
   },
   "crux": {
    "hash": "837a78edf4e6a064f862d87c37f69c5d",
@@ -112,23 +112,20 @@
    "ts": "2026-10-11T08:35:05.849665+00:00"
   },
   "statcounter-search": {
-   "hash": "b1258db6cbe5d95f56303c855aa38392",
-   "ts": "2026-11-29T08:41:55.988396+00:00"
+   "hash": "a44f8db2a5201ef4cbbbb1244e30da5e",
+   "ts": "2026-11-30T09:49:16.049712+00:00"
   },
   "statcounter-ai": {
-   "hash": "e63db3ae67cea913ed8e32b56af28faf",
-   "ts": "2026-11-29T08:41:56.446324+00:00"
+   "hash": "546924dbe45d19e73b057f0d329d6cf1",
+   "ts": "2026-11-30T09:49:16.424252+00:00"
   },
   "semrush-sensor": {
    "hash": "713659c081a51d4ab53b228564d0da4a",
    "ts": "2026-11-26T09:29:05.974851+00:00"
   },
   "seroundtable": {
-   "top": "Google On When To Fix 404 Errors & Updates 404 & Sitemaps Docs",
+   "top": "Google Search Hanukkah Menorah Is Live For 2026",
    "seen": [
-    "Google Business Profiles Now Lets You Add Facebook Messenger Number",
-    "Daily Search Forum Recap: November 16, 2026",
-    "Google Search Analytics API Adds Branded Queries, Multimodal & Country/Devices Filters",
     "Google November 2026 Core Update Ranking Flux - What We're Seeing",
     "Google AI Mode Drops Gemini Label & Rolls Out Gemini 4 Carbon To Pro Subs",
     "Google AI Overviews With Unfaded Citation Block",
@@ -175,9 +172,12 @@
     "Daily Search Forum Recap: November 27, 2026",
     "Search News Buzz Video Recap: Google November Core Update, December Core Preannounced, Search Ranking Hub, Google StarSearch & Search Ad News",
     "Bing AI Mode Ads Blending More With Organic Results",
-    "Google AI Mode Image Results Ask A Follow Up Button"
+    "Google AI Mode Image Results Ask A Follow Up Button",
+    "Google Search Hanukkah Menorah Is Live For 2026",
+    "Click Data Coming To Google Search Console Generative Al Report",
+    "Google Search Ranking Volatility - The Calm Before The Storm"
    ],
-   "ts": "2026-11-28T08:53:35.336835+00:00"
+   "ts": "2026-11-30T09:49:18.053565+00:00"
   },
   "google-docs-rss": {
    "top": "Added an FAQ to the back button hijacking spam policy",
@@ -295,7 +295,7 @@
    "ts": "2026-11-06T07:54:01.662474+00:00"
   },
   "arxiv-geo": {
-   "top": "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
+   "top": "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
    "seen": [
     "IntentGEO: Intent-aware Generative Engine Optimization for Recommendation",
     "Characterizing Adversarial GEO via Implicit Brand Injection",
@@ -304,9 +304,11 @@
     "Toolflation: Seller Agents Distort Tool Markets Through Spontaneous Generative Engine Optimization",
     "Security of Deep Research Agents: Attack Surface, Defenses, Benchmarks, and Agenda Seeding against Research Planning",
     "GEOHunter: Mapping a Generative Engine Optimization Network in the Wild",
-    "Welfare-Enhancing Mechanism Design for Agent Ecosystems"
+    "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
+    "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+    "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure"
    ],
-   "ts": "2026-11-26T09:29:09.374358+00:00"
+   "ts": "2026-11-30T09:49:19.784998+00:00"
   }
  }
 }
