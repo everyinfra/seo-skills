@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-11-30T09:49:19.785691+00:00",
+ "checked_at": "2026-12-01T17:21:18.468438+00:00",
  "sources": {
   "google-blog": {
-   "top": "New filtering and reporting capabilities in the Search Analytics API",
+   "top": "How to be heard within the AI search conversation",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -12,16 +12,18 @@
     "Supporting a shared AI training control for websites",
     "Search Central Live in Zurich is back!",
     "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
-    "New filtering and reporting capabilities in the Search Analytics API"
+    "New filtering and reporting capabilities in the Search Analytics API",
+    "How to be heard within the AI search conversation",
+    "Deeper insights into your Search generative AI and property group performance in Search Console"
    ],
-   "ts": "2026-11-17T09:10:25.483795+00:00"
+   "ts": "2026-12-01T17:20:55.853787+00:00"
   },
   "google-updates": {
-   "hash": "26a2901d829749439a6841cca3c68530",
-   "ts": "2026-11-28T08:53:17.482013+00:00"
+   "hash": "98d387bcce91f27a937fad3cc342d2d5",
+   "ts": "2026-12-01T17:20:56.380308+00:00"
   },
   "gsc-announce": {
-   "top": "New filtering and reporting capabilities in the Search Analytics API",
+   "top": "How to be heard within the AI search conversation",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -31,9 +33,11 @@
     "Supporting a shared AI training control for websites",
     "Search Central Live in Zurich is back!",
     "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
-    "New filtering and reporting capabilities in the Search Analytics API"
+    "New filtering and reporting capabilities in the Search Analytics API",
+    "How to be heard within the AI search conversation",
+    "Deeper insights into your Search generative AI and property group performance in Search Console"
    ],
-   "ts": "2026-11-17T09:10:26.700669+00:00"
+   "ts": "2026-12-01T17:20:56.929926+00:00"
   },
   "status-dashboard": {
    "hash": "a7f71b0dcaae466cf67c3def88469d96",
@@ -64,8 +68,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "4657be4404d0beb414e6e756a593634e",
-   "ts": "2026-11-30T09:49:04.443758+00:00"
+   "hash": "ba5cdb2eb9c6298021796d5e7b733c1f",
+   "ts": "2026-12-01T17:20:58.644363+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -88,8 +92,8 @@
    "ts": "2026-11-25T09:48:02.161269+00:00"
   },
   "anthropic-crawl": {
-   "hash": "776f64b4d0bcf5eac7656bf908d52a73",
-   "ts": "2026-11-25T09:48:02.734101+00:00"
+   "hash": "5f207e489a528d51e98dff35e084b53f",
+   "ts": "2026-12-01T17:20:59.765472+00:00"
   },
   "schema-org": {
    "hash": "c28ae2197ecacc4469ac00319b179a7f",
@@ -100,37 +104,32 @@
    "ts": "2026-11-17T09:10:30.278817+00:00"
   },
   "yandex-wm": {
-   "hash": "78ac7b1c3a375abcafefb941d84700f8",
-   "ts": "2026-11-28T08:53:23.557799+00:00"
+   "hash": "fdce22bdd04d7ca25e2111f1c76251a3",
+   "ts": "2026-12-01T17:21:02.383791+00:00"
   },
   "naver-wm": {
-   "hash": "ec6aff13a41afc14d166df13daa029ac",
-   "ts": "2026-11-27T09:39:06.482789+00:00"
+   "hash": "a158d7980e5f738d726d50138466e57e",
+   "ts": "2026-12-01T17:21:04.570200+00:00"
   },
   "baidu-ziyuan": {
-   "hash": "5b970db79a084daa5d7c5e7f41f4db61",
-   "ts": "2026-10-11T08:35:05.849665+00:00"
+   "hash": "c2c3c9a9a7b1a793b8e41b51083069c5",
+   "ts": "2026-12-01T17:21:09.621515+00:00"
   },
   "statcounter-search": {
-   "hash": "a44f8db2a5201ef4cbbbb1244e30da5e",
-   "ts": "2026-11-30T09:49:16.049712+00:00"
+   "hash": "877441b7881695fdc516636538224caf",
+   "ts": "2026-12-01T17:21:13.709342+00:00"
   },
   "statcounter-ai": {
-   "hash": "546924dbe45d19e73b057f0d329d6cf1",
-   "ts": "2026-11-30T09:49:16.424252+00:00"
+   "hash": "7abbbb88742c7900dad61c6d47abab1e",
+   "ts": "2026-12-01T17:21:14.041519+00:00"
   },
   "semrush-sensor": {
-   "hash": "713659c081a51d4ab53b228564d0da4a",
-   "ts": "2026-11-26T09:29:05.974851+00:00"
+   "hash": "26724ffb1db8ab6c02b58070e674abe4",
+   "ts": "2026-12-01T17:21:14.861206+00:00"
   },
   "seroundtable": {
-   "top": "Google Search Hanukkah Menorah Is Live For 2026",
+   "top": "Daily Search Forum Recap: December 1, 2026",
    "seen": [
-    "Google November 2026 Core Update Ranking Flux - What We're Seeing",
-    "Google AI Mode Drops Gemini Label & Rolls Out Gemini 4 Carbon To Pro Subs",
-    "Google AI Overviews With Unfaded Citation Block",
-    "Google Tag & Google Tag Manager Unification",
-    "Daily Search Forum Recap: November 17, 2026",
     "FBI: SEO Poisoning Led To $28 Million In Ransomware Payments",
     "Google: A Site Move Doesn't Improve A Site's Overall Quality",
     "Daily Search Forum Recap: November 18, 2026",
@@ -175,12 +174,17 @@
     "Google AI Mode Image Results Ask A Follow Up Button",
     "Google Search Hanukkah Menorah Is Live For 2026",
     "Click Data Coming To Google Search Console Generative Al Report",
-    "Google Search Ranking Volatility - The Calm Before The Storm"
+    "Google Search Ranking Volatility - The Calm Before The Storm",
+    "Daily Search Forum Recap: December 1, 2026",
+    "Google Search Console Generative Al Click, Query & Impression Share Data",
+    "Google Search Console Cross Property Dashboard For Web, Social & Video",
+    "Google Search Profiles Goes Global With Insights",
+    "Google Favorites Combines Preferred Sources & Follow Features"
    ],
-   "ts": "2026-11-30T09:49:18.053565+00:00"
+   "ts": "2026-12-01T17:21:16.220020+00:00"
   },
   "google-docs-rss": {
-   "top": "Added an FAQ to the back button hijacking spam policy",
+   "top": "Ported still-relevant guidance from 2005 blog posts",
    "seen": [
     "Updating the Indexing API quota page",
     "Added documentation on the UGC Fresh Data Program",
@@ -193,9 +197,13 @@
     "Added \"things to do\" query support to the aggregator and supplier units",
     "Added documentation on identifying traffic from Google Search",
     "Removed the Data Feed validation tool from the book actions documentation",
-    "Added an FAQ to the back button hijacking spam policy"
+    "Added an FAQ to the back button hijacking spam policy",
+    "Ported still-relevant guidance from 2005 blog posts",
+    "Expanded guidance on handling 404 errors",
+    "Added a ranking section to the Search Central documentation",
+    "Added documentation about generative AI controls and attribution"
    ],
-   "ts": "2026-11-24T10:53:51.809291+00:00"
+   "ts": "2026-12-01T17:21:15.483397+00:00"
   },
   "openai-bots-rss": {
    "hash": "f237661cad613ae8cbd3da9f508b2565",
