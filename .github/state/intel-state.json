@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T17:21:18.468438+00:00",
+ "checked_at": "2026-12-02T22:41:11.925762+00:00",
  "sources": {
   "google-blog": {
    "top": "How to be heard within the AI search conversation",
@@ -19,8 +19,8 @@
    "ts": "2026-12-01T17:20:55.853787+00:00"
   },
   "google-updates": {
-   "hash": "98d387bcce91f27a937fad3cc342d2d5",
-   "ts": "2026-12-01T17:20:56.380308+00:00"
+   "hash": "8da0622ae86553dc2d48675ba8043e72",
+   "ts": "2026-12-02T22:40:51.191620+00:00"
   },
   "gsc-announce": {
    "top": "How to be heard within the AI search conversation",
@@ -44,16 +44,17 @@
    "ts": "2026-11-30T09:49:03.325246+00:00"
   },
   "lighthouse": {
-   "top": "v13.6.0",
+   "top": "v13.7.0",
    "seen": [
     "Lantern Test Data",
     "v13.5.0",
     "v13.4.1",
     "v13.4.0",
     "v13.3.0",
-    "v13.6.0"
+    "v13.6.0",
+    "v13.7.0"
    ],
-   "ts": "2026-10-28T06:50:15.365076+00:00"
+   "ts": "2026-12-02T22:40:53.411715+00:00"
   },
   "bing-wm": {
    "top": "Introducing Topics Portfolio (Beta) in AI Performance",
@@ -68,8 +69,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "ba5cdb2eb9c6298021796d5e7b733c1f",
-   "ts": "2026-12-01T17:20:58.644363+00:00"
+   "hash": "7f183e2947c67c54e1931f14443954b5",
+   "ts": "2026-12-02T22:40:54.235428+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -92,8 +93,8 @@
    "ts": "2026-11-25T09:48:02.161269+00:00"
   },
   "anthropic-crawl": {
-   "hash": "5f207e489a528d51e98dff35e084b53f",
-   "ts": "2026-12-01T17:20:59.765472+00:00"
+   "hash": "4a9fe3c7c98a873c25410295b7a77cba",
+   "ts": "2026-12-02T22:40:55.257249+00:00"
   },
   "schema-org": {
    "hash": "c28ae2197ecacc4469ac00319b179a7f",
@@ -116,25 +117,20 @@
    "ts": "2026-12-01T17:21:09.621515+00:00"
   },
   "statcounter-search": {
-   "hash": "877441b7881695fdc516636538224caf",
-   "ts": "2026-12-01T17:21:13.709342+00:00"
+   "hash": "96449fec84cb1c0442ce92b1fad6c135",
+   "ts": "2026-12-02T22:41:07.309013+00:00"
   },
   "statcounter-ai": {
-   "hash": "7abbbb88742c7900dad61c6d47abab1e",
-   "ts": "2026-12-01T17:21:14.041519+00:00"
+   "hash": "bf0a7bfbee49db2535fb712c2f548d7e",
+   "ts": "2026-12-02T22:41:07.847233+00:00"
   },
   "semrush-sensor": {
    "hash": "26724ffb1db8ab6c02b58070e674abe4",
    "ts": "2026-12-01T17:21:14.861206+00:00"
   },
   "seroundtable": {
-   "top": "Daily Search Forum Recap: December 1, 2026",
+   "top": "Gemini 4 Powers Google Search Live",
    "seen": [
-    "FBI: SEO Poisoning Led To $28 Million In Ransomware Payments",
-    "Google: A Site Move Doesn't Improve A Site's Overall Quality",
-    "Daily Search Forum Recap: November 18, 2026",
-    "Google Ads Releases Several AI Max For Search For Travel Campaigns Help Docs",
-    "Google Ads New Commercial Exemptions To US Election Advertising Policy",
     "Microsoft Advertising Announces Biggest Upgrade To Bidding Models",
     "Google Ads PMax Setup Now With Channel Prioritization & Promo Mode",
     "Google Search Officially Rolls Out Collapsible Sidebar",
@@ -179,9 +175,14 @@
     "Google Search Console Generative Al Click, Query & Impression Share Data",
     "Google Search Console Cross Property Dashboard For Web, Social & Video",
     "Google Search Profiles Goes Global With Insights",
-    "Google Favorites Combines Preferred Sources & Follow Features"
+    "Google Favorites Combines Preferred Sources & Follow Features",
+    "Gemini 4 Powers Google Search Live",
+    "Google Search Consolidated Some Of Its AI Documentation",
+    "Daily Search Forum Recap: December 2, 2026",
+    "23 Years Covering The Search Industry",
+    "Google AI Overviews For Brands & Its Reputation Management Concerns"
    ],
-   "ts": "2026-12-01T17:21:16.220020+00:00"
+   "ts": "2026-12-02T22:41:09.567099+00:00"
   },
   "google-docs-rss": {
    "top": "Ported still-relevant guidance from 2005 blog posts",
@@ -303,7 +304,7 @@
    "ts": "2026-11-06T07:54:01.662474+00:00"
   },
   "arxiv-geo": {
-   "top": "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+   "top": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
    "seen": [
     "IntentGEO: Intent-aware Generative Engine Optimization for Recommendation",
     "Characterizing Adversarial GEO via Implicit Brand Injection",
@@ -314,9 +315,10 @@
     "GEOHunter: Mapping a Generative Engine Optimization Network in the Wild",
     "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
     "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
-    "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure"
+    "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization"
    ],
-   "ts": "2026-11-30T09:49:19.784998+00:00"
+   "ts": "2026-12-02T22:41:11.924968+00:00"
   }
  }
 }
