@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-11-22T07:58:12.077253+00:00",
+ "checked_at": "2026-12-04T01:58:22.578494+00:00",
  "sources": {
   "google-blog": {
-   "top": "New filtering and reporting capabilities in the Search Analytics API",
+   "top": "How to be heard within the AI search conversation",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -12,16 +12,18 @@
     "Supporting a shared AI training control for websites",
     "Search Central Live in Zurich is back!",
     "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
-    "New filtering and reporting capabilities in the Search Analytics API"
+    "New filtering and reporting capabilities in the Search Analytics API",
+    "How to be heard within the AI search conversation",
+    "Deeper insights into your Search generative AI and property group performance in Search Console"
    ],
-   "ts": "2026-11-17T09:10:25.483795+00:00"
+   "ts": "2026-12-01T17:20:55.853787+00:00"
   },
   "google-updates": {
-   "hash": "24fc20465b47a619fe7d2167a70960e8",
-   "ts": "2026-11-19T08:44:15.523555+00:00"
+   "hash": "b31424988af27b0ad5964d9db0f4a0a5",
+   "ts": "2026-12-04T01:58:06.008974+00:00"
   },
   "gsc-announce": {
-   "top": "New filtering and reporting capabilities in the Search Analytics API",
+   "top": "How to be heard within the AI search conversation",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -31,25 +33,28 @@
     "Supporting a shared AI training control for websites",
     "Search Central Live in Zurich is back!",
     "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
-    "New filtering and reporting capabilities in the Search Analytics API"
+    "New filtering and reporting capabilities in the Search Analytics API",
+    "How to be heard within the AI search conversation",
+    "Deeper insights into your Search generative AI and property group performance in Search Console"
    ],
-   "ts": "2026-11-17T09:10:26.700669+00:00"
+   "ts": "2026-12-01T17:20:56.929926+00:00"
   },
   "status-dashboard": {
-   "hash": "4591d311d804228b6d47223db5708758",
-   "ts": "2026-11-17T09:10:27.262495+00:00"
+   "hash": "a7f71b0dcaae466cf67c3def88469d96",
+   "ts": "2026-11-30T09:49:03.325246+00:00"
   },
   "lighthouse": {
-   "top": "v13.6.0",
+   "top": "v13.7.0",
    "seen": [
     "Lantern Test Data",
     "v13.5.0",
     "v13.4.1",
     "v13.4.0",
     "v13.3.0",
-    "v13.6.0"
+    "v13.6.0",
+    "v13.7.0"
    ],
-   "ts": "2026-10-28T06:50:15.365076+00:00"
+   "ts": "2026-12-02T22:40:53.411715+00:00"
   },
   "bing-wm": {
    "top": "Introducing Topics Portfolio (Beta) in AI Performance",
@@ -64,11 +69,11 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "fad80f9dcba1221d9e4f55da7b5c0d50",
-   "ts": "2026-11-22T07:57:55.288858+00:00"
+   "hash": "f4f49d3f0f3e410cf7f5f6681d9fabc3",
+   "ts": "2026-12-04T01:58:08.475980+00:00"
   },
   "ard-spec": {
-   "top": "Merge pull request #111 from 91pavan/docs/observability-section",
+   "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
    "seen": [
     "Merge pull request #85 from thegovind/conformance-extension-media-types",
     "Merge pull request #86 from aaitor/add-nevermined-payment-example",
@@ -81,105 +86,106 @@
     "spec(cddl): allow empty buckets array in explore-facet-result (#34)",
     "Merge pull request #105 from ards-project/fix-skill-and-recognized-me\u2026",
     "Merge pull request #111 from 91pavan/docs/observability-section",
-    "feat(spec): add informative observability guidance"
+    "feat(spec): add informative observability guidance",
+    "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
+    "spec: adopt AI Catalog's urn:air grammar (Appendix C, ADR-0011)"
    ],
-   "ts": "2026-10-26T06:07:48.821620+00:00"
+   "ts": "2026-11-25T09:48:02.161269+00:00"
   },
   "anthropic-crawl": {
-   "hash": "38f048619ad149829e43609026e91512",
-   "ts": "2026-11-20T08:30:04.929830+00:00"
+   "hash": "4a9fe3c7c98a873c25410295b7a77cba",
+   "ts": "2026-12-02T22:40:55.257249+00:00"
   },
   "schema-org": {
    "hash": "c28ae2197ecacc4469ac00319b179a7f",
-   "ts": "2026-11-20T08:30:05.264715+00:00",
-   "unstable_streak": 0
+   "ts": "2026-11-30T09:49:05.462572+00:00"
   },
   "crux": {
    "hash": "837a78edf4e6a064f862d87c37f69c5d",
    "ts": "2026-11-17T09:10:30.278817+00:00"
   },
   "yandex-wm": {
-   "hash": "1cb7e046235dca629208cacf2561fb3b",
-   "ts": "2026-11-21T08:14:49.878663+00:00"
+   "hash": "758b86c27c3a999f35eb5cfbbc22152e",
+   "ts": "2026-12-04T01:58:11.324482+00:00"
   },
   "naver-wm": {
-   "hash": "ad2962e7521a6622f26fbf62a8d752e5",
-   "ts": "2026-11-19T08:44:23.717894+00:00"
+   "hash": "c7cecc3dbbf0817fc2c170b41be174ca",
+   "ts": "2026-12-04T01:58:13.581150+00:00"
   },
   "baidu-ziyuan": {
-   "hash": "5b970db79a084daa5d7c5e7f41f4db61",
-   "ts": "2026-10-11T08:35:05.849665+00:00"
+   "hash": "c2c3c9a9a7b1a793b8e41b51083069c5",
+   "ts": "2026-12-01T17:21:09.621515+00:00"
   },
   "statcounter-search": {
-   "hash": "c8e0dfdff8f8a67e7c84f7cbe36ea2c5",
-   "ts": "2026-11-22T07:58:08.684828+00:00"
+   "hash": "1857dfa0923e9d2dd9e4016fa43bd8fe",
+   "ts": "2026-12-04T01:58:18.468646+00:00"
   },
   "statcounter-ai": {
-   "hash": "d636e937dbad5e191e9e60d446648c2f",
-   "ts": "2026-11-22T07:58:08.956809+00:00"
+   "hash": "96c74cfb469219823029424d049c6dd0",
+   "ts": "2026-12-04T01:58:18.953981+00:00"
   },
   "semrush-sensor": {
-   "hash": "031f563a5e4f4408383903ac8e8cae54",
-   "ts": "2026-11-20T08:30:23.936348+00:00"
+   "hash": "53c71c3a6a03103a1f612efd2981578d",
+   "ts": "2026-12-04T01:58:19.447207+00:00"
   },
   "seroundtable": {
-   "top": "Daily Search Forum Recap: November 20, 2026",
+   "top": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
    "seen": [
-    "Daily Search Forum Recap: November 9, 2026",
-    "Google Search Ranking Volatility Status: Update November 8th/9th?",
-    "Google AI Mode Multiturn Ads Are Live - Follow-Up Query Ads",
-    "Google Adding Booking Links To Business Profiles Automatically?",
-    "Bing Ads At Top Of AI Mode Results",
-    "Google Loses Another Round in Legal Battle Against SerpApi Over Scraping",
-    "Businesses in ChatGPT Business Hub Live With Click Data",
-    "Google November 2026 Core Update Is Rolling Out",
-    "Gemini 4 Carbon Available In Google Search AI Mode",
-    "Yahoo Search Launches Pivot Search, Yahoo Scout App & More",
-    "Google Placing Source Icons At Bottom Of AI Overviews",
-    "Google Ads API Version 26.2 Now Out Available",
-    "Google Search AI Overview Definitions Expanded By  Default",
-    "Google: How Moving to a CDN Can Accidentally Overwhelm Your Website",
-    "Daily Search Forum Recap: November 11, 2026",
-    "Google Search Console Generative AI Performance Report Data Bug Nov 9 - 11",
-    "Google Search Gets Massive Upgrade With Gemini 4 Hydrogen",
-    "New Google Help Doc Explains How To Identifying Traffic From Google Search",
-    "OpenAI ChatGPT Ads Updates: Intelligent Bidding, New Cost Targets, Geo-Flexibility & Product Set Filters",
-    "Daily Search Forum Recap: November 12, 2026",
-    "Google Tests Dropping AI Mode From Search Bar & Ask Anything",
-    "Microsoft 365 Outage Impact On Microsoft Advertising",
-    "Daily Search Forum Recap: November 13, 2026",
-    "Search News Buzz Video Recap: Google November Core Update Is Here, ChatGPT Business Hub Gives Us Clicks, Yahoo Pivot Search & Google Ads Invalid Traffic",
-    "Yahoo Scout To Pay Publishers Through The ILC For Using Content In AI Answers",
-    "Google Business Profiles Now Lets You Add Facebook Messenger Number",
-    "Daily Search Forum Recap: November 16, 2026",
-    "Google Search Analytics API Adds Branded Queries, Multimodal & Country/Devices Filters",
-    "Google November 2026 Core Update Ranking Flux - What We're Seeing",
-    "Google AI Mode Drops Gemini Label & Rolls Out Gemini 4 Carbon To Pro Subs",
-    "Google AI Overviews With Unfaded Citation Block",
-    "Google Tag & Google Tag Manager Unification",
-    "Daily Search Forum Recap: November 17, 2026",
-    "FBI: SEO Poisoning Led To $28 Million In Ransomware Payments",
-    "Google: A Site Move Doesn't Improve A Site's Overall Quality",
-    "Daily Search Forum Recap: November 18, 2026",
-    "Google Ads Releases Several AI Max For Search For Travel Campaigns Help Docs",
-    "Google Ads New Commercial Exemptions To US Election Advertising Policy",
-    "Microsoft Advertising Announces Biggest Upgrade To Bidding Models",
-    "Google Ads PMax Setup Now With Channel Prioritization & Promo Mode",
-    "Google Search Officially Rolls Out Collapsible Sidebar",
-    "Microsoft Confirms Ads Are In AI Overviews On Bing Search",
-    "Daily Search Forum Recap: November 19, 2026",
     "Google Search What People Are Saying AI-Generated Emojis",
     "Google Hotel Search Listings With Continue On Google To Book",
     "Daily Search Forum Recap: November 20, 2026",
     "Search News Buzz Video Recap: Google November Core Update Status, FBI Alert On SEO Poisoning, Bing & ChatGPT Web Only Links, Microsoft Ads Bid Upgrade",
     "Google, ChatGPT & Others AI Engines Provide Coupon Codes",
     "ChatGPT Card Design",
-    "Google Expands & Clarifies Sexual Content Advertising Policy Examples"
+    "Google Expands & Clarifies Sexual Content Advertising Policy Examples",
+    "Google StarSearch, AIGC, Zero-History Discovery, Feed Ranking & More",
+    "You Can Connect ChatGPT Business Hub With ChatGPT Ad Account",
+    "Google Search Profiles Is Rolling Out Globally",
+    "New Google Business Profiles Controls For Appointments & Dinner Reservations",
+    "Google Documents Previously Undocumented Crawlers & Fetchers",
+    "Google: Connect Apps To Search In Return For Personal Responses",
+    "Google Posts FAQs on Back Button Hijacking Spam",
+    "Daily Search Forum Recap: November 23, 2026",
+    "Google On How Links Are Selected & Shown In AI Overviews & AI Mode",
+    "New Google Search Ranking Hub, Ranking Principles, Feedback & AI Training Control",
+    "Google December 2026 Core Update Preannounced - Complex Queries & Personalization",
+    "Daily Search Forum Recap: November 24, 2026",
+    "Google November 2026 Core Update Has Completed Rolling Out - What Happened?",
+    "ChatGPT Ads New Call-To-Actions, Business Agents Beyond US, More Audience Metrics & More",
+    "Daily Search Forum Recap: November 25, 2026",
+    "Google Ads Encourages Dynamically Scoring Conversion Values Hack",
+    "Bing Image Search Ask Visual Search Button",
+    "Google Image Collections & Saved Items Adds Ask Anything AI Mode",
+    "Ask Jeeves At Macy's Thanksgiving Day Parade (Old Photos)",
+    "Google Local Pack No Reviews Bug",
+    "Google On When To Fix 404 Errors & Updates 404 & Sitemaps Docs",
+    "Daily Search Forum Recap: November 27, 2026",
+    "Search News Buzz Video Recap: Google November Core Update, December Core Preannounced, Search Ranking Hub, Google StarSearch & Search Ad News",
+    "Bing AI Mode Ads Blending More With Organic Results",
+    "Google AI Mode Image Results Ask A Follow Up Button",
+    "Google Search Hanukkah Menorah Is Live For 2026",
+    "Click Data Coming To Google Search Console Generative Al Report",
+    "Google Search Ranking Volatility - The Calm Before The Storm",
+    "Daily Search Forum Recap: December 1, 2026",
+    "Google Search Console Generative Al Click, Query & Impression Share Data",
+    "Google Search Console Cross Property Dashboard For Web, Social & Video",
+    "Google Search Profiles Goes Global With Insights",
+    "Google Favorites Combines Preferred Sources & Follow Features",
+    "Gemini 4 Powers Google Search Live",
+    "Google Search Consolidated Some Of Its AI Documentation",
+    "Daily Search Forum Recap: December 2, 2026",
+    "23 Years Covering The Search Industry",
+    "Google AI Overviews For Brands & Its Reputation Management Concerns",
+    "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
+    "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
+    "Daily Search Forum Recap: December 3, 2026",
+    "Google Hotel Center Updates Free Booking Link Impressions Reporting",
+    "Google European Ecosystem Carousel Also Shows In AI Mode"
    ],
-   "ts": "2026-11-21T08:15:02.877945+00:00"
+   "ts": "2026-12-04T01:58:20.827360+00:00"
   },
   "google-docs-rss": {
-   "top": "Removed the Data Feed validation tool from the book actions documentation",
+   "top": "Bringing the ecosystem carousel to AI Mode",
    "seen": [
     "Updating the Indexing API quota page",
     "Added documentation on the UGC Fresh Data Program",
@@ -191,9 +197,19 @@
     "Updated guidance on preventing user-generated spam",
     "Added \"things to do\" query support to the aggregator and supplier units",
     "Added documentation on identifying traffic from Google Search",
-    "Removed the Data Feed validation tool from the book actions documentation"
+    "Removed the Data Feed validation tool from the book actions documentation",
+    "Added an FAQ to the back button hijacking spam policy",
+    "Ported still-relevant guidance from 2005 blog posts",
+    "Expanded guidance on handling 404 errors",
+    "Added a ranking section to the Search Central documentation",
+    "Added documentation about generative AI controls and attribution",
+    "Bringing the ecosystem carousel to AI Mode",
+    "Consolidated the AI features documentation into the AI optimization guide",
+    "Expanded the aggregator and supplier units to include South Africa",
+    "Added tips for using new generative AI reporting in Search Console",
+    "Updated preferred sources and Search profile documentation for favorites"
    ],
-   "ts": "2026-11-20T08:30:24.391721+00:00"
+   "ts": "2026-12-04T01:58:20.257034+00:00"
   },
   "openai-bots-rss": {
    "hash": "f237661cad613ae8cbd3da9f508b2565",
@@ -222,7 +238,7 @@
    "ts": "2026-11-06T07:54:00.066950+00:00"
   },
   "cloudflare-blog": {
-   "top": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+   "top": "Introducing Search for Agents",
    "seen": [
     "Agents aren\u2019t humans (but they kinda are)",
     "See the agents, set the terms: new visibility and control for personal agents",
@@ -230,9 +246,10 @@
     "How Commerce.com and Cloudflare are getting storefronts ready for AI agents",
     "Adapting to AI penetration testing orchestrators: The Modern Security Model",
     "See the agents, set the terms: New visibility and control for personal agents",
-    "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team"
+    "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+    "Introducing Search for Agents"
    ],
-   "ts": "2026-11-19T08:44:33.433568+00:00"
+   "ts": "2026-11-26T09:29:07.747688+00:00"
   },
   "openai-news": {
    "top": "ChatGPT Ads increases its market presence in 44 countries",
@@ -292,7 +309,7 @@
    "ts": "2026-11-06T07:54:01.662474+00:00"
   },
   "arxiv-geo": {
-   "top": "GEOHunter: Mapping a Generative Engine Optimization Network in the Wild",
+   "top": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
    "seen": [
     "IntentGEO: Intent-aware Generative Engine Optimization for Recommendation",
     "Characterizing Adversarial GEO via Implicit Brand Injection",
@@ -300,9 +317,13 @@
     "Predicting What Answer Engines Cite: Open Decision Models, Rerankers and a Distilled 4B Student on Ten Engines under Controlled Retrieval",
     "Toolflation: Seller Agents Distort Tool Markets Through Spontaneous Generative Engine Optimization",
     "Security of Deep Research Agents: Attack Surface, Defenses, Benchmarks, and Agenda Seeding against Research Planning",
-    "GEOHunter: Mapping a Generative Engine Optimization Network in the Wild"
+    "GEOHunter: Mapping a Generative Engine Optimization Network in the Wild",
+    "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
+    "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+    "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization"
    ],
-   "ts": "2026-11-20T08:30:27.056812+00:00"
+   "ts": "2026-12-02T22:41:11.924968+00:00"
   }
  }
 }

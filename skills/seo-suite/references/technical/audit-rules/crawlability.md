@@ -256,7 +256,7 @@
 **依据**: Google 规定单个 sitemap 有 URL 数和体积上限,超了必须拆成多个 sitemap(原文和数值见[事实表](../../overview/facts.md#sitemap-limits))。40,000 预警线是工具约定。
 **判据**: 通过=每个文件的 `<loc>` 条数不超过[上限](../../overview/facts.md#sitemap-limits)。失败=任一文件超过。
 **执行**: 单文件计数 `curl -s 子sitemapURL | grep -c '<loc>'`(.gz 先 `gunzip -c`)。`SITEMAP` 的规模提示按去重后全部 loc 总数判,index 下多文件会误报,只作粗筛。
-**修复**: 拆成多个不超上限的文件,用 sitemap index 汇总提交;lastmod 留在各分片。
+**修复**: 拆成多个不超上限的文件,用 sitemap index 汇总提交;lastmod 留在各分片。index 里只能列 sitemap,不能再列另一个 index(Google 不支持嵌套,[大型 sitemap 文档](https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps) 2026-11-27 写明,核对 2026-11-30)。
 **关联**: crawl-sitemap-size-limit
 
 ### crawl-sitemap-size-limit
