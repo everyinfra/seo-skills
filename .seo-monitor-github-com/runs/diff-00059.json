@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-04T04:15:20",
+ "site": "https://github.com/everyinfra/seo-skills",
+ "market": null,
+ "curr_run": 59,
+ "prev_run": 58,
+ "baseline_run": 53,
+ "baseline_missing": false,
+ "baseline_kind_mismatch": false,
+ "alerts": [
+  {
+   "level": "info",
+   "code": "visibility_drop",
+   "key": "site",
+   "message": "site: 抽查可见页 9 → 6(−33%);flapping: 近 7 天 fire+resolved 3 次(fire 1/resolved 2)→ 降 info,建议修阈值(反复触发/自愈=阈值贴边)",
+   "details": {
+    "prev": 9,
+    "curr": 6,
+    "flap_count": 3,
+    "flap_from_level": "warn",
+    "flap_window_days": 7
+   },
+   "action": "GSC 分层定位(query/page/device);对照 Search Status Dashboard",
+   "boundary": "human",
+   "flap_count": 3
+  }
+ ],
+ "healed": [],
+ "suppressed": [],
+ "inhibited": [],
+ "accepted": 0,
+ "slo": null,
+ "counts": {
+  "critical": 0,
+  "warn": 0,
+  "info": 1,
+  "low": 0
+ },
+ "persisted": {
+  "inserted": [
+   {
+    "level": "info",
+    "code": "visibility_drop",
+    "key": "site",
+    "message": "site: 抽查可见页 9 → 6(−33%);flapping: 近 7 天 fire+resolved 3 次(fire 1/resolved 2)→ 降 info,建议修阈值(反复触发/自愈=阈值贴边)",
+    "details_row": {
+     "details": {
+      "prev": 9,
+      "curr": 6,
+      "flap_count": 3,
+      "flap_from_level": "warn",
+      "flap_window_days": 7
+     },
+     "action": "GSC 分层定位(query/page/device);对照 Search Status Dashboard",
+     "boundary": "human"
+    }
+   }
+  ],
+  "resolved": []
+ }
+}
