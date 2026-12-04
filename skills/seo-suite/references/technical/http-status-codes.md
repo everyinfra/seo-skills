@@ -37,6 +37,19 @@
 
 不要把大量旧 URL 重定向到一个不相关的页面（例如首页）。Google 的迁移文档说这可能被当作 soft 404。分面组合没有结果时，在原 URL 上直接返回 404，不要跳到统一的「未找到」页（[分面导航](https://developers.google.com/crawling/docs/faceted-navigation)）。
 
+## 二之二、Search Console 里的 404 要不要修（核对 2026-11-30）
+
+Google 2026-11-27 把帮助中心的 404 说明并进[排查抓取错误](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors#decide-whether-to-fix-404-errors-in-search-console)，旧帮助页改为跳转（[文档更新记录](https://developers.google.com/search/updates) 2026-11-27 条）。要点：
+
+- 先确认页面不是误删、也不是换了地址。之后修不修是用户体验和业务判断（例如外链还在带人来）。返回 404 或 410 是正常现象，不会招来人工操作，也不影响全站的索引和排名。
+- 从没存在过的 URL（拼错的链接、Google 从页面里抽出的像网址的字符串）报 404，一般不用管；某个拼错的 URL 对应现有页面、而且有可观流量时，才按「内容换了地方」处理。
+- 已经抓过的 404 不会明显消耗抓取预算。和 5xx、429 不同，404 和 410 不降低抓取容量上限。
+- 删掉的 URL 从 sitemap 里拿掉。Google 抓过的 URL 返回 404 后仍可能偶尔回访；返回 410 一般回访更少；编入索引上 Google 对两者处理相同。
+- 不要用 robots.txt 封删掉的 URL：Google 要抓到 404 或 410 才会把页面移出索引。
+- 不要把不存在的 URL 跳到首页或填占位内容，Google 按 soft 404 处理；只有存在等价替代页时才重定向。
+
+同日 sitemap 文档补了三条旧规则（从 2005 年的博文搬来，[sitemap 概览](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview)、[大型 sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps)、[建 sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)）：sitemap index 只能列 sitemap，不支持嵌套另一个 index；HTML 站点地图页不能在 Search Console 提交；URL 不在 sitemap 里不等于不被抓取或编入，要挡住页面用 noindex。
+
 ## 三、重定向
 
 - 优先用服务端重定向。Google 对各种实现的识别把握从高到低是：服务端 3xx、meta refresh、JavaScript `location`。
@@ -112,7 +125,7 @@ awk -F'"' '$6 ~ /Googlebot/ {split($3, s, " "); print s[1]}' access.log | sort |
 
 ## 来源
 
-本文由 EveryInfra 自行编写，只保留要点，未复制原文。核对 2026-10-21。
+本文由 EveryInfra 自行编写，只保留要点，未复制原文。核对 2026-10-21；2026-11-30 补二之二（信源工单 #22，读排查抓取错误、sitemap 三页和文档更新记录原文）。
 
 - 思路参考：[aaron-he-zhu/seo-geo-claude-skills · optimize/technical-seo-checker/references/http-status-codes.md](https://github.com/aaron-he-zhu/seo-geo-claude-skills/blob/v9.9.12/optimize/technical-seo-checker/references/http-status-codes.md)（Apache-2.0）
 - 一手资料：[HTTP 状态码对 Google 抓取的影响](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes)、[网络与 DNS 错误](https://developers.google.com/crawling/docs/troubleshooting/dns-network-errors)、[重定向](https://developers.google.com/search/docs/crawling-indexing/301-redirects)、[排查抓取错误（soft 404）](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors)、[网站迁移](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)、[降低抓取速度](https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate)、[抓取预算](https://developers.google.com/crawling/docs/crawl-budget)、[分面导航](https://developers.google.com/crawling/docs/faceted-navigation)、[网页索引编制报告](https://support.google.com/webmasters/answer/7440203)、[网址检查](https://support.google.com/webmasters/answer/9012289)、[抓取统计报告](https://support.google.com/webmasters/answer/9679690)、[MDN HTTP 状态码](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)

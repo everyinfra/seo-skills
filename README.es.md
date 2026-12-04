@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.48.1-brightgreen" alt="versión 0.48.1">
+  <img src="https://img.shields.io/badge/version-0.48.3-brightgreen" alt="versión 0.48.3">
   <img src="https://img.shields.io/badge/license-Apache--2.0-brightgreen" alt="Apache-2.0">
   <img src="https://img.shields.io/badge/markets-18-brightgreen" alt="18 mercados lingüísticos">
   <img src="https://img.shields.io/badge/dependencies-Python_stdlib_only-brightgreen" alt="Solo la biblioteca estándar de Python">
 </p>
 
-<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <b>Español</b></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>Español</b> · <a href="README.tr.md">Türkçe</a></p>
 
 **Descarga gratuita. Usa tu propia herramienta de IA y tu propio modelo.**
 
@@ -30,7 +30,7 @@ curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.
 
 > La mantiene [EveryInfra](https://everyinfra.com/es?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). Si una tarea necesita datos en vivo, EveryInfra tiene una [API de búsqueda web](https://everyinfra.com/es/products/search?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 herramientas) y [API de datos para 90 plataformas](https://everyinfra.com/es/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); esta skill no depende de ellas.
 
-EveryInfra SEO Skills va por la versión `0.48.1` y usa la licencia Apache-2.0. Es una sola skill de trabajo para SEO y GEO, `seo-suite`: instrucciones, notas de referencia y plantillas de salida. No llama a ningún modelo, no incluye proveedor, no necesita API key ni dependencias de ejecución. El modelo y su cuota son los de la herramienta de IA que ya usas.
+EveryInfra SEO Skills va por la versión `0.48.3` y usa la licencia Apache-2.0. Es una sola skill de trabajo para SEO y GEO, `seo-suite`: instrucciones, notas de referencia y plantillas de salida. No llama a ningún modelo, no incluye proveedor, no necesita API key ni dependencias de ejecución. El modelo y su cuota son los de la herramienta de IA que ya usas.
 
 **Lo que la distingue: SEO y GEO global en un solo flujo.** Un equipo que vende en todo el mundo no quiere una docena de herramientas de un solo mercado. Esta suite reúne **18 mercados lingüísticos** en un mismo espacio de trabajo y puntúa cada uno por separado: chino, inglés, ruso (Yandex/Alice), coreano (<img src="assets/icons/naver.svg" width="16" height="16" alt=""> Naver/AI Briefing), japonés (Yahoo! JAPAN + Bing + AI Overviews), español (las divisiones de es-419 en Latinoamérica), portugués (Brasil, el mercado más fuerte de <img src="assets/icons/codex.svg" width="16" height="16" alt=""> ChatGPT), árabe (RTL y MSA frente a dialectos), francés (Ley 96), alemán (Sie/du en DACH), indonesio (baku frente a gaul), hindi (la realidad de Hinglish en tres escrituras), italiano (it-CH como locale propio), turco (un segundo mercado de Yandex, ~26 %), vietnamita (variantes con y sin diacríticos + Cốc Cốc), tailandés (segmentación de una escritura sin espacios), polaco (normalización de diacríticos) y neerlandés (nl-BE flamenco). Lo global no es un módulo aparte: está **dentro de cada conjunto de capacidades**, con [multilingual-workflow.md](skills/seo-suite/references/overview/multilingual-workflow.md) como columna vertebral.
 
@@ -97,7 +97,7 @@ Ningún equipo conoce por dentro los 18 mercados. Si sabes cómo funciona la bú
 
 ## Más
 
-La descripción completa de capacidades, el apartado «Why now» con sus fuentes y la estructura del repositorio están en el [README en inglés](README.en.md) y en el [README en chino](README.md). Historial de versiones: [CHANGELOG.md](CHANGELOG.md).
+La descripción completa de capacidades, el apartado «Why now» con sus fuentes y la estructura del repositorio están en el [README en inglés](README.md) y en el [README en chino](README.zh-CN.md). Historial de versiones: [CHANGELOG.md](CHANGELOG.md).
 
 Problemas y sugerencias en [GitHub Issues](https://github.com/everyinfra/seo-skills/issues). No pegues API keys, credenciales, datos de clientes ni otra información confidencial.
 

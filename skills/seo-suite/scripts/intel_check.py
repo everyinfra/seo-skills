@@ -40,7 +40,7 @@ SOURCES = {
         "modules": ["technical/schema-templates.md", "technical/schema-examples.md"]},
     "crux": {"url": "https://developer.chrome.com/docs/crux/release-notes/", "type": "hash",
         "modules": ["technical/cwv-playbook.md"]},
-    "yandex-wm": {"url": "https://yandex.com/support/webmaster/ru/new-features", "type": "hash",
+    "yandex-wm": {"url": "https://yandex.ru/support/webmaster/ru/service/about.md", "type": "hash",
         "modules": ["markets/ru.md"]},
     "naver-wm": {"url": "https://searchadvisor.naver.com/", "type": "hash",
         "modules": ["markets/ko.md", "technical/naver-searchadvisor.md"]},
@@ -182,12 +182,12 @@ def canonicalize(text):
 
 def load_state():
     if os.path.exists(STATE_FILE):
-        return json.load(open(STATE_FILE))
+        return json.load(open(STATE_FILE, encoding="utf-8"))
     return {"checked_at": None, "sources": {}}
 
 def save_state(state):
     state["checked_at"] = datetime.now(timezone.utc).isoformat()
-    json.dump(state, open(STATE_FILE, "w"), indent=1)
+    json.dump(state, open(STATE_FILE, "w", encoding="utf-8"), indent=1)
 
 def check_source(name, cfg, prev):
     """返回 (changed:bool, detail:str, new_state)。new_state 用本次同一 body 建,
