@@ -5,8 +5,10 @@
 - 指标名与类型:CrUX API 文档「Metric value types」表(developer.chrome.com/docs/crux/api,
   核对 2026-11-22):experimental_cumulative_layout_shift_with_softnavs 为「2 decimal place
   double encoded as string」,experimental_interaction_to_next_paint_with_softnavs、
-  experimental_largest_contentful_paint_with_softnavs 为「int milliseconds」,都有 p75。
-  - 导航类型:experimental_navigation_types_with_softnavs 是 fractions 占比,不是 p75,所以不在脚本常量里,只在事实表里注明。
+  experimental_largest_contentful_paint_with_softnavs、
+  experimental_first_contentful_paint_with_softnavs 为「int milliseconds」,都有 p75。
+  导航类型 experimental_navigation_types_with_softnavs 是 fractions 占比,不是 p75,
+  所以不在脚本常量里,只在事实表里注明。
 - 口径:web.dev 2026-10-13 博文(web.dev/blog/crux-experimental-soft-navs)写明稳定版 Core Web
   Vitals 分数不变,实验版并列评估;所以实验值单列、不覆盖稳定版、不触发退出码。
 - 没有这些字段的记录(大多数非 SPA 站,或 2026-10 之前的数据)照常输出,不报错。
@@ -28,7 +30,7 @@ DOC_NAMES = {  # CrUX API 文档原文里的四个 p75 名字,2026-11-11 起再�
     "experimental_largest_contentful_paint_with_softnavs",
     "experimental_interaction_to_next_paint_with_softnavs",
     "experimental_cumulative_layout_shift_with_softnavs",
-  "experimental_first_contentful_paint_with_softnavs",
+    "experimental_first_contentful_paint_with_softnavs",
 }
 
 
