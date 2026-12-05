@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T01:58:22.578494+00:00",
+ "checked_at": "2026-12-05T08:59:23.120084+00:00",
  "sources": {
   "google-blog": {
    "top": "How to be heard within the AI search conversation",
@@ -19,8 +19,8 @@
    "ts": "2026-12-01T17:20:55.853787+00:00"
   },
   "google-updates": {
-   "hash": "b31424988af27b0ad5964d9db0f4a0a5",
-   "ts": "2026-12-04T01:58:06.008974+00:00"
+   "hash": "ac982c2b205ca3a2bff665c160953638",
+   "ts": "2026-12-05T08:59:00.174152+00:00"
   },
   "gsc-announce": {
    "top": "How to be heard within the AI search conversation",
@@ -69,8 +69,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "f4f49d3f0f3e410cf7f5f6681d9fabc3",
-   "ts": "2026-12-04T01:58:08.475980+00:00"
+   "hash": "b48f03c9479952f49a0c7004d18a009a",
+   "ts": "2026-12-05T08:59:02.563089+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -93,16 +93,16 @@
    "ts": "2026-11-25T09:48:02.161269+00:00"
   },
   "anthropic-crawl": {
-   "hash": "4a9fe3c7c98a873c25410295b7a77cba",
-   "ts": "2026-12-02T22:40:55.257249+00:00"
+   "hash": "16733e40094b23e1c4dfc13609f2fa5b",
+   "ts": "2026-12-05T08:59:03.370185+00:00"
   },
   "schema-org": {
    "hash": "c28ae2197ecacc4469ac00319b179a7f",
    "ts": "2026-11-30T09:49:05.462572+00:00"
   },
   "crux": {
-   "hash": "837a78edf4e6a064f862d87c37f69c5d",
-   "ts": "2026-11-17T09:10:30.278817+00:00"
+   "hash": "d892a5539d49ad1ccf8aefddbee28699",
+   "ts": "2026-12-05T08:59:04.664352+00:00"
   },
   "yandex-wm": {
    "hash": "758b86c27c3a999f35eb5cfbbc22152e",
@@ -117,25 +117,20 @@
    "ts": "2026-12-01T17:21:09.621515+00:00"
   },
   "statcounter-search": {
-   "hash": "1857dfa0923e9d2dd9e4016fa43bd8fe",
-   "ts": "2026-12-04T01:58:18.468646+00:00"
+   "hash": "8bd4d881028422f06ea8e0accdfbe246",
+   "ts": "2026-12-05T08:59:18.366450+00:00"
   },
   "statcounter-ai": {
-   "hash": "96c74cfb469219823029424d049c6dd0",
-   "ts": "2026-12-04T01:58:18.953981+00:00"
+   "hash": "9461188b8dc77060b5f2755b800ff287",
+   "ts": "2026-12-05T08:59:19.099496+00:00"
   },
   "semrush-sensor": {
    "hash": "53c71c3a6a03103a1f612efd2981578d",
    "ts": "2026-12-04T01:58:19.447207+00:00"
   },
   "seroundtable": {
-   "top": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
+   "top": "New Google AI Mode Navigational Site Feature",
    "seen": [
-    "Google Search What People Are Saying AI-Generated Emojis",
-    "Google Hotel Search Listings With Continue On Google To Book",
-    "Daily Search Forum Recap: November 20, 2026",
-    "Search News Buzz Video Recap: Google November Core Update Status, FBI Alert On SEO Poisoning, Bing & ChatGPT Web Only Links, Microsoft Ads Bid Upgrade",
-    "Google, ChatGPT & Others AI Engines Provide Coupon Codes",
     "ChatGPT Card Design",
     "Google Expands & Clarifies Sexual Content Advertising Policy Examples",
     "Google StarSearch, AIGC, Zero-History Discovery, Feed Ranking & More",
@@ -180,12 +175,17 @@
     "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
     "Daily Search Forum Recap: December 3, 2026",
     "Google Hotel Center Updates Free Booking Link Impressions Reporting",
-    "Google European Ecosystem Carousel Also Shows In AI Mode"
+    "Google European Ecosystem Carousel Also Shows In AI Mode",
+    "New Google AI Mode Navigational Site Feature",
+    "Daily Search Forum Recap: December 4, 2026",
+    "Google Updates Favorites Button Docs With More Customizations & Info",
+    "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
+    "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode"
    ],
-   "ts": "2026-12-04T01:58:20.827360+00:00"
+   "ts": "2026-12-05T08:59:20.513695+00:00"
   },
   "google-docs-rss": {
-   "top": "Bringing the ecosystem carousel to AI Mode",
+   "top": "Added button label options and a new button attribute to the favorites documentation",
    "seen": [
     "Updating the Indexing API quota page",
     "Added documentation on the UGC Fresh Data Program",
@@ -207,9 +207,11 @@
     "Consolidated the AI features documentation into the AI optimization guide",
     "Expanded the aggregator and supplier units to include South Africa",
     "Added tips for using new generative AI reporting in Search Console",
-    "Updated preferred sources and Search profile documentation for favorites"
+    "Updated preferred sources and Search profile documentation for favorites",
+    "Added button label options and a new button attribute to the favorites documentation",
+    "Bringing the aggregator and supplier features to AI Mode and AI Overviews"
    ],
-   "ts": "2026-12-04T01:58:20.257034+00:00"
+   "ts": "2026-12-05T08:59:20.000316+00:00"
   },
   "openai-bots-rss": {
    "hash": "f237661cad613ae8cbd3da9f508b2565",
