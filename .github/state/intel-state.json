@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T08:59:23.120084+00:00",
+ "checked_at": "2026-12-06T08:49:30.324569+00:00",
  "sources": {
   "google-blog": {
    "top": "How to be heard within the AI search conversation",
@@ -69,8 +69,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "b48f03c9479952f49a0c7004d18a009a",
-   "ts": "2026-12-05T08:59:02.563089+00:00"
+   "hash": "58fb115b00b13d4c782bc898af1f3c91",
+   "ts": "2026-12-06T08:49:13.532459+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -117,12 +117,12 @@
    "ts": "2026-12-01T17:21:09.621515+00:00"
   },
   "statcounter-search": {
-   "hash": "8bd4d881028422f06ea8e0accdfbe246",
-   "ts": "2026-12-05T08:59:18.366450+00:00"
+   "hash": "b1a6c7244f0d1fb4cf1acb7f4c34ae66",
+   "ts": "2026-12-06T08:49:26.859282+00:00"
   },
   "statcounter-ai": {
-   "hash": "9461188b8dc77060b5f2755b800ff287",
-   "ts": "2026-12-05T08:59:19.099496+00:00"
+   "hash": "f9fb9b43e33ed3326916309cb71fae91",
+   "ts": "2026-12-06T08:49:27.312051+00:00"
   },
   "semrush-sensor": {
    "hash": "53c71c3a6a03103a1f612efd2981578d",
