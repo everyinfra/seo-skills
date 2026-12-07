@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T08:49:30.324569+00:00",
+ "checked_at": "2026-12-07T09:46:17.784573+00:00",
  "sources": {
   "google-blog": {
    "top": "How to be heard within the AI search conversation",
@@ -69,8 +69,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "58fb115b00b13d4c782bc898af1f3c91",
-   "ts": "2026-12-06T08:49:13.532459+00:00"
+   "hash": "b5cb39cf8676e871a5492358fb6ed90f",
+   "ts": "2026-12-07T09:46:03.190759+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -117,21 +117,20 @@
    "ts": "2026-12-01T17:21:09.621515+00:00"
   },
   "statcounter-search": {
-   "hash": "b1a6c7244f0d1fb4cf1acb7f4c34ae66",
-   "ts": "2026-12-06T08:49:26.859282+00:00"
+   "hash": "16355694c87c57744e0d5c67787e1044",
+   "ts": "2026-12-07T09:46:14.537457+00:00"
   },
   "statcounter-ai": {
-   "hash": "f9fb9b43e33ed3326916309cb71fae91",
-   "ts": "2026-12-06T08:49:27.312051+00:00"
+   "hash": "d6f5b736282c4339cf088692a684a727",
+   "ts": "2026-12-07T09:46:15.080809+00:00"
   },
   "semrush-sensor": {
    "hash": "53c71c3a6a03103a1f612efd2981578d",
    "ts": "2026-12-04T01:58:19.447207+00:00"
   },
   "seroundtable": {
-   "top": "New Google AI Mode Navigational Site Feature",
+   "top": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
    "seen": [
-    "ChatGPT Card Design",
     "Google Expands & Clarifies Sexual Content Advertising Policy Examples",
     "Google StarSearch, AIGC, Zero-History Discovery, Feed Ranking & More",
     "You Can Connect ChatGPT Business Hub With ChatGPT Ad Account",
@@ -180,9 +179,10 @@
     "Daily Search Forum Recap: December 4, 2026",
     "Google Updates Favorites Button Docs With More Customizations & Info",
     "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
-    "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode"
+    "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
+    "Google Search Interview On 2027, Search Console Releases, AI Agents & More"
    ],
-   "ts": "2026-12-05T08:59:20.513695+00:00"
+   "ts": "2026-12-07T09:46:16.175082+00:00"
   },
   "google-docs-rss": {
    "top": "Added button label options and a new button attribute to the favorites documentation",
