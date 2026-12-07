@@ -116,7 +116,7 @@ StatCounter 搜索引擎份额,2026-09,全设备(页面表读数;同月 CSV 导�
 
 ### 4.2 测量
 
-- 【官】Search Console 的「Generative AI performance」报告(公布与全球开放日期见[事实表](../overview/facts.md#gsc-genai))只给**展示**,涵盖 AI Overviews 和 AI Mode,按页面、国家、日期、设备拆分,没有点击(【官】[帮助页](https://support.google.com/webmasters/answer/16984139?hl=en))。原先写的「曝光/点击」不对,已改。
+- 【官】Search Console 的「Generative AI performance」报告(公布与全球开放日期见[事实表](../overview/facts.md#gsc-genai))2026-12-01 起给点击、展示和平均 CTR(此前只给展示),涵盖 AI Overviews 和 AI Mode,按页面、国家、日期、设备拆分(【官】[帮助页](https://support.google.com/webmasters/answer/16984139?hl=en)、[博文 2026-12-01](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights),核对 2026-12-07)。
 - 站点没有足够展示时看不到这份报告。西语站的 AI 可见性以它为第一数据源,第三方 AIO 抽样只作补充。
 
 ### 4.3 西语 LLM 偏见
@@ -145,7 +145,7 @@ StatCounter 搜索引擎份额,2026-09,全设备(页面表读数;同月 CSV 导�
 
 | 工具 | 用途 | 备注 |
 |---|---|---|
-| Search Console Generative AI performance | AIO / AI Mode 展示 | 【官】只有展示 |
+| Search Console Generative AI performance | AIO / AI Mode 展示、点击、CTR | 【官】2026-12-01 起有点击和 CTR |
 | Google Trends(es-ES / es-MX / es-AR 分区) | 词汇变体量级 | 本套件口径 |
 | Nubimetrics | Mercado Libre 供需与价格带 | 【三方】官方 Partner 列表在列 |
 | 国别 SERP 采样(MX / AR / CO 独立出口) | 半岛偏置对抗 | 本套件口径 |

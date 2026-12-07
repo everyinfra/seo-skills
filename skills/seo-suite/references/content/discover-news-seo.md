@@ -19,7 +19,7 @@
   - 2025-11-19：Google 从 Discover 文档删除旧版 Follow 功能（基于 feed 的 Chrome 实验）的指引，原因是 "The Follow feature is no longer shown in Google Discover"。来源：[文档更新日志](https://developers.google.com/search/updates)。
   - 2026-09-16：Search profile 文档上线。读者关注你的 Search profile 后，你在 Instagram、TikTok、YouTube、X、Facebook 和网站上的内容更可能出现在 Discover。主页地址格式 `https://profile.google.com/@handle`。来源：[Search profile 徽章文档](https://developers.google.com/search/docs/appearance/search-profiles)。
   - 2026-08-20：Google 宣布用户可在 Discover 卡片的三点菜单里用自己的话调整想看和不想看的内容。来源：[blog.google](https://blog.google/products-and-platforms/products/search/personalize-search-discover-news/)。
-  - 结论：旧版 Follow 已退役，但「关注」以 Search profile 和 Preferred Sources 的形式继续存在。
+  - 结论：旧版 Follow 已退役，但「关注」以 Search profile 和 Favorites（原 Preferred Sources，2026-12-01 改名合并）的形式继续存在。
 - **Discover 里的 AI 摘要**：2025-07 Google 在美国 Discover 推出热门话题 AI 摘要（[TechCrunch 2025-07-15](https://techcrunch.com/2025/07/15/google-discover-adds-ai-summaries-threatening-publishers-with-further-traffic-declines/)，第三方）。2026-06 英国出现把多家出版商归组在 AI 摘要下的形态；Google 回应称用户可点开归组看到全部链接（[Press Gazette 2026-06-29](https://pressgazette.co.uk/platforms/google-ai-changes-could-deal-further-blow-to-publisher-discover-traffic/)，第三方）。同文引 NewzDash 数据：社交帖约占 Discover 信息流的四分之一。
 - **行业流量数据（第三方，样本偏新闻站）**：
   - Chartbeat 数据（[Axios 2026-03-17](https://www.axios.com/2026/03/17/chartbeat-search-traffic-ai-chatbots)）：Google Search 占全球 pageviews 的周份额在 2024-11 达峰 10.6%，2026-02-02 降到 5.84%；同期 Discover 在 13.13% 至 17.04% 之间，始终高于 Search。2024-12 至 2025-12，Search 带来的 pageviews 降 34%，Discover 降 15%。两年内小出版商（日 PV 1,000 至 10,000）的搜索引荐降 60%，中型降 47%，大型降 22%。
@@ -53,11 +53,11 @@
 - **Article 结构化数据**：没有必填属性。推荐 `author`、`datePublished`、`dateModified`、`headline`、`image`。图片建议给多张高分辨率图（宽×高至少 50K 像素），比例 16:9、4:3、1:1。`Article`、`NewsArticle`、`BlogPosting` 都受支持；现行文档没有 110 字符标题上限。来源：[Article 文档](https://developers.google.com/search/docs/appearance/structured-data/article)。
 - **付费墙**：官方建议用 Flexible Sampling（metering 计量或 lead-in 导语试读）。付费内容用 `isAccessibleForFree: false` 加 `hasPart`（`WebPageElement` + `cssSelector`）标出，帮 Google 区分付费墙和 cloaking。来源：[Flexible Sampling](https://developers.google.com/search/docs/appearance/flexible-sampling)、[付费内容结构化数据](https://developers.google.com/search/docs/appearance/structured-data/paywalled-content)。
 - **AMP 现状**：2026-07-01 起，Google Search 直接把用户带到出版商自己托管的 AMP 页面，不再经 AMP viewer、AMP Cache 或 signed exchange。AMP 内容像其他网页一样参与排名。来源：[文档更新日志 2026-07-01](https://developers.google.com/search/updates)。
-- **Preferred Sources（偏好来源）**：
-  - 时间线：2025-08-12 美国和印度上线（[blog.google](https://blog.google/products-and-platforms/products/search/preferred-sources/)）；2025-12-10 开始向全球英语用户推出（[blog.google](https://blog.google/products-and-platforms/products/search/tools-partnerships-web-ecosystem/)）；2026-04-30 覆盖所有 Google Search 支持的语言（[blog.google](https://blog.google/products-and-platforms/products/search/preferred-sources-language-expansion/)）；2026-05-27 文档加入 AI Overviews 与 AI Mode；2026-08-20 推出可嵌入的交互按钮。
-  - 官方采用数据：约 9 万个不同来源被选（2025-12）；超过 20 万（2026-04-30）；超过 60 万（2026-08-20）。用户把站点设为偏好来源后，点击该站的概率约为两倍。
-  - 资格：只有域名级和子域名级站点能出现在[来源偏好工具](https://www.google.com/preferences/source)里，子目录不行。要在 AI Mode 和 AI Overviews 里显示偏好标记，站点必须在 Search Console 里纳入 Search 生成式 AI 功能。来源：[Preferred sources 文档](https://developers.google.com/search/docs/appearance/preferred-sources)。
-  - 接入方式：标准 JavaScript 按钮（推荐）、带自定义素材的高级 JavaScript、深链 `https://www.google.com/preferences/source?q=example.com`。
+- **Favorites（收藏；2026-12-01 前叫 Preferred Sources 偏好来源）**：
+  - 时间线：2025-08-12 美国和印度上线（[blog.google](https://blog.google/products-and-platforms/products/search/preferred-sources/)）；2025-12-10 开始向全球英语用户推出（[blog.google](https://blog.google/products-and-platforms/products/search/tools-partnerships-web-ecosystem/)）；2026-04-30 覆盖所有 Google Search 支持的语言（[blog.google](https://blog.google/products-and-platforms/products/search/preferred-sources-language-expansion/)）；2026-05-27 文档加入 AI Overviews 与 AI Mode；2026-08-20 推出可嵌入的交互按钮；2026-12-01 Google 把 Search 的 preferred sources 和 Search profile、Discover 上的关注统一成 favorites，没自定义过的 JavaScript 按钮自动换成新品牌，不用改代码；2026-12-04 文档加按钮文案选项和新属性（[文档更新记录](https://developers.google.com/search/updates)，核对 2026-12-07）。迁移期间 Search profile 的关注数可能暂时变少（[SER 2026-12-03](https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html) 引 Google 的 Rajan Patel，第三方转述）。
+  - 官方采用数据：约 9 万个不同来源被选（2025-12）；超过 20 万（2026-04-30）；超过 60 万（2026-08-20）。用户把站点设为偏好来源后，点击该站的概率约为两倍（这三组数都是改名前公布的）。
+  - 资格：只有域名级和子域名级站点能出现在[收藏工具](https://www.google.com/preferences/favorites)里，子目录不行。被收藏的站在 Top Stories 里更可能出现并带「Favorite」标记；在 AI Mode 和 AI Overviews 里更可能作为支持链接出现并带标记，前提是站点在 Search Console 里纳入 Search 生成式 AI 功能。来源：[Favorites 文档](https://developers.google.com/search/docs/appearance/favorites)（核对 2026-12-07）。
+  - 接入方式：标准 JavaScript 按钮（推荐）、带自定义素材的高级 JavaScript、深链 `https://www.google.com/preferences/favorites?q=example.com`。标准按钮现在写 `<div google-favorites-btn></div>`，旧属性 `google-add-preferred-source-btn` 继续有效；`data-label` 选按钮文案：`default`（Add to favorites）、`source`（加「source」）、`creator`（加「creator」），另有 `data-theme`（`light` / `dark`）和 `data-lang`。旧深链（`preferences/source`）2026-12-07 实测 302 跳到新地址；官方文档没写保留多久，站内的换成新地址。
 
 ### News sitemap 规范（官方）
 
@@ -196,7 +196,7 @@ curl -s -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/
 | 新闻 URL 未被 noindex | GSC「网页」索引报告筛 news 目录 | 无 "URL marked 'noindex'" 为通过 |
 | 无 News/Discover 人工处置 | GSC「人工处置」报告 | 显示无问题为通过；出现 "News and Discover policy violations" 为失败 |
 | Discover 依赖度 | GSC Discover 报告与 Search 报告点击对比（或上面 API 命令） | Discover 占比 ≤40% 为通过（本套件口径） |
-| 偏好来源入口 | 在[来源偏好工具](https://www.google.com/preferences/source)搜自己的域名；页面上有按钮或深链 | 能搜到且站内有入口为通过 |
+| 收藏（原偏好来源）入口 | 在[收藏工具](https://www.google.com/preferences/favorites)搜自己的域名；页面上有按钮或深链 | 能搜到且站内有入口为通过 |
 | 付费墙标记 | `curl -s URL \| grep -o '"isAccessibleForFree":[^,}]*'` | 付费文章输出 `false` 且有 `hasPart` 为通过 |
 | AI 爬虫立场与 robots 一致 | `python3 scripts/robots_posture.py https://example.com/robots.txt --json` | 实际放行或屏蔽与第四节所定立场一致为通过 |
 

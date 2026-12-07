@@ -31,7 +31,7 @@
 
 ## 四、Lighthouse Agentic Browsing 类别(7 项审计)
 
-- 版本([releases](https://github.com/GoogleChrome/lighthouse/releases)):13.2.0(2026-05-01)建类别,13.4.1(2026-07-20)经 PSI API 提供,13.5.0(2026-09-18)加 `ard-schema`,13.6.0(2026-10-27)把 `ard-schema` 改到 ARD v0.91、CLI 支持一条命令批量审多个 URL(`--url-file`、`--fail-fast`),官方说一周内进 PSI([发布说明](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0))。
+- 版本([releases](https://github.com/GoogleChrome/lighthouse/releases)):13.2.0(2026-05-01)建类别,13.4.1(2026-07-20)经 PSI API 提供,13.5.0(2026-09-18)加 `ard-schema`,13.6.0(2026-10-27)把 `ard-schema` 改到 ARD v0.91、CLI 支持一条命令批量审多个 URL(`--url-file`、`--fail-fast`),官方说一周内进 PSI([发布说明](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0)),13.7.0(2026-12-02)`robots-txt` 审计放行 `Agentmap` 指令(#17484)、ARD 实现同步上游并复用主文档的响应头(#17595、#17510)、`llms-txt` 审计修正则回溯(#17593),官方预计随 Chrome 161 的 DevTools 发布、两周内进 PSI([发布说明](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.7.0),核对 2026-12-07)。旧版把 robots.txt 里的 `Agentmap:` 行报成问题时,升到 13.7.0 以后再判(本套件口径)。
 - 类别 id `agentic-browsing`,只显示通过比例,不出 0–100 分([文档](https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring))。PSI API 文档只列 4 个旧类别,viewer 源码发 `category=agentic-browsing`,未实测。
 
 | 审计 id | 判什么(据源码) | 计分 |

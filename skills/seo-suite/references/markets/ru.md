@@ -8,7 +8,7 @@
 
 | 口径 | 读数 | 来源 |
 |---|---|---|
-| StatCounter(页面浏览样本) | 2026-10(CSV,取数 2026-11-05):Yandex 70.15%、Google 28.43%。2026-09:页面表 Yandex 70.33%、Google 28.12%(同月 CSV 导出 70.35% / 28.10%,两个读数差 0.02 个百分点);2025-10 至 2026-09 的 12 个月里 Yandex 在 70.32–73.72% 之间;移动 Yandex 68.90%,桌面 71.55%(CSV) | [StatCounter 俄罗斯](https://gs.statcounter.com/search-engine-market-share/all/russian-federation),取数 2026-10-21 |
+| StatCounter(页面浏览样本) | 2026-11(CSV,取数 2026-12-07):Yandex 69.58%、Google 29.05%,Yandex 低于此前 12 个月区间的下沿。2026-10(CSV,取数 2026-11-05):Yandex 70.15%、Google 28.43%。2026-09:页面表 Yandex 70.33%、Google 28.12%(同月 CSV 导出 70.35% / 28.10%,两个读数差 0.02 个百分点);2025-10 至 2026-09 的 12 个月里 Yandex 在 70.32–73.72% 之间;移动 Yandex 68.90%,桌面 71.55%(CSV) | [StatCounter 俄罗斯](https://gs.statcounter.com/search-engine-market-share/all/russian-federation),取数 2026-10-21 |
 | Яндекс Радар(Metrica 聚合) | 2026 Q1:Yandex 份额 69.8% | 【官】[Yandex 2026 Q1 财报](https://yandex.ru/company/news/28-04-2026) 脚注 8「по данным … Яндекс Радар」 |
 | LiveInternet(ru 统计组「переходы из поисковых систем」) | 2026-09:Google 55.8%、Яндекс 44.0% | [LiveInternet](https://www.liveinternet.ru/stat/ru/searches.html),取数 2026-10-18 |
 

@@ -151,7 +151,7 @@ StatCounter 印尼搜索引擎份额,2026-09 月值,取数 2026-10-21([页面](h
 |---|---|---|
 | Google Keyword Planner | 印尼语月检索量 | 精度需用 GSC 校准 |
 | Google Trends(地区 ID) | Ramadan/THR 季节曲线 | 年度排期基准 |
-| Search Console 生成式 AI 报告 | 印尼展示 | 已对全球开放([日期](../overview/facts.md#gsc-genai)),只报展示 |
+| Search Console 生成式 AI 报告 | 印尼展示 | 已对全球开放([日期](../overview/facts.md#gsc-genai)),2026-12-01 起有点击和 CTR(此前只报展示) |
 | Tokopedia Analisis Pencarian | 官方站内关键词工具 | 免费一手来源 |
 | Shopee 卖家教育后台 | 聊天回复率等指标 | 店内指标主控台 |
 | JNews(Jegtheme) | 印尼新闻站常见 WordPress 主题 | 接手存量站时先查授权;本次未核其功能列表 |
