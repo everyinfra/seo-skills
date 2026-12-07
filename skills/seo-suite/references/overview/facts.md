@@ -15,14 +15,14 @@
 | [crux-window](#crux-window) | CrUX 数据窗口 | 28 天滚动聚合,每天约 04:00 UTC 更新 | Chrome for Developers | 2026-10-24 |
 | [gsc-anomaly](#gsc-anomaly) | Search Console 展示数据异常期 | 2025-05-13 至 2026-04-27:展示、CTR、平均排名记录有误;点击不受影响 | Search Console 帮助 | 2026-10-24 |
 | [rich-results](#rich-results) | FAQ / HowTo 富结果退役 | FAQ:2023-08-08 收窄到知名政府和健康站,2026-05-07 起不再展示,文档 2026-06-15 删除。HowTo:2023-08-08 起只在桌面展示,2023-09-13 起桌面也不展示,2023-09-14 文档删除 | Search Central | 2026-10-24 |
-| [gsc-genai](#gsc-genai) | Search Console 生成式 AI 效果报告与控制 | 报告 2026-06-03 公布、先给部分站点;报告和 Search generative AI 控制 2026-08-31 起对全球所有站点开放;报告只给展示,没有点击 | Search Central / 帮助 | 2026-10-24 |
+| [gsc-genai](#gsc-genai) | Search Console 生成式 AI 效果报告与控制 | 报告 2026-06-03 公布、先给部分站点;报告和 Search generative AI 控制 2026-08-31 起对全球所有站点开放;报告 2026-12-01 起有点击和平均 CTR(此前只有展示) | Search Central / 帮助 | 2026-12-07 |
 | [gsc-retention](#gsc-retention) | Search Console 效果数据保留期 | 最近 16 个月 | Search Central | 2026-10-24 |
 | [sitemap-limits](#sitemap-limits) | sitemap 单文件上限 | 50,000 个 URL 或 50MB(未压缩),先到为准 | Search Central | 2026-10-24 |
 | [googlebot-size](#googlebot-size) | Googlebot 抓取文件上限 | 每个受支持文件类型的前 2MB(按解压后计),PDF 前 64MB;CSS、JS 等资源各自单独计 | Search Central | 2026-10-24 |
 | [api-quotas](#api-quotas) | API 配额与行数上限 | 见下方分表 | Search Console API / Indexing API / CrUX API | 2026-10-24 |
 | [indexnow-batch](#indexnow-batch) | IndexNow 单次 POST 上限 | 10,000 个 URL | indexnow.org | 2026-10-24 |
 | [crux-softnav](#crux-softnav) | CrUX 软导航实验指标(SPA) | 2026-10-13 发布(CrUX 2026-09 数据集起,BigQuery、CrUX API、History API 都有);三个 `experimental_*_with_softnavs` 指标;目标 2027-05 转正,转正后 Search Console 换用;转正前稳定版 Core Web Vitals 不变 | web.dev / Chrome for Developers | 2026-11-05 |
-| [search-share](#search-share) | 搜索引擎份额(StatCounter,2026-10,全设备) | 见下方分表 | StatCounter | 2026-11-05 |
+| [search-share](#search-share) | 搜索引擎份额(StatCounter,2026-11,全设备) | 见下方分表 | StatCounter | 2026-12-07 |
 
 ## 机器可读值
 
@@ -63,15 +63,15 @@ crux.api.qpm = 150
 indexnow.max_urls_per_post = 10000
 crux.softnav.released = 2026-10-13
 crux.softnav.graduate_target = 2027-05
-share.ru.yandex = 70.15
-share.ru.google = 28.43
-share.ko.google = 48.64
-share.ko.naver = 42.10
-share.ja.google = 59.58
-share.ja.bing = 32.26
-share.ja.yahoo = 6.57
-share.zh.baidu = 49.08
-share.tr.yandex = 23.74
+share.ru.yandex = 69.58
+share.ru.google = 29.05
+share.ko.google = 54.86
+share.ko.naver = 36.26
+share.ja.google = 61.04
+share.ja.bing = 30.90
+share.ja.yahoo = 6.39
+share.zh.baidu = 48.89
+share.tr.yandex = 21.27
 ```
 
 ## 各条明细
@@ -116,8 +116,8 @@ share.tr.yandex = 23.74
 
 - 2026-06-03 公布生成式 AI 效果报告(Search 和 Discover 各一份),先给一部分站点。
 - 2026-08-31 起,报告和「设置 → Search generative AI」控制对全球所有站点开放。展示太少的站点可能看不到报告。
-- 报告只给展示(按页面、国家、设备、日期),没有点击;AI 功能的点击仍计在效果报告的「网页」搜索类型里,拆不出来。
-- 来源:[Search Central 博客 2026-06-03](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports);[报告帮助页](https://support.google.com/webmasters/answer/16984139)("As of August 31, 2026, we've rolled out these insights to all websites worldwide");[控制帮助页](https://support.google.com/webmasters/answer/16908024)(同日全球开放)。核对 2026-10-24。
+- 2026-12-01 起,两份报告给点击、展示和平均 CTR(按页面、国家、设备、日期);此前只给展示。AI 功能的点击和展示同时仍计在效果报告的「网页」搜索类型里。同日 Insights 报告加生成式 AI 查询组和 impression share,平台属性也有这份报告,细节见 [intake-checklists.md](intake-checklists.md) 的事实卡。
+- 来源:[Search Central 博客 2026-06-03](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports);[报告帮助页](https://support.google.com/webmasters/answer/16984139)("rolled out these insights to all properties worldwide",指标一节列 Clicks、Impressions、CTR);[控制帮助页](https://support.google.com/webmasters/answer/16908024)(同日全球开放);[Search Central 博客 2026-12-01](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)(点击与 CTR)。核对 2026-12-07。
 
 <a id="gsc-retention"></a>
 ### Search Console 效果数据保留期
@@ -172,16 +172,16 @@ share.tr.yandex = 23.74
 - 脚本常量:`scripts/field_data.py` 的 `CRUX_SOFTNAV_METRICS`。
 
 <a id="search-share"></a>
-### 搜索引擎份额(StatCounter,2026-10,全设备)
+### 搜索引擎份额(StatCounter,2026-11,全设备)
 
 | 市场 | 读数 | 明细 |
 |---|---|---|
-| 俄罗斯 | Yandex 70.15%、Google 28.43% | [ru.md](../markets/ru.md) 第 1 节(另有 Яндекс Радар、LiveInternet 两套口径) |
-| 韩国 | Google 48.64%、Naver 42.10% | [ko.md](../markets/ko.md)(来路构成口径 Naver 更高,四套口径不能互换) |
-| 日本 | Google 59.58%、Bing 32.26%、Yahoo! 6.57% | [ja.md](../markets/ja.md)(桌面单月 Bing 高于 Google) |
-| 中国大陆 | 百度 49.08% | [zh.md](../markets/zh.md)(单月波动大) |
-| 土耳其 | Yandex 23.74% | [tr.md](../markets/tr.md)(本地点击实测比例低得多) |
+| 俄罗斯 | Yandex 69.58%、Google 29.05% | [ru.md](../markets/ru.md) 第 1 节(另有 Яндекс Радар、LiveInternet 两套口径) |
+| 韩国 | Google 54.86%、Naver 36.26% | [ko.md](../markets/ko.md)(单月 Google 比 2026-10 高约 6 个百分点,先当单月读数;来路构成口径 Naver 更高,四套口径不能互换) |
+| 日本 | Google 61.04%、Bing 30.90%、Yahoo! 6.39% | [ja.md](../markets/ja.md)(桌面单月 Bing 高于 Google) |
+| 中国大陆 | 百度 48.89% | [zh.md](../markets/zh.md)(单月波动大) |
+| 土耳其 | Yandex 21.27% | [tr.md](../markets/tr.md)(本地点击实测比例低得多) |
 
 - 读数是 StatCounter CSV 导出(页面浏览样本,不是搜索次数)。页面上的表和 CSV 可能差 0.02–0.03 个百分点;StatCounter 会回溯修订历史月份。
 - 其他市场 Google 主导(多在 88–99%),份额看各市场文件第 1 节。
-- 来源:[StatCounter 搜索引擎份额](https://gs.statcounter.com/search-engine-market-share),各国页面的 CSV 导出(`chart.php?…&csv=1`,2026-10 单月;上一版 2026-09 的读数留在各市场文件)。核对 2026-11-05。
+- 来源:[StatCounter 搜索引擎份额](https://gs.statcounter.com/search-engine-market-share),各国页面的 CSV 导出(`chart.php?…&csv=1`,2026-11 单月;2026-10 和更早的读数留在各市场文件)。核对 2026-12-07。

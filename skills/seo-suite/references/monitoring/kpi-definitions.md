@@ -27,7 +27,7 @@
 - **时区与延迟**：日数据按太平洋时间（PT）；通常 2 到 3 天后数据才完整；最新数据可能是初步数据（图上显示虚线）。
 - **数据保留**：Search Console 只保留有限的月数（[保留期](../overview/facts.md#gsc-retention)；GA4 里的 Search Console 报告同一上限，见 [GA4 关联说明](https://support.google.com/analytics/answer/10737381)）。要更久的历史，用 Search Analytics API 或批量导出自己存。批量导出从开通起累积，开通前的历史要靠 API 补（[官方](https://support.google.com/webmasters/answer/12917675)）。
 - **搜索类型**：网页（文本型 Web: text-based，或多模态 Web: multimodal——图片搜索如 Lens、Circle to Search，2026-09-24 起有这个筛选）、图片、视频、新闻是不同的搜索类型；多模态搜索没有文本查询，选它时查询维度不可用。Discover 和 Google 新闻有单独的报告。
-- **AI 功能**：按 Google 的 [AI 功能说明](https://developers.google.com/search/docs/appearance/ai-features)，AI Overviews 和 AI Mode 的数据计入效果报告的「网页」搜索类型。另有[生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139)：只报展示（按页面、国家、设备、日期），不报点击；先分批开放，后对全球网站开放（[日期](../overview/facts.md#gsc-genai)）；展示太少的站点仍可能看不到该报告。
+- **AI 功能**：按 Google 的 [AI 功能说明](https://developers.google.com/search/docs/appearance/ai-features)，AI Overviews 和 AI Mode 的数据计入效果报告的「网页」搜索类型。另有[生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139)：2026-12-01 起报点击、展示和平均 CTR（按页面、国家、设备、日期；此前只报展示，[博文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)）；先分批开放，后对全球网站开放（[日期](../overview/facts.md#gsc-genai)）；展示太少的站点仍可能看不到该报告。
 - **品牌 / 非品牌**：效果报告有官方的品牌 / 非品牌查询筛选，从 2025-03-11 起有数据，历史长度同效果报告保留期（[保留期](../overview/facts.md#gsc-retention)）；展示太少的站点和子资源没有这个筛选；分类可能出错，仅供参考，不影响排名。2026-11-16 起 Search Analytics API 也能按 `brandedClassification`（`BRANDED` / `NON_BRANDED`）分组或过滤：只支持 `equals`，不能和 `query` 过滤放在同一个请求里；API 文档写数据从 2026-02-21 起，只给查询和展示量够的顶级属性，不合格的属性返回空行（[博文](https://developers.google.com/search/blog/2026/11/search-analytics-api-update)、[API 文档](https://developers.google.com/webmaster-tools/v1/searchanalytics/query)，核对 2026-11-30）。属性合格时 API 用官方分类；不合格、或要拿 2026-02-21 之前的数时，才用自维护的查询正则，并把正则写进报告附录。两种口径不混在同一张趋势图里，报告写明用的是哪种。
 - **平台属性（社媒与视频账号）**：Instagram、TikTok、X、YouTube 账号可以作为单独的 Search Console 属性，2026-07-29 起全球开放（[帮助页](https://support.google.com/webmasters/answer/17148418)、[博文](https://developers.google.com/search/blog/2026/07/platform-properties-social-video-guide)，核对 2026-11-05）。KPI「平台内容的 Google 点击」= 每个平台属性效果报告的点击，按平台分列，不和网站属性的点击相加成「搜索点击」（两类属性统计的是不同 URL）。口径：只算 Google 搜索、Discover、Google 新闻里的展示和点击，不含平台站内播放；视频在 Google 播放器里打开也算点击；Insights 顶部总数含图片、视频、新闻搜索，下方明细只算网页搜索。新加的属性只从开始收集那天起有数据，没有回溯，做同比前先确认起始日。分析方法见 [video-geo-guide.md](../content/video-geo-guide.md) 第三节。
 - **数据异常期**：Google 在[数据异常页](https://support.google.com/webmasters/answer/6211453)记录过一段展示、CTR、平均排名记录有误的时间（[GSC 数据异常期](../overview/facts.md#gsc-anomaly)），点击不受影响，修复后展示数下降。跨这个期间的展示 / CTR / 排名对比不可信；这段期间只比点击。写报告前先读这个页面，看有没有新的异常。
@@ -183,7 +183,7 @@ IAB 对 Post-Citation CTR 的定义：AI 引用中，把用户带到发布方网
 | 表述准确率（本文第五节） | Portrayal · Factual Inaccuracy Rate | 分母 = 已核查的事实条数 |
 | 逐条事实核查的 misrepresented 罚分 | Portrayal · Hallucination Rate | 纠错汇报可直接用这个词 |
 | `ai_referral_log` 三源下界 | Persuasion · Post-Citation CTR 的近似 | AI 引荐流量是引用后行为的下界 |
-| 缺口：回答内位置 | Prominence · Position | Search Console 的 AI 报告只有展示；位次靠探针自采 |
+| 缺口：回答内位置 | Prominence · Position | Search Console 的 AI 报告有展示、点击和 CTR（2026-12-01 起），没有回答内位置；位次靠探针自采 |
 | 缺口：Post-Citation CTR 的直接口径 | Persuasion | 用 referrer 清单、渠道组、日志三源近似，标「下界」 |
 
 ## 检查清单

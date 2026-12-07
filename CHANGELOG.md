@@ -3,6 +3,25 @@
 以后内容或结构有变更时,提升版本号并增加一条带日期的记录。
 Future content or structure changes must bump the version and add a dated entry.
 
+## 未发版
+
+- **信源工单 #35(2026-12-02 至 12-07 共 5 轮)写进参考资料**,每条都打开一手原文核对:
+  Intel issue #35 (5 daily reports, 2026-12-02 to 12-07) folded into the references, each item checked against the primary source:
+  - Search Console 生成式 AI 报告 2026-12-01 起有点击和平均 CTR;Insights 报告加生成式 AI 查询组和五档 impression share;平台属性也有这份报告;新增 property groups。事实表 `#gsc-genai`、`intake-checklists.md` 的测量地图和事实卡、`kpi-definitions.md` 等 11 个文件里「只有展示」的口径一并改掉;这份报告仍没有 API。
+    The Search Console generative AI reports have clicks and average CTR since 2026-12-01; the Insights report adds generative AI query groups with a five-band impression share; platform properties get the report; property groups are new. Every "impressions only" statement across 11 files is updated. The report still has no API.
+  - 英国用户从 Search 生成式 AI 功能点进来的自然链接带 `googsrc=ai-uk`,分析工具和日志里可以单独识别(`validation-guide.md`)。
+    Organic links clicked by UK users in Search generative AI features carry `googsrc=ai-uk`, so that traffic can be identified in analytics and logs.
+  - Preferred Sources 改名并入 Favorites(2026-12-01):工具和深链换到 `preferences/favorites`,按钮新属性 `google-favorites-btn`、文案选项 `data-label`,旧属性继续有效(`discover-news-seo.md`)。
+    Preferred Sources is now Favorites: the tool and deeplink moved to `preferences/favorites`, the button has the new `google-favorites-btn` attribute and a `data-label` option, and the old attribute keeps working.
+  - Google 删除 AI features 文档页,旧地址跳到 AI 优化指南(`geo-evidence.md`)。EEA 的 aggregator、supplier 功能和 ecosystem carousel 可出现在 AI Mode(前两者也在 AI Overviews),aggregator 和 supplier 对南非开放(`serp-feature-taxonomy.md`)。
+    Google removed the AI features page; the old URL redirects to the AI optimization guide. The EEA aggregator and supplier features and the ecosystem carousel can appear in AI Mode (the first two in AI Overviews as well), and the aggregator and supplier features are available in South Africa.
+  - Lighthouse 13.7.0(2026-12-02):`robots-txt` 审计放行 `Agentmap` 指令,ARD 实现同步上游(`agent-readiness.md`)。证据库入 arXiv 2612.00972(`geo-evidence-bank.md` 第七节第 21 条)。
+    Lighthouse 13.7.0: the `robots-txt` audit allows the `Agentmap` directive and the ARD port is synced with upstream. arXiv 2612.00972 added to the evidence bank.
+  - 搜索引擎份额更新到 StatCounter 2026-11(事实表 `#search-share` 和俄、韩、日、中、土五个市场文件);韩国单月 Google 54.86%、Naver 36.26%,先当单月读数。
+    Search engine shares updated to StatCounter 2026-11 in the fact table and the five market files; South Korea reads Google 54.86%, Naver 36.26% for the month and is treated as a single-month reading.
+  - StatCounter 的 AI chatbot 份额 2026-10 起各国同步塌(全球 ChatGPT 80.47% → 4.91%),`markets/nl.md` 记为断档,仍以 2026-09 为最后可用读数。
+    StatCounter's AI chatbot shares collapsed in every market from 2026-10 (worldwide ChatGPT 80.47% to 4.91%); `markets/nl.md` records the break and keeps 2026-09 as the last usable reading.
+
 ## 0.48.3 - 2026-11-30
 
 - **信源工单 #22(2026-11-17 至 11-30 共 13 轮)写进参考资料**,每条都打开一手原文核对:
