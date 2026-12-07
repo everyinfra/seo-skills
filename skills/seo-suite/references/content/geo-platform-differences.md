@@ -61,7 +61,7 @@
 
 | 平台 | 先做到 | 再观察 |
 |---|---|---|
-| Google AIO / AI Mode | 已索引、可带摘要；生成式 AI 开关处于「纳入」；关键事实写在可见正文 | GSC 生成式 AI 效果报告（只有展示） |
+| Google AIO / AI Mode | 已索引、可带摘要；生成式 AI 开关处于「纳入」；关键事实写在可见正文 | GSC 生成式 AI 效果报告（展示、点击、CTR；点击 2026-12-01 起） |
 | ChatGPT | 放行 OAI-SearchBot（及 WAF 白名单其 IP 段）；页面能被主流搜索引擎收录 | 抽样面板 + chatgpt.com 引荐 |
 | Perplexity | 放行 PerplexityBot 并按官方 IP 段放行 WAF | 抽样面板 + perplexity.ai 引荐 |
 | Copilot | Bing 收录；IndexNow；不加 `NOARCHIVE`/`NOCACHE` | Bing Webmaster Tools → AI Performance |
@@ -97,7 +97,7 @@ README 里的数字以本表为准。结论列：V＝原文读到；F＝原文�
 |---|---|---|
 | Yandex 是俄罗斯第一搜索引擎 | V | StatCounter 读数见[事实表](../overview/facts.md#search-share)，三套口径见 [ru.md](../markets/ru.md) |
 | 俄语信息查询 68% 有 AI 答案（applabx） | 未核 | 只找到 AppLabx 的统计汇编帖，找不到 68% 的原句 |
-| Naver 在韩国的份额 | V | 口径不同读数不同：InternetTrend 来路构成里 Naver 领先，StatCounter 页面浏览里 Google 略高（[事实表](../overview/facts.md#search-share)）。两种口径都写，见 [ko.md](../markets/ko.md) |
+| Naver 在韩国的份额 | V | 口径不同读数不同：InternetTrend 来路构成里 Naver 领先，StatCounter 页面浏览里 Google 更高（[事实表](../overview/facts.md#search-share)）。两种口径都写，见 [ko.md](../markets/ko.md) |
 | 韩国 AI 브리핑引用几乎全是 Naver 自有生态 | V | [Andgentic](https://andgentic.com/insights/what-is-naver-ai-briefing/)（2026-07-24，厂商博客）原句 "almost exclusively" |
 | 日本 AIO 出现率 76.9% | V | 见第六节 Itera 行 |
 | 日本 AI 搜索使用率 21.3% → 37.0% | V | [CyberAgent](https://www.cyberagent.co.jp/news/detail/id=33041)（2026-03-05）；更新值：[2026-08 调查](https://www.cyberagent.co.jp/news/detail/id=33787)含 AI Mode 为 52.3% |
@@ -128,7 +128,7 @@ Google 系之外的 AI 搜索入口行为不同，不套用同一套 GEO 假设�
 
 ## 七、测量口径（防误读）
 
-- **GSC 生成式 AI 效果报告**（先对部分站点开放，后对全球开放，[日期](../overview/facts.md#gsc-genai)）只有展示，没有点击、CTR、查询维度；维度只有页面、国家、日期、设备。这些数据同时计入总体效果报告，所以 AI 功能带来的点击仍然拆不出来。
+- **GSC 生成式 AI 效果报告**（先对部分站点开放，后对全球开放，[日期](../overview/facts.md#gsc-genai)）2026-12-01 起有点击、展示和平均 CTR（此前只有展示，[博文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)，核对 2026-12-07）；维度只有页面、国家、日期、设备，没有查询维度。查询只在 Insights 报告里按查询组给，带五档的 impression share，见 [intake-checklists.md](../overview/intake-checklists.md) 的事实卡。这些数据同时计入总体效果报告。
 - **Bing AI Performance**：Total Citations、Average Cited Pages、Grounding queries（抽样）、页面级引用数；2026-02 公测（[Bing 博客](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/)）。
 - **Bing AI Performance 的四项新增（2026-06-16 预览，全球）**：Intents 把 grounding queries 归到信息型、商业型、导航型、本地型等类别；Topics 把相关 grounding queries 聚成主题（2026-10 的 Topics Portfolio Beta 在此基础上，见上）；Citation Share 是你的站在同一 grounding query 下占全部被引次数的百分比；Compare 把上一个时间段叠在当前报表上。官方强调 Citation Share 只是观察指标，不暴露竞争对手域名，也不代表流量份额，分类标签在预览期可能偏宽（[Bing 博客](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)，核对 2026-11-09）。
 - **引荐流量是下界**：Ahrefs 测试发现 Copilot、Mistral、Jasper 的访问在分析工具里显示为「Direct」（[Ahrefs](https://ahrefs.com/blog/ai-traffic-study/)）。用 referrer 清单 + 服务器日志 + 分析工具三源对账，按平台分列。

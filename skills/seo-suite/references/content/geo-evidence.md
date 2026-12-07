@@ -16,10 +16,10 @@
 
 ### 官方事实（核对 2026-10-21）
 
-- **Google AI 功能**（[AI features](https://developers.google.com/search/docs/appearance/ai-features)）：页面要作为 AI Overviews / AI Mode 的链接出现，只需已被索引、且可以带摘要展示；没有额外技术要求。控制入口是 Googlebot 的 robots.txt，以及 `nosnippet`、`data-nosnippet`、`max-snippet`、`noindex`。这些流量计入 Search Console 效果报告的「网页」类型。
-- **Google 生成式 AI 优化指南**（[ai-optimization-guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)，2026-05-15 发布，2026-07-10 更新）：Google Search 不使用 llms.txt、AI 文本文件或特殊标记；不要求切块；没有理想页长；不需要为 AI 改写；追逐不真实的提及作用有限；结构化数据不是必需项，也没有专用 schema。为每个 fan-out 变体批量建页、以操纵排名或 AI 回答，违反规模化内容滥用政策。站点还必须在 Search Console 中处于「纳入生成式 AI 功能」状态。
+- **Google AI 功能**（[AI features](https://developers.google.com/search/docs/appearance/ai-features)）：页面要作为 AI Overviews / AI Mode 的链接出现，只需已被索引、且可以带摘要展示；没有额外技术要求。控制入口是 Googlebot 的 robots.txt，以及 `nosnippet`、`data-nosnippet`、`max-snippet`、`noindex`。这些流量计入 Search Console 效果报告的「网页」类型。2026-12-02 Google 删除这份 AI features 页面,旧地址跳转到下一条的优化指南;控制手段另见 [gen-ai-controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)（[文档更新记录](https://developers.google.com/search/updates)，核对 2026-12-07）。本库其他文件里的旧链接仍会跳转。
+- **Google 生成式 AI 优化指南**（[ai-optimization-guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)，2026-05-15 发布，2026-07-10 更新；2026-12-01 加 Search Console 测量建议，12-02 并入原 AI features 页）：Google Search 不使用 llms.txt、AI 文本文件或特殊标记；不要求切块；没有理想页长；不需要为 AI 改写；追逐不真实的提及作用有限；结构化数据不是必需项，也没有专用 schema。为每个 fan-out 变体批量建页、以操纵排名或 AI 回答，违反规模化内容滥用政策。站点还必须在 Search Console 中处于「纳入生成式 AI 功能」状态。
 - **Google 政策**：2026-05-15 起，垃圾内容政策明确适用于生成式 AI 回答；2026-06-15 起，指南补充 llms.txt 不会正面或负面影响 Google 可见性（[文档更新记录](https://developers.google.com/search/updates)）。
-- **Search Console**：[Search generative AI 控制](https://support.google.com/webmasters/answer/16908024)（全球开放日期见[事实表](../overview/facts.md#gsc-genai)，路径「设置 → Search generative AI」）可纳入或排除 AI Overviews、AI Mode 和 Discover 的生成式功能。排除通常 1–2 天生效。它不管训练；训练控制用 Google-Extended。[生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139)（先对部分站点开放，后对全球开放，[日期](../overview/facts.md#gsc-genai)）只有展示次数，维度是页面、国家、日期、设备；这些数据同时计入总体效果报告，AI 功能带来的点击仍拆不出来。
+- **Search Console**：[Search generative AI 控制](https://support.google.com/webmasters/answer/16908024)（全球开放日期见[事实表](../overview/facts.md#gsc-genai)，路径「设置 → Search generative AI」）可纳入或排除 AI Overviews、AI Mode 和 Discover 的生成式功能。排除通常 1–2 天生效。它不管训练；训练控制用 Google-Extended。[生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139)（先对部分站点开放，后对全球开放，[日期](../overview/facts.md#gsc-genai)）2026-12-01 起有点击、展示和平均 CTR（此前只有展示，[博文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)），维度是页面、国家、日期、设备；这些数据同时计入总体效果报告。
 - **Bing / Copilot**（[Bing Webmaster Guidelines](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)）：Bing 与 Copilot 共用抓取、索引、排名基础。指南原话：GEO「does not guarantee grounding or citations」。`NOARCHIVE` 让内容不进 Copilot 回答和 grounding；`NOCACHE` 只允许使用网址、标题和摘要。结构化数据不保证可见性。面向语言模型的 prompt injection 会被降权或移除。
 - **第三方工具**（[Google 指南](https://developers.google.com/search/docs/fundamentals/third-party-seo)，2026-06-05）：第三方工具拿不到 Google 内部排名数据；Google 不评估第三方服务；用工具不保证排名。本套件的评分器一律标注为「启发式」。
 - **内容自查**：Google [有用内容指南](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) 用「Who / How / Why」自查：署名能否链到作者背景；AI 辅助过程是否该披露；内容是否为人而写。指南明确：Google 没有偏好的字数（原文「No, we don't.」）；自查问题里把「改页面日期装作新鲜」列为不该做的事。
@@ -108,7 +108,7 @@ Google [关于新顶级域名的说明](https://developers.google.com/search/blo
 - 先核访问、索引指令、canonical、内链、正文与字段事实，再讨论 AI 引用。
 - llms.txt 可服务确实读它的工具（多为编码 agent）；Google Search 不使用它。不为「AI 加权」默认增加 `.well-known/ai.txt` 或另一份 FAQ JSON，避免多份事实漂移。见 [llms-txt-guide.md](llms-txt-guide.md)。
 - 搜索型、训练型、用户触发型爬虫分开定策略（见 [geo-platform-differences.md](geo-platform-differences.md) 第三节）；不为 SEO 擅自放开所有爬虫。
-- 官方测量面：Google「生成式 AI 效果报告」（只有展示）；Bing Webmaster Tools「AI Performance」（引用数、被引页面、grounding queries，2026-02 公测）；Yandex Webmaster「Видимость сайта в Алисе AI」（SoV）；Naver「AI 브리핑 인용수」。各家口径不同，不合并。
+- 官方测量面：Google「生成式 AI 效果报告」（展示、点击、CTR；点击 2026-12-01 起）；Bing Webmaster Tools「AI Performance」（引用数、被引页面、grounding queries，2026-02 公测）；Yandex Webmaster「Видимость сайта в Алисе AI」（SoV）；Naver「AI 브리핑 인용수」。各家口径不同，不合并。
 - 自己的抽样记录查询、语言/地域、产品/模型、时间、是否联网、引用 URL 与原始回答。提到品牌不等于引用；多条搜索链重合不等于多份独立证据。
 - 固定问题集与取样协议；区分抓取、索引、展示、引用、点击、转化。用重复观测和对照/分批发布减少混杂。改完本地 HTML 只能叫工程验收。
 - 外部监测失败、缺链、旧快照单独标明；一次缺失不等于长期不可见。

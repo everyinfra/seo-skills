@@ -92,21 +92,22 @@
 
 | 表面 | 第一方可见性指标 | 点击/流量指标 | 不存在项 |
 |---|---|---|---|
-| Google AIO+AI Mode | GSC「生成式 AI 效果报告」:impressions 按 page/country/date/device([帮助页](https://support.google.com/webmasters/answer/16984139)) | **GA4 Organic Search 内,不可分** | AI 报告内的 clicks/CTR/queries(帮助页只列展示数) |
+| Google AIO+AI Mode | GSC「生成式 AI 效果报告」:impressions 按 page/country/date/device([帮助页](https://support.google.com/webmasters/answer/16984139));Insights 报告的生成式 AI 查询组和 impression share(五档区间) | GSC 生成式 AI 报告的 clicks、CTR(2026-12-01 起);**GA4 里仍在 Organic Search 内**,只有英国用户的流量能按 `googsrc=ai-uk` 拆出来([validation-guide](../technical/validation-guide.md)) | 逐条查询(只给查询组);这份报告的 API |
 | Copilot/Bing 及伙伴 AI | Bing WMT AI Performance:citations、grounding queries([2026-02-10 公测](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/));Intents/Topics/Citation Share/Compare([2026-06-16 起 preview](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)) | GA4 AI Assistant 通道 | 排名、权威、重要性(Bing 帮助页写明该报告只显示被引用次数,不衡量这些) |
 | Google Shopping(AI Mode/Gemini app) | Merchant Center AI performance insights([帮助页](https://support.google.com/merchants/answer/17200695):目前只对澳大利亚、加拿大、印度、新西兰和美国的 Merchant Center 账户、英文查询开放,先在账户里确认) | MC/Ads 转化报表 | 逐查询引用明细 |
 | ChatGPT/Claude/Perplexity/Gemini app | **无第一方引用报告**——只有合成探针,标注为探针 | GA4 AI Assistant 通道 | 一切官方引用/展示数 |
 
 **三源对账纪律**:探针(引擎*可能*怎么说)/GSC(实际展示了什么)/GA4(实际点来了多少)——健康项目三者同涨;两两发散即诊断信号:GSC≫探针→查询集太窄要扩;探针有而 GSC 少→主题搜索量低,转移 AEO 精力。探针分与第一方数永远分列两列各自标源标日期,背离(如 Citation Share 降而探针分升)按 finding 上报,不许平均掉。
 
-### GSC 生成式 AI 效果报告 事实卡(核对 2026-10-21)
+### GSC 生成式 AI 效果报告 事实卡(核对 2026-10-21;点击、查询组两条核对 2026-12-07)
 
-来源:[Search Central 博文](https://developers.google.com/search/blog)、[帮助页](https://support.google.com/webmasters/answer/16984139)、[multimodal 博文 2026-09-24](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc)。
+来源:[Search Central 博文](https://developers.google.com/search/blog)、[2026-12-01 博文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)、[帮助页](https://support.google.com/webmasters/answer/16984139)、[multimodal 博文 2026-09-24](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc)。
 
 - 先给一部分站点,**后对全球所有站点开放**([日期](facts.md#gsc-genai))。Search 报告含 AI Overviews 和 AI Mode;Discover 另有一份独立报告。
-- 默认只给**展示(impressions)**;维度:页面、国家、日期、设备;日期粒度含小时、天、周、月。帮助页只写了导出按钮(图表与表格),没写 API。**2026-10-21 在官方页面找不到 API 说明;自动化前先复核 Search Console API 更新记录。** 2026-11-30 复核:Search Analytics API 的 `type` 取值里仍没有生成式 AI 报告。
+- 指标:**点击、展示、CTR**(2026-12-01 起加点击和平均 CTR,Search 和 Discover 两份报告都加;此前只有展示);维度:页面、国家、日期、设备;日期粒度含小时、天、周、月。帮助页只写了导出按钮(图表与表格),没写 API。**2026-10-21 在官方页面找不到 API 说明;自动化前先复核 Search Console API 更新记录。** 2026-11-30 复核:Search Analytics API 的 `type` 取值里仍没有生成式 AI 报告。2026-12-07 复核:12-01 博文和帮助页都没提 API。
 - **2026-11-16 API 新增三项**([博文](https://developers.google.com/search/blog/2026/11/search-analytics-api-update)、[API 文档](https://developers.google.com/webmaster-tools/v1/searchanalytics/query),核对 2026-11-30):`brandedClassification` 品牌 / 非品牌分组和过滤(口径见 [kpi-definitions.md](../monitoring/kpi-definitions.md) 品牌一条);`type: webMultimodal`(Lens、Circle to Search、上传图片);`filterLists` 一次传多个国家或设备(同一维度不能同时出现在 `filters` 和 `filterLists`)。开局取数时,多市场站点用 `filterLists` 一次拉区域,不再逐国请求。
-- **点击数据(未公布,不改口径)**:行业媒体 2026-11-29 引匿名来源称,几周内会给这份报告加点击([SER](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html));「英国 CMA 要求 12-03 前提供」是从业者在社交媒体的说法,CMA 的 fair ranking 要求页上没核到这个日期。2026-11-30 帮助页仍只写展示。上线后先记首个有点击数据的日期,前后不做环比。
+- **2026-12-01 四项更新**([博文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)、[帮助页](https://support.google.com/webmasters/answer/16984139),核对 2026-12-07):①两份生成式 AI 报告加点击和平均 CTR。②Insights 报告「Queries leading to your site」多一张 Generative AI features 卡:把语义相近的查询并成查询组(top、trending up、trending down),每组给展示数和 impression share。impression share 是该组查询的生成式 AI 回答里至少带一个你站链接的占比,只对展示超过 100 的组显示,分五档(0–20% 到 80–100%)。Google 说明出于隐私不给单条查询。③平台属性(YouTube、Instagram、TikTok、X)也有生成式 AI 报告。④property groups:同一品牌的网站和平台属性自动归成一组,一页看合计点击、展示和各属性的贡献。
+- **怎么用(本套件口径)**:点击从 2026-12-01 起记,官方没说历史是否回填,12-01 前后不做环比;impression share 是区间不是点值,只记档位变化;查询组不是查询,不和效果报告的查询表逐条对。2026-11-29 行业媒体「几周内加点击」的传闻([SER](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html))至此落地。
 - 同一站点在一次生成式 AI 结果里出现多个链接,图表按属性只算一次展示;按页面分组时按页面聚合。和经典结果的展示口径不同,**不要一比一对比**(本套件口径)。
 - **2026-09-24 起**,效果报告和这份报告都多了「Web: multimodal」搜索类型(Lens、Circle to Search、上传图片、Chrome 右键搜图)。官方没说明历史数据是否回填,所以 9 月前后做环比,先分别按「Web: text-based」和「Web: multimodal」导出再比(本套件口径)。
 - 已知记录:2026-08-13 至 08-17 有日志错误,生成式 AI 报告的展示偏低([数据异常记录](https://support.google.com/webmasters/answer/6211453))。

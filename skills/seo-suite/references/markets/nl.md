@@ -86,7 +86,7 @@
 
 ## 四、AI-GEO
 
-- StatCounter NL AI chatbot(2026-09):ChatGPT 82.70%、Gemini 9.01%、Copilot 3.64%、Perplexity 3.10%、Claude 1.52%。2026 年 9 个月里 ChatGPT 区间 73.12%–82.70%。旧稿的「83.56%(内部采样口径)」读不到,已删。
+- StatCounter NL AI chatbot(2026-09):ChatGPT 82.70%、Gemini 9.01%、Copilot 3.64%、Perplexity 3.10%、Claude 1.52%。2026 年 9 个月里 ChatGPT 区间 73.12%–82.70%。旧稿的「83.56%(内部采样口径)」读不到,已删。**2026-10 起这组数断档,不要接着用**(2026-12-07 读 CSV):荷兰 ChatGPT 2026-10 52.20%、2026-11 14.83%,Gemini 31.13% → 60.96%;全球、美国、德国同一时间同样塌(全球 ChatGPT 80.47% → 51.03% → 4.91%)。各国同步塌,更像 StatCounter 来路统计的口径或采集变了,不像真实使用份额的变化;StatCounter 没有公开原因。本库仍以 2026-09 为最后可用读数;要写荷兰 AI 份额,另找 Similarweb 一类访问量口径并注明。
 - 证据阶梯六级分开记(eligible → retrieved → cited → mentioned → recommended → converted),见 `content/geo-evidence.md`。
 - Bing 索引喂 Copilot;ChatGPT 的检索来源以 `content/geo-platform-differences.md` 为准。
 
