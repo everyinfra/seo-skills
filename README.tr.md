@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.48.3-brightgreen" alt="version 0.48.3">
+  <img src="https://img.shields.io/badge/version-0.48.4-brightgreen" alt="version 0.48.4">
   <img src="https://img.shields.io/badge/license-Apache--2.0-brightgreen" alt="Apache-2.0">
   <img src="https://img.shields.io/badge/markets-18-brightgreen" alt="18 dil pazarı">
   <img src="https://img.shields.io/badge/dependencies-Python_stdlib_only-brightgreen" alt="Yalnızca Python standart kütüphanesi">
@@ -30,7 +30,7 @@ curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.
 
 > [EveryInfra](https://everyinfra.com/en) tarafından sürdürülmektedir. Bir görev canlı veri gerektirdiğinde EveryInfra bir [web arama API'si](https://everyinfra.com/en/products/search) (17 araç) ve [90 platform için veri API'leri](https://everyinfra.com/en/market) sunar; ancak bu Beceri bunlara bağımlı değildir.
 
-EveryInfra SEO Skills sürüm `0.48.3`, Apache-2.0 lisansı altındadır. Tek bir SEO / GEO çalışma tezgâhı Becerisi: `seo-suite` — talimatlar, referans notları ve çıktı şablonları. Model çağrısı yok, dahili sağlayıcı yok, API anahtarı yok, çalışma zamanı bağımlılığı yok. Model ve kotası halihazırda kullandığınız yapay zekâ aracına aittir.
+EveryInfra SEO Skills sürüm `0.48.4`, Apache-2.0 lisansı altındadır. Tek bir SEO / GEO çalışma tezgâhı Becerisi: `seo-suite` — talimatlar, referans notları ve çıktı şablonları. Model çağrısı yok, dahili sağlayıcı yok, API anahtarı yok, çalışma zamanı bağımlılığı yok. Model ve kotası halihazırda kullandığınız yapay zekâ aracına aittir.
 
 **Fark yaratan nokta: tek geçişte küresel SEO/GEO.** Dünya çapında ürün yayımlayan ekipler bir düzine tek pazarlı araç istemez. Bu paket **18 dil pazarını** tek çalışma tezgâhında pazar pazar puanlar: Çince, İngilizce, Rusça (Yandex/Alice), Korece (<img src="assets/icons/naver.svg" width="16" height="16" alt=""> Naver/AI Briefing), Japonca (Yahoo! Japan + Bing + AI Overviews), İspanyolca (es-419 LatAm ayrımları), Portekizce (Brezilya = <img src="assets/icons/codex.svg" width="16" height="16" alt=""> ChatGPT'nin en güçlü pazarı), Arapça (RTL + MSA vs lehçeler), Fransızca (Bill 96), Almanca (DACH Sie/du), Endonezce (baku vs gaul), Hintçe (Hinglish üç alfabe gerçeği), İtalyanca (kendi yerel ayarı olarak it-CH), Türkçe (ikinci bir Yandex pazarı, ~%26), Vietnamca (aksan varyantları + Coc Cốc), Tayca (boşluksuz yazı segmentasyonu), Lehçe (aksan kanonikleştirme), Felemenkçe (Flaman nl-BE). Küresel yetenek ayrı bir modül değil, **her yetenek setinin içine işlenmiştir** — omurgası `overview/multilingual-workflow.md` dosyasıdır.
 
