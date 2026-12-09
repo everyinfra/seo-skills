@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T11:50:55.171960+00:00",
+ "checked_at": "2026-12-09T12:42:49.326556+00:00",
  "sources": {
   "google-blog": {
    "top": "How to be heard within the AI search conversation",
@@ -19,8 +19,8 @@
    "ts": "2026-12-01T17:20:55.853787+00:00"
   },
   "google-updates": {
-   "hash": "f405765581f1a3056d2d7d631340912e",
-   "ts": "2026-12-08T11:50:38.718427+00:00"
+   "hash": "5c88b40f2a4af553e71ed05b1b5464d1",
+   "ts": "2026-12-09T12:42:25.406693+00:00"
   },
   "gsc-announce": {
    "top": "How to be heard within the AI search conversation",
@@ -69,8 +69,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "73b71bdb02c61fd3b1b47ce114d6a54c",
-   "ts": "2026-12-08T11:50:40.574274+00:00"
+   "hash": "eef7865bb552406ee8c3fec3c5558c0d",
+   "ts": "2026-12-09T12:42:28.630306+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -93,16 +93,16 @@
    "ts": "2026-11-25T09:48:02.161269+00:00"
   },
   "anthropic-crawl": {
-   "hash": "16733e40094b23e1c4dfc13609f2fa5b",
-   "ts": "2026-12-05T08:59:03.370185+00:00"
+   "hash": "e0eb6eddb18c8e87bb6b9584bd6a3378",
+   "ts": "2026-12-09T12:42:29.552350+00:00"
   },
   "schema-org": {
    "hash": "f1962f5d41ff0c11e5a16f8256512648",
    "ts": "2026-12-08T11:50:41.309414+00:00"
   },
   "crux": {
-   "hash": "ce7bb1c1fd922c2097d093dec704ee82",
-   "ts": "2026-12-08T11:50:41.775138+00:00"
+   "hash": "47cc891b4bab02d8a634f9e6dd5a7e90",
+   "ts": "2026-12-09T12:42:30.659273+00:00"
   },
   "yandex-wm": {
    "hash": "758b86c27c3a999f35eb5cfbbc22152e",
@@ -113,29 +113,25 @@
    "ts": "2026-12-04T01:58:13.581150+00:00"
   },
   "baidu-ziyuan": {
-   "hash": "c2c3c9a9a7b1a793b8e41b51083069c5",
-   "ts": "2026-12-01T17:21:09.621515+00:00"
+   "hash": "ec7361969c86214276dcff6d6cc50d96",
+   "ts": "2026-12-09T12:42:38.758774+00:00"
   },
   "statcounter-search": {
-   "hash": "a5abc0a975dde269d8ced3bda4b45b0d",
-   "ts": "2026-12-08T11:50:52.675654+00:00"
+   "hash": "d34a5501e4d213fc3e247d799ee62337",
+   "ts": "2026-12-09T12:42:44.267711+00:00"
   },
   "statcounter-ai": {
    "hash": "21abb6299feed129b300ab04eba7b12a",
-   "ts": "2026-12-08T11:50:52.887330+00:00"
+   "ts": "2026-12-09T12:42:45.130836+00:00",
+   "unstable_streak": 1
   },
   "semrush-sensor": {
    "hash": "a1326e7e2e35bebd9c416d6a55566974",
    "ts": "2026-12-08T11:50:53.579143+00:00"
   },
   "seroundtable": {
-   "top": "Google Unleashed The December 2026 Spam Update",
+   "top": "Google Shopping Ads With AI Label",
    "seen": [
-    "Google Documents Previously Undocumented Crawlers & Fetchers",
-    "Google: Connect Apps To Search In Return For Personal Responses",
-    "Google Posts FAQs on Back Button Hijacking Spam",
-    "Daily Search Forum Recap: November 23, 2026",
-    "Google On How Links Are Selected & Shown In AI Overviews & AI Mode",
     "New Google Search Ranking Hub, Ranking Principles, Feedback & AI Training Control",
     "Google December 2026 Core Update Preannounced - Complex Queries & Personalization",
     "Daily Search Forum Recap: November 24, 2026",
@@ -180,9 +176,14 @@
     "Unified Pricing View In Google Merchant Center",
     "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
     "Google Search Console Precision Improvements In Branded Query Classification",
-    "Bing Search Hanukkah Dreidel Game"
+    "Bing Search Hanukkah Dreidel Game",
+    "Google Shopping Ads With AI Label",
+    "Google Search Iterating To Get It Right For Creators",
+    "ChatGPT Business Hub Disables Updating Logo",
+    "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
+    "Google: How & What People Searched In 2026"
    ],
-   "ts": "2026-12-08T11:50:54.079935+00:00"
+   "ts": "2026-12-09T12:42:46.706655+00:00"
   },
   "google-docs-rss": {
    "top": "Ported still-relevant guidance from 2006 blog posts",
@@ -241,7 +242,7 @@
    "ts": "2026-11-06T07:54:00.066950+00:00"
   },
   "cloudflare-blog": {
-   "top": "Introducing Search for Agents",
+   "top": "Making sites using Cloudflare easier to find",
    "seen": [
     "Agents aren\u2019t humans (but they kinda are)",
     "See the agents, set the terms: new visibility and control for personal agents",
@@ -250,20 +251,22 @@
     "Adapting to AI penetration testing orchestrators: The Modern Security Model",
     "See the agents, set the terms: New visibility and control for personal agents",
     "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-    "Introducing Search for Agents"
+    "Introducing Search for Agents",
+    "Making sites using Cloudflare easier to find"
    ],
-   "ts": "2026-11-26T09:29:07.747688+00:00"
+   "ts": "2026-12-09T12:42:47.187233+00:00"
   },
   "openai-news": {
-   "top": "ChatGPT Ads increases its market presence in 44 countries",
+   "top": "Perplexity builds and secures AI search with Codex and Daybreak",
    "seen": [
     "Flipsnack grows product signups with conversion optimization",
     "Making it easier for websites to express AI training preferences",
     "Evernote turns AI-driven discovery into paid subscriptions",
     "ChatGPT Ads increases its market presence in 44 countries",
-    "How VistaPrint helps small businesses get the word out"
+    "How VistaPrint helps small businesses get the word out",
+    "Perplexity builds and secures AI search with Codex and Daybreak"
    ],
-   "ts": "2026-11-18T08:30:36.262696+00:00"
+   "ts": "2026-12-09T12:42:47.387640+00:00"
   },
   "bing-search-blog": {
    "top": "Your choice: Turn AI answers on or off in Bing",
