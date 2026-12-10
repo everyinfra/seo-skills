@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-12-09T12:42:49.326556+00:00",
+ "checked_at": "2026-12-10T15:20:50.542655+00:00",
  "sources": {
   "google-blog": {
-   "top": "How to be heard within the AI search conversation",
+   "top": "Generative AI performance data and platform properties in the Search Console API",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -14,16 +14,17 @@
     "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
     "New filtering and reporting capabilities in the Search Analytics API",
     "How to be heard within the AI search conversation",
-    "Deeper insights into your Search generative AI and property group performance in Search Console"
+    "Deeper insights into your Search generative AI and property group performance in Search Console",
+    "Generative AI performance data and platform properties in the Search Console API"
    ],
-   "ts": "2026-12-01T17:20:55.853787+00:00"
+   "ts": "2026-12-10T15:20:25.735690+00:00"
   },
   "google-updates": {
    "hash": "5c88b40f2a4af553e71ed05b1b5464d1",
    "ts": "2026-12-09T12:42:25.406693+00:00"
   },
   "gsc-announce": {
-   "top": "How to be heard within the AI search conversation",
+   "top": "Generative AI performance data and platform properties in the Search Console API",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -35,16 +36,17 @@
     "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
     "New filtering and reporting capabilities in the Search Analytics API",
     "How to be heard within the AI search conversation",
-    "Deeper insights into your Search generative AI and property group performance in Search Console"
+    "Deeper insights into your Search generative AI and property group performance in Search Console",
+    "Generative AI performance data and platform properties in the Search Console API"
    ],
-   "ts": "2026-12-01T17:20:56.929926+00:00"
+   "ts": "2026-12-10T15:20:26.348659+00:00"
   },
   "status-dashboard": {
-   "hash": "ed46c5248c9f0eb38729d322e760f1e2",
-   "ts": "2026-12-08T11:50:39.394836+00:00"
+   "hash": "fe3e4bf2e923979d7346f29251365e15",
+   "ts": "2026-12-10T15:20:26.490100+00:00"
   },
   "lighthouse": {
-   "top": "v13.7.0",
+   "top": "v13.8.0",
    "seen": [
     "Lantern Test Data",
     "v13.5.0",
@@ -52,9 +54,10 @@
     "v13.4.0",
     "v13.3.0",
     "v13.6.0",
-    "v13.7.0"
+    "v13.7.0",
+    "v13.8.0"
    ],
-   "ts": "2026-12-02T22:40:53.411715+00:00"
+   "ts": "2026-12-10T15:20:27.445951+00:00"
   },
   "bing-wm": {
    "top": "Introducing Topics Portfolio (Beta) in AI Performance",
@@ -69,8 +72,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "eef7865bb552406ee8c3fec3c5558c0d",
-   "ts": "2026-12-09T12:42:28.630306+00:00"
+   "hash": "8b41577d48d95c054092f5ed6bb71fc0",
+   "ts": "2026-12-10T15:20:27.671527+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -105,38 +108,32 @@
    "ts": "2026-12-09T12:42:30.659273+00:00"
   },
   "yandex-wm": {
-   "hash": "758b86c27c3a999f35eb5cfbbc22152e",
-   "ts": "2026-12-04T01:58:11.324482+00:00"
+   "hash": "2755320a0eecf88c8a7d34d96f146bb3",
+   "ts": "2026-12-10T15:20:30.658110+00:00"
   },
   "naver-wm": {
    "hash": "c7cecc3dbbf0817fc2c170b41be174ca",
    "ts": "2026-12-04T01:58:13.581150+00:00"
   },
   "baidu-ziyuan": {
-   "hash": "ec7361969c86214276dcff6d6cc50d96",
-   "ts": "2026-12-09T12:42:38.758774+00:00"
+   "hash": "e666f82e91325fa76165b5ec678abeee",
+   "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "d34a5501e4d213fc3e247d799ee62337",
-   "ts": "2026-12-09T12:42:44.267711+00:00"
+   "hash": "64d9ec63bd1bf695c1f30058940352b2",
+   "ts": "2026-12-10T15:20:46.022949+00:00"
   },
   "statcounter-ai": {
-   "hash": "21abb6299feed129b300ab04eba7b12a",
-   "ts": "2026-12-09T12:42:45.130836+00:00",
-   "unstable_streak": 1
+   "hash": "f249a434e24511c0a820ed6454c01ef7",
+   "ts": "2026-12-10T15:20:46.940019+00:00"
   },
   "semrush-sensor": {
-   "hash": "a1326e7e2e35bebd9c416d6a55566974",
-   "ts": "2026-12-08T11:50:53.579143+00:00"
+   "hash": "a8b5930834a4913dc69ea1504590d78c",
+   "ts": "2026-12-10T15:20:47.705098+00:00"
   },
   "seroundtable": {
-   "top": "Google Shopping Ads With AI Label",
+   "top": "Daily Search Forum Recap: December 10, 2026",
    "seen": [
-    "New Google Search Ranking Hub, Ranking Principles, Feedback & AI Training Control",
-    "Google December 2026 Core Update Preannounced - Complex Queries & Personalization",
-    "Daily Search Forum Recap: November 24, 2026",
-    "Google November 2026 Core Update Has Completed Rolling Out - What Happened?",
-    "ChatGPT Ads New Call-To-Actions, Business Agents Beyond US, More Audience Metrics & More",
     "Daily Search Forum Recap: November 25, 2026",
     "Google Ads Encourages Dynamically Scoring Conversion Values Hack",
     "Bing Image Search Ask Visual Search Button",
@@ -181,12 +178,17 @@
     "Google Search Iterating To Get It Right For Creators",
     "ChatGPT Business Hub Disables Updating Logo",
     "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
-    "Google: How & What People Searched In 2026"
+    "Google: How & What People Searched In 2026",
+    "Daily Search Forum Recap: December 10, 2026",
+    "Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting",
+    "Google AI Mode Tests URLs On Sponsored Results",
+    "Bots Impacting Google Search Console Performance Reports",
+    "Google Search Stock Charts Links To AI Generated Financial Research"
    ],
-   "ts": "2026-12-09T12:42:46.706655+00:00"
+   "ts": "2026-12-10T15:20:48.955463+00:00"
   },
   "google-docs-rss": {
-   "top": "Ported still-relevant guidance from 2006 blog posts",
+   "top": "Updated guidance on allowing Googlebot to fetch explicit video files",
    "seen": [
     "Updating the Indexing API quota page",
     "Added documentation on the UGC Fresh Data Program",
@@ -211,9 +213,10 @@
     "Updated preferred sources and Search profile documentation for favorites",
     "Added button label options and a new button attribute to the favorites documentation",
     "Bringing the aggregator and supplier features to AI Mode and AI Overviews",
-    "Ported still-relevant guidance from 2006 blog posts"
+    "Ported still-relevant guidance from 2006 blog posts",
+    "Updated guidance on allowing Googlebot to fetch explicit video files"
    ],
-   "ts": "2026-12-08T11:50:53.877756+00:00"
+   "ts": "2026-12-10T15:20:48.220028+00:00"
   },
   "openai-bots-rss": {
    "hash": "f237661cad613ae8cbd3da9f508b2565",
