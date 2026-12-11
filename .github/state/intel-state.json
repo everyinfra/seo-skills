@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T15:20:50.542655+00:00",
+ "checked_at": "2026-12-11T16:20:49.093365+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -20,8 +20,8 @@
    "ts": "2026-12-10T15:20:25.735690+00:00"
   },
   "google-updates": {
-   "hash": "5c88b40f2a4af553e71ed05b1b5464d1",
-   "ts": "2026-12-09T12:42:25.406693+00:00"
+   "hash": "2bf23390ea5f72f1242057bc0693bcf5",
+   "ts": "2026-12-11T16:20:33.658557+00:00"
   },
   "gsc-announce": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -72,8 +72,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "8b41577d48d95c054092f5ed6bb71fc0",
-   "ts": "2026-12-10T15:20:27.671527+00:00"
+   "hash": "1e9ddac923b65919f574f0e57ae759df",
+   "ts": "2026-12-11T16:20:35.286133+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -104,8 +104,8 @@
    "ts": "2026-12-08T11:50:41.309414+00:00"
   },
   "crux": {
-   "hash": "47cc891b4bab02d8a634f9e6dd5a7e90",
-   "ts": "2026-12-09T12:42:30.659273+00:00"
+   "hash": "9cee3f2051c59755791d1ff9ce27a940",
+   "ts": "2026-12-11T16:20:36.365789+00:00"
   },
   "yandex-wm": {
    "hash": "2755320a0eecf88c8a7d34d96f146bb3",
@@ -120,25 +120,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "64d9ec63bd1bf695c1f30058940352b2",
-   "ts": "2026-12-10T15:20:46.022949+00:00"
+   "hash": "65b548046564a62621ec97f269ab9709",
+   "ts": "2026-12-11T16:20:45.708842+00:00"
   },
   "statcounter-ai": {
-   "hash": "f249a434e24511c0a820ed6454c01ef7",
-   "ts": "2026-12-10T15:20:46.940019+00:00"
+   "hash": "abdae36f88df36a61ae0ffda79d61133",
+   "ts": "2026-12-11T16:20:46.008782+00:00"
   },
   "semrush-sensor": {
    "hash": "a8b5930834a4913dc69ea1504590d78c",
    "ts": "2026-12-10T15:20:47.705098+00:00"
   },
   "seroundtable": {
-   "top": "Daily Search Forum Recap: December 10, 2026",
+   "top": "Daily Search Forum Recap: December 11, 2026",
    "seen": [
-    "Daily Search Forum Recap: November 25, 2026",
-    "Google Ads Encourages Dynamically Scoring Conversion Values Hack",
-    "Bing Image Search Ask Visual Search Button",
-    "Google Image Collections & Saved Items Adds Ask Anything AI Mode",
-    "Ask Jeeves At Macy's Thanksgiving Day Parade (Old Photos)",
     "Google Local Pack No Reviews Bug",
     "Google On When To Fix 404 Errors & Updates 404 & Sitemaps Docs",
     "Daily Search Forum Recap: November 27, 2026",
@@ -183,9 +178,14 @@
     "Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting",
     "Google AI Mode Tests URLs On Sponsored Results",
     "Bots Impacting Google Search Console Performance Reports",
-    "Google Search Stock Charts Links To AI Generated Financial Research"
+    "Google Search Stock Charts Links To AI Generated Financial Research",
+    "Daily Search Forum Recap: December 11, 2026",
+    "Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing",
+    "Google Pre-Core Update Search Volatility Hits Hard",
+    "Google AI Overviews External Links Drops To 15% After Reaching 70%",
+    "Google AI Mode Where To Learn More Cards"
    ],
-   "ts": "2026-12-10T15:20:48.955463+00:00"
+   "ts": "2026-12-11T16:20:47.093916+00:00"
   },
   "google-docs-rss": {
    "top": "Updated guidance on allowing Googlebot to fetch explicit video files",
@@ -307,15 +307,16 @@
    "ts": "2026-11-17T09:10:44.804980+00:00"
   },
   "google-shopping-blog": {
-   "top": "An intelligent new shopping cart",
+   "top": "UCP checkout expands across Google and more platforms",
    "seen": [
     "An intelligent new shopping cart",
     "Boost your holiday sales with these agentic commerce updates",
     "Rethink 2026",
     "The latest AI news we announced in May 2026",
-    "Catch up on 12 major I/O 2026 moments"
+    "Catch up on 12 major I/O 2026 moments",
+    "UCP checkout expands across Google and more platforms"
    ],
-   "ts": "2026-11-06T07:54:01.662474+00:00"
+   "ts": "2026-12-11T16:20:48.986463+00:00"
   },
   "arxiv-geo": {
    "top": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
