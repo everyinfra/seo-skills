@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T16:20:49.093365+00:00",
+ "checked_at": "2026-12-12T15:34:07.483009+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -20,8 +20,8 @@
    "ts": "2026-12-10T15:20:25.735690+00:00"
   },
   "google-updates": {
-   "hash": "2bf23390ea5f72f1242057bc0693bcf5",
-   "ts": "2026-12-11T16:20:33.658557+00:00"
+   "hash": "906a439ead9ebe1f289e2d7024423257",
+   "ts": "2026-12-12T15:33:49.520484+00:00"
   },
   "gsc-announce": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -72,8 +72,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "1e9ddac923b65919f574f0e57ae759df",
-   "ts": "2026-12-11T16:20:35.286133+00:00"
+   "hash": "96f73a970f0749654a792c44d15cdba7",
+   "ts": "2026-12-12T15:33:51.403079+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -120,12 +120,12 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "65b548046564a62621ec97f269ab9709",
-   "ts": "2026-12-11T16:20:45.708842+00:00"
+   "hash": "9a4eade9529838e2751b5e9360daafcb",
+   "ts": "2026-12-12T15:34:02.383567+00:00"
   },
   "statcounter-ai": {
-   "hash": "abdae36f88df36a61ae0ffda79d61133",
-   "ts": "2026-12-11T16:20:46.008782+00:00"
+   "hash": "737a1eb95a7abdcb4bb49ebf54194f61",
+   "ts": "2026-12-12T15:34:03.134531+00:00"
   },
   "semrush-sensor": {
    "hash": "a8b5930834a4913dc69ea1504590d78c",
