@@ -1,0 +1,26 @@
+{
+ "generated": "2026-12-13T17:39:23",
+ "site": "https://github.com/everyinfra/seo-skills",
+ "market": null,
+ "curr_run": 68,
+ "prev_run": 67,
+ "baseline_run": 61,
+ "baseline_missing": false,
+ "baseline_kind_mismatch": false,
+ "alerts": [],
+ "healed": [],
+ "suppressed": [],
+ "inhibited": [],
+ "accepted": 0,
+ "slo": null,
+ "counts": {
+  "critical": 0,
+  "warn": 0,
+  "info": 0,
+  "low": 0
+ },
+ "persisted": {
+  "inserted": [],
+  "resolved": []
+ }
+}
