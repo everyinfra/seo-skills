@@ -1,7 +1,7 @@
 # AI 爬虫政策参考（robots.txt 决策）
 
 > 用途：回答「robots.txt 里该放行或禁止哪些 AI 爬虫」。
-> 口径：bot 名、用途、是否遵守 robots.txt、IP 表，一律以运营方官方页为准。2026-10-18 逐个打开核对，复核于 2026-11-05（补 OpenAI 训练信号、Cloudflare 2026-09-15 新默认、微软 2027-02-01 起的训练与 grounding 新偏好）。没有官方页的 bot 标「第三方观察」。「决策」类内容是本套件口径。
+> 口径：bot 名、用途、是否遵守 robots.txt、IP 表，一律以运营方官方页为准。2026-10-18 逐个打开核对，复核于 2026-11-05，2026-12-14 补 Cloudflare 的页面信息分享（2026-11-05 补 OpenAI 训练信号、Cloudflare 2026-09-15 新默认、微软 2027-02-01 起的训练与 grounding 新偏好）。没有官方页的 bot 标「第三方观察」。「决策」类内容是本套件口径。
 > 分工：agent 协议（Content Signals、ARD、WebMCP、Web Bot Auth 等）的规范出处与状态见 [agent-protocols.md](agent-protocols.md)；Lighthouse 与站点准备见 [agent-readiness.md](agent-readiness.md)；Naver 细则见 [naver-searchadvisor.md](naver-searchadvisor.md)。
 
 ## 一、先分清三类 bot（最常见错误在这里）
@@ -223,6 +223,14 @@ robots.txt 只有封和放两态。Cloudflare AI Crawl Control（原名 AI Audit
 **Accountable（问责）认定**：运营方要满足或承诺在限期内满足四条：robots.txt 或同类标准能退出训练；能退出 AI 摘要；给 URL 级的使用可见性；公开承诺退出训练不影响传统搜索排名。Apple、Google、Microsoft 被认定为 Accountable（部分条件是带期限的承诺）；Amazon、Anthropic、Meta、OpenAI 因为搜索和训练用不同爬虫，相关爬虫也算 Accountable。名单在 [Cloudflare Radar](https://radar.cloudflare.com/ai-insights#ai-bot-transparency)。Cloudflare 博客转述：Bing 目前靠 `NOARCHIVE` 表达不许训练，robots.txt 域级「不许训练」计划 2027 年初支持。微软 2026-10-30 的一手公告证实了这一点并给出日期：2027-02-01 起认 `__usage_ai-training`（见第二节「微软新偏好」）。
 
 **2026-11-04 补充：按单个个人 agent 设访问策略**（[Cloudflare 博客](https://blog.cloudflare.com/personal-agents-visibility-control/)，核对 2026-11-05）。设置改名为「AI Crawler and Agent access policies」；Agent 一栏除了整体策略，还能对每个受支持的个人 agent 单独选 Allow (do not block)、Block on pages with ads 或 Block（例如整体按广告页拦、某个想要的 agent 单独放行）；Search、Training 两栏不变。Security Analytics 的 Bot Analysis 图新增「Personal Assistants」类，Top statistics 能按单个 agent 看它请求的路径、状态码和来源网络。审计时多看一项：电商和带结账的站，别让整体 Agent 拦截挡住正在替用户下单的 agent（和 [ecommerce-geo-ladder.md](../content/ecommerce-geo-ladder.md) 第四节一起看）。
+
+**2026-12-08 补充：Share site and page insights，默认开启**（[Cloudflare 博客](https://blog.cloudflare.com/ai-discovery/)、[文档](https://developers.cloudflare.com/agent-readiness/features/page-insights/)，核对 2026-12-14）。Cloudflare 把站点和页面的元数据按天成批分享给搜索和 AI 服务，帮它们发现新页、少做重复抓取：
+- 时间：新接入的站 2026-12-08 起就包含；现有站全部套餐 2027-01-15 起开始发送。不想参加，在那之前关掉就什么都不发；之后也能随时关，已发出的不撤回。
+- 分享什么：页面地址（不含查询串）、状态码分布、请求量估算、国家和设备分布、疑似自动流量占比、页面类别、内容是否变化（正文的单向短哈希和词数）、域名注册日期。不分享正文，也不含访客 IP、Cookie、账号；请求量来自抽样。
+- 不改变什么：WAF、AI Crawl Control、robots.txt 照旧生效，不给任何爬虫额外权限；关掉它也不会拦爬虫。官方写明发现不等于索引，不保证抓取、排名或引用。
+- 会来一个新 UA：`Cloudflare-Verifier`，核对页面能否访问、内容有没有变，可能执行 JavaScript。开启分享时它**不理会 `User-agent: *` 的 Disallow**；要挡它，得在 robots.txt 点名或用 WAF 规则，被挡的页不进分享。
+- 怎么关：后台 Agent Readiness → Overview 的开关，或 Zone Settings API 的 `site_insights_sharing` 设为 `off`。每个域名一个开关，不能按接收方或按项目单独选。
+- 决策（本套件口径）：想被 AI 搜索发现的公开站保持开启；流量、国家分布算商业机密的站，或有不想让人知道的未公开 URL 的站，2027-01-15 前关掉。开启后日志里出现 `Cloudflare-Verifier` 不当成冒充或攻击。
 
 审计怎么用（本套件口径）：
 1. Cloudflare 后面的站先看后台三项设置，再看线上 robots.txt（Bot Preference Sync 会插托管段，见第四节第 2 条）。

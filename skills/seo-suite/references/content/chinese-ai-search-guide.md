@@ -75,7 +75,7 @@
 
 1. `robots.txt` 没有禁 Baiduspider；内容在初始 HTML 里（单页应用空壳＝P0）。字节爬虫 Bytespider 没有官方文档，只有第三方观察，见 [ai-crawler-policy.md](../technical/ai-crawler-policy.md)。
 2. 有 `sitemap.xml`。`llms.txt` 的状态见 [llms-txt-guide.md](llms-txt-guide.md)：Google 不用，中文引擎没有官方说法。
-3. 百度系：百度搜索资源平台的[普通收录工具](https://ziyuan.baidu.com/linksubmit/index)提供 API 推送（当天新链接用）、sitemap、手动提交三个渠道（官方页面）。百科词条和百家号是第二节里 baidu.com 被引的主要内容来源，是否做按你的行业决定。
+3. 百度系：百度搜索资源平台的[普通收录工具](https://ziyuan.baidu.com/linksubmit/index)提供 API 推送（当天新链接用）、sitemap、手动提交三个渠道（官方页面）。平台的「AI 流量分析」（2026-09-15 起分阶段开放）给出站点被百度 AI 答案引用的次数和点击，是中文引擎里已核到的第一方引用数据；只算传统搜索场景，不含文心等独立 App（[公告](https://ziyuan.baidu.com/college/articleinfo?id=3519)，口径见 [zh.md](../markets/zh.md) 第七节，核对 2026-12-14）。百科词条和百家号是第二节里 baidu.com 被引的主要内容来源，是否做按你的行业决定。
 4. 腾讯系：微信公众号和腾讯新闻（元宝网页版首位域 qq.com 20.5%）。
 5. 字节系：抖音图文/视频和头条号（豆包手机版首位域 iesdouyin.com 28.1%）。
 6. 阿里系：夸克/神马收录（千问网页版首位域 sm.cn 19.2%）。

@@ -41,6 +41,7 @@
 ## 6. Schemamap(逐页 JSON-LD 端点索引)— none
 
 - 单站提案:specification.website [自述](https://specification.website/spec/agent-readiness/schemamap/)无外部标准、无 IANA rel、无第二实现者。不部署。指向逐页 JSON-LD 用已注册的 `rel="alternate" type="application/ld+json"`。
+- **工具侧变化(2026-12-09,核对 2026-12-14)**:Lighthouse 13.8.0 的 `robots-txt` 审计不再把 `Schemamap:` 行报成未知指令([#17617](https://github.com/GoogleChrome/lighthouse/pull/17617));PR 说明称它出自 NLWeb Schema Feeds,指向一份列出结构化数据 feed 的 XML 索引,Sitebulb 已有对应检查,几个生成器会输出这行。放行只表示不报错,不表示有 AI 引擎读取;结论仍是不部署,已有这行的站不用删。
 
 ## 7. TDMRep(TDM 权利保留)— stable
 
@@ -148,4 +149,4 @@
 | NLWeb | vendor | 项目参考实现 + REST 文档 |
 | OKF bundle | vendor | Google Cloud v0.2 |
 | auth.md | vendor | WorkOS 规范 |
-| Schemamap | none | 单站提案,不部署 |
+| Schemamap | none | 单站提案,不部署;Lighthouse 13.8.0 起 robots.txt 里的这行不报错 |

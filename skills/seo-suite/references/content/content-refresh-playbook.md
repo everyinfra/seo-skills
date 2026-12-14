@@ -22,6 +22,8 @@
 
 「一半」是经验判断，不是硬线。
 
+**不是每个旧页都要更新。** Google 质量评估员指南 2026-12-10 版新增 9.4「内容过时的页面」（[PDF](https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf)，核对 2026-12-14）：先看页面用途。需要保持最新才有用的页（医疗指引、联系方式、新闻首页）过时会扣分；按日期发布的文章、档案、历史记录可以不改，只要读者看得出它是旧内容，仍可评 High 或 Highest。把旧医疗建议当成现行共识、用假日期冒充新内容，评 Low 或 Lowest。评估员打分不直接影响排名，这里只当自查口径：要么真更新并写清改了什么，要么标明发布日期和「不再更新」，不要只改日期。
+
 ## Refresh 工作流
 
 1. 确认技术问题已排除（decay-signals 第「先排除非内容原因」节）。
