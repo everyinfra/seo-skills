@@ -83,9 +83,9 @@ claude plugin install seo-suite@everyinfra-seo-skills
 
 ## Actividad de desarrollo
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
-Commits por día en todos los repositorios de EveryInfra, incluido el gateway privado (solo recuentos), y versiones por semana. El gráfico se regenera cada día y muestra su hora de actualización.
+Commits por día en todos los repositorios de EveryInfra, incluido el gateway privado (solo recuentos), y versiones por semana. El gráfico se regenera cada semana y muestra su hora de actualización.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-stats/activity-es-dark.svg">

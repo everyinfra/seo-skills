@@ -131,9 +131,9 @@ claude plugin install seo-suite@everyinfra-seo-skills
 
 ## Shipping activity
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
-Commits per day across all EveryInfra repositories, including the private gateway (counts only), and releases per week. The chart is regenerated every day and prints its update time.
+Commits per day across all EveryInfra repositories, including the private gateway (counts only), and releases per week. The chart is regenerated every week and prints its update time.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-stats/activity-en-dark.svg">
