@@ -85,6 +85,7 @@ Google 2026-11-27 把帮助中心的 404 说明并进[排查抓取错误](https:
 - 看网页索引编制报告的原因分类：服务器错误（5xx）、重定向错误、未找到（404）、soft 404、401、403、其他 4xx。
 - 抓取统计报告（只对网域或根级网址前缀资源可用，设置 → 抓取统计）按「抓取响应」「文件类型」「抓取用途」「Googlebot 类型」分组，并显示主机状态。
 - 服务器日志按状态码和爬虫统计。CDN 或 WAF 规则可能对不同 User-Agent、不同地区返回不同结果，要分别测试。
+- 允许抓取的 URL 跳到被 robots.txt 禁止的 URL 时，原 URL 也抓不到：Google 在每一跳都查 robots.txt。常见于跳到另一个有自己 robots.txt 的域名，或看了几页后跳到被禁的登录、注册页（[抓取错误排查](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors)，2026-12-07 更新，核对 2026-12-14）。
 
 ## 检查清单
 

@@ -37,6 +37,7 @@
 
 - **UCP 结账功能的范围**:Merchant Center 帮助页写明,该结账功能只适用于在美国、加拿大、澳大利亚有资格的商品,面向选定商家的早期访问,商家仍是 seller of record,买家用 Google Pay 在 AI Mode 和 Gemini 里结账([Merchant Center 帮助](https://support.google.com/merchants/answer/16837055))。
 - **UCP 集成中心(Merchant Center)**:2026-09-16 的官方博客说,用集成中心做 UCP 结账的商家可以开启「购物车回传商家网站」和增强的结账流测试;新能力在美国逐步推出,澳大利亚和加拿大「early next year」;博客称 UCP 已支撑数十万品牌和零售商的直接结账;Tapestry(Coach、Kate Spade)是案例([blog.google 2026-09-16](https://blog.google/products-and-platforms/products/shopping/google-shopping-updates-holiday-shopping/))。
+- **UCP 结账扩到 YouTube 广告和更多建站平台(2026-12-10,[blog.google](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/),核对 2026-12-14)**:YouTube 广告(电视端和移动端)里的 UCP 结账在美国开始正式推出,用于 Demand Gen 和 Performance Max 广告系列,商品来自 Merchant Center feed,用 Google Pay 付款。Shopify 把 Google 上的 UCP 结账扩到美国、加拿大、澳大利亚全部合资格商家;BigCommerce、Salesforce、Stripe 的接入正在推出,PayPal 和 WooCommerce「near future」。博文写明自然商品列表里也能用 UCP 结账,商家仍是 merchant of record。含义:用这些平台的商家先在平台后台找 UCP 开关,不必自己实现 `/.well-known/ucp`(本套件口径)。
 - **Universal Cart**:2026-10-15 在美国上线(此前已预告)。跨零售商存入同一购物车,提示降价和补货,识别相关优惠码并显示,用 Google Pay 结账或转到商家购物车完成;建立在 Shopping Graph 的 600 亿以上持续刷新的商品条目上;列出的商家含 Nike、Sephora、Target、Ulta Beauty、Walmart、Wayfair 和许多 Shopify 商家([blog.google 2026-10-15](https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/))。含义:购物车会追踪降价,所以页面价、结构化数据价、feed 价必须一致。
 - **conversational attributes(2026-09-16 起列入产品数据规范)**:6 个可选字段:`question_and_answer`、`document_link`、`related_product`、`item_group_title`、`variant_option`、`popularity_rank`。建议用补充数据源(supplemental data source)提交,也可用 Merchant API;不影响商品审批状态([Merchant Center 帮助](https://support.google.com/merchants/answer/17085370))。Google 在 2026-01-11 预告将有「dozens」的新属性([blog.google](https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/))。官方称与 lululemon 的测试中,品牌提交的 conversational attributes 在相关 AI Mode 商品推荐里被采用 50%;采用核心 feed 最佳实践的商家,次月转化平均增加 5%(均为 Google 自述,见 2026-09-16 博客)。
 - **Business Agent**:2026-01 起在美国 Search 上线;2026-09-16 开放 YouTube 广告内嵌 Business Agent 的 beta,仅美国([blog.google](https://blog.google/products-and-platforms/products/shopping/google-shopping-updates-holiday-shopping/))。
@@ -159,7 +160,7 @@ Merchant Center 帮助页写明 free listings 可以出现在 Google 搜索、�
 
 - AI 面里 free listings 的触发条件与覆盖面。
 - UCP 到转化的案例数据;商家采用率。
-- Merchant Center UCP 功能在澳大利亚、加拿大的上线时间:官方只说「early next year」。
+- Merchant Center 集成中心的新能力(购物车回传等)在澳大利亚、加拿大的上线时间:官方只说「early next year」。Shopify 商家的 UCP 结账 2026-12-10 已宣布扩到这两国。
 - 各市场 marketplace 的份额与站内排名因素(旧版数字已删)。
 
 ## 来源

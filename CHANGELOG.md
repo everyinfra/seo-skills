@@ -13,6 +13,22 @@ Future content or structure changes must bump the version and add a dated entry.
   `link_intel.py ccgraph`: a chunk cut off mid-read (`IncompleteRead`) is retried instead of aborting the whole download, and a 206 whose Content-Range starts at the wrong offset is rejected. Reported with tests by @1596941391qq (#12).
 - **`field_data.py` 加读含软导航的 FCP 实验指标**(CrUX 2026-10 数据集起),只作参考;事实表补两个键。来自 @haseemajaz(#31)。
   `field_data.py` also reads the experimental FCP metric with soft navigations (from the CrUX 2026-10 dataset), for reference only; two keys added to the fact table. By @haseemajaz (#31).
+- **信源工单 #38(2026-12-08 至 12-13 共 6 轮)写进参考资料**,每条都打开一手原文核对:
+  Intel issue #38 (6 daily reports, 2026-12-08 to 12-13) folded into the references, each item checked against the primary source:
+  - Search Console 生成式 AI 数据有 API 了(2026-12-09,`scope: "generativeAi"`,数据从 2026-05-18 起,没有排名和查询维度);平台属性进 API 和 BigQuery 导出;GA4 加 Generative AI 报告(12-10)。「没有 API」和 8 处残留的「只报展示、无点击」一并改掉。品牌查询分类 2026-12-05 起变准,趋势在这天断开;生成式 AI 报告 11-09 至 11-11 展示偏低。
+    Search Console generative AI data is available in the Search Analytics API (`scope: "generativeAi"`, data from 2026-05-18, no position or query dimension); platform properties are in the API and BigQuery export; GA4 has a Generative AI report. "No API" and eight leftover "impressions only" statements are corrected. Branded query classification changed on 2026-12-05.
+  - 算法更新时间线补 2026 年 12 月垃圾内容更新(12-08 至 12-09);12 月核心更新截至 12-14 仍未开始。诊断补一条:对 Googlebot 返回 403 会像被罚。
+    Update timeline adds the December 2026 spam update; the December core update has not started as of 12-14. Diagnosis adds accidental 403s to Googlebot, which can look like a penalty.
+  - Cloudflare「Share site and page insights」默认开启(现有站 2027-01-15 起),写明分享什么、怎么关、`Cloudflare-Verifier` 不理会通配 Disallow(`ai-crawler-policy.md`)。
+    Cloudflare's "Share site and page insights" is on by default (existing sites from 2027-01-15): what is shared, how to turn it off, and how to block `Cloudflare-Verifier`.
+  - ChatGPT Business Hub 给认领的商家提及数和网站点击,测量地图不再写「ChatGPT 无第一方报告」。
+    ChatGPT Business Hub shows mentions and website clicks to verified businesses; the measurement map no longer says ChatGPT has no first-party report.
+  - 百度搜索资源平台两项新功能入 `markets/zh.md`:「AI 流量分析」(2026-09-15 起分阶段开放,给 AI 引用、曝光、点击)和「百度收录 Skill」(2026-12-08,只收 Agent 平台创作的 HTML)。
+    Two new Baidu Search Resource Platform features in `markets/zh.md`: AI traffic analysis (AI citations, impressions and clicks, opening in stages since 2026-09-15) and the Baidu indexing Skill (2026-12-08, only for HTML made on agent platforms).
+  - Google 文档:`lastmod` 写时间必须带时区、每一跳都查 robots.txt、带调不带调的查询词、露骨视频抓不到会影响全站露骨页、UGC Fresh Data Program 放宽论坛和问答平台。质量评估员指南 2026-12-10 版:过时内容和轻度误导内容。
+    Google docs: time zone required in `lastmod` times, robots.txt checked at every redirect hop, accented queries, uncrawlable explicit video files, UGC Fresh Data Program eligibility. Rater guidelines of 2026-12-10: outdated and mildly misleading content.
+  - Lighthouse 13.8.0、CrUX 2026-11 数据集、UCP 结账扩到 YouTube 广告和更多建站平台。
+    Lighthouse 13.8.0, the CrUX 2026-11 dataset, and UCP checkout on YouTube Ads and more commerce platforms.
 
 ## 0.48.4 - 2026-12-07
 

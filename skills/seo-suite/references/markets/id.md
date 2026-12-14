@@ -23,7 +23,7 @@ StatCounter 印尼搜索引擎份额,2026-09 月值,取数 2026-10-21([页面](h
 - 旧稿「Arfadia:信息类 CTR 从 1.41% 跌至 0.64%」:1.41%→0.64% 是 Seer Interactive 对有 AIO 查询的美国客户数据(2025 年初),不是印尼数据([Seer](https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update))。已改。
 - Ahrefs(2026-02-04)称位置 1 的点击在有 AIO 时低 58%([Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/))。样本非印尼专属。
 - 「~65% 搜索零点击」「68% 零点击、48% AIO 出现率」来自本地帖转引,无原文,已删。
-- 做法(本套件口径):GEO 与排名同权交付;报价与 KPI 按「答案可见度」设计。用 Search Console 的生成式 AI 表现报告(已对全球开放,[日期](../overview/facts.md#gsc-genai);展示、页面、国家、设备、日期,无点击)看印尼展示。
+- 做法(本套件口径):GEO 与排名同权交付;报价与 KPI 按「答案可见度」设计。用 Search Console 的生成式 AI 表现报告(已对全球开放,[日期](../overview/facts.md#gsc-genai);点击、展示、CTR,按页面、国家、设备、日期)看印尼的展示和点击。
 
 ### 1.2 AIO 引用格局
 

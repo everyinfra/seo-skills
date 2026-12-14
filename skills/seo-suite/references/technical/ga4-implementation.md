@@ -12,7 +12,7 @@
 | 跨网域与引荐排除 | 支付页、第三方登录回跳会把自然流量错记为引荐 | 多域名是否配置跨网域衡量（各域名的标签用同一个 `G-` ID，通过 `_gl` 参数传递 cookie，[官方说明](https://support.google.com/analytics/answer/10071811)）；不需要的引荐来源是否加入「不需要的引荐」列表（[官方说明](https://support.google.com/analytics/answer/10327750)） |
 | 内部流量过滤 | 员工访问会污染落地页数据 | 是否定义内部流量规则（给事件加 `traffic_type` 参数）并把对应数据过滤器从 Testing 切到 Active（[官方说明](https://support.google.com/analytics/answer/10104470)） |
 | 数据保留期 | 同比分析需要较长的明细数据 | 标准媒体资源的事件级数据保留期只能选 2 个月或 14 个月，它只影响探索和漏斗报告，不影响标准聚合报告；当前值以 Admin 里显示为准，需要更长就手动选 14 个月（[数据保留](https://support.google.com/analytics/answer/7667196)） |
-| 关联 Search Console | 在 GA4 中查看查询与自然搜索落地页 | 建立关联需要 GA4 媒体资源的编辑者角色，并且是 Search Console 资源的已验证所有者；Search Console 报告集合默认不发布，要在「库」里手动发布（[官方说明](https://support.google.com/analytics/answer/10737381)） |
+| 关联 Search Console | 在 GA4 中查看查询与自然搜索落地页 | 建立关联需要 GA4 媒体资源的编辑者角色，并且是 Search Console 资源的已验证所有者；Search Console 报告集合默认不发布，要在「库」里手动发布（[官方说明](https://support.google.com/analytics/answer/10737381)）。2026-12-10 起集合里多一份 Generative AI 报告：AI Overviews 和 AI Mode 的展示、点击、CTR，按页面、国家、设备；数据从 2026-05-18 起，不和会话、关键事件合并（[官方说明](https://support.google.com/analytics/answer/19061024)，核对 2026-12-14） |
 
 ## 常用分析视角
 
