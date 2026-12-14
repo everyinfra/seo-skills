@@ -34,6 +34,7 @@ import argparse
 import base64
 import csv
 import gzip
+import http.client
 import io
 import json
 import os
@@ -508,7 +509,11 @@ def _get_range(u, start, end, proxy):
     with opener.open(req, timeout=60) as r:
         if r.status != 206:
             raise SystemExit("服务器不支持分段下载:%s" % u)
-        m = re.search(r"/(\d+)$", r.headers.get("Content-Range", ""))
+        rng = r.headers.get("Content-Range", "")
+        at = re.match(r"bytes (\d+)-", rng)
+        if at and int(at.group(1)) != start:
+            raise OSError("要第 %d 字节起的一段,回的是 %s" % (start, rng))
+        m = re.search(r"/(\d+)$", rng)
         return (int(m.group(1)) if m else None), r.read()
 
 
@@ -534,8 +539,8 @@ def _feed(url, sink, tries=300, chunk=16 << 20, parallel=None):
                 if e.code == 416:
                     return None, b""
                 last = e
-            except (urllib.error.URLError, OSError, TimeoutError) as e:
-                last = e
+            except (urllib.error.URLError, OSError, TimeoutError, http.client.HTTPException) as e:
+                last = e              # HTTPException:读到一半断开(IncompleteRead)
             time.sleep(min(30, 1 + i // 5))
         raise SystemExit("下载失败(第 %d 字节起的一段连续失败 %d 次):%s %s" % (start, tries, url, last))
 

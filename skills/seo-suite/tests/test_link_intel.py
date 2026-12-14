@@ -7,11 +7,14 @@
 references/research/link-intelligence.md「判据」(运营台已核实在线的回链)。
 """
 import gzip
+import http.client
 import os
 import shutil
 import sys
 import tempfile
 import unittest
+import urllib.error
+from unittest import mock
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(BASE, "scripts"))
@@ -91,6 +94,78 @@ class CCGraphTests(unittest.TestCase):
             "mutual": []}
         rows, _ = L.intersect(self.graph(), crawl, own="everyinfra.com", min_seeds=2)
         self.assertNotIn("proxyblog.net", [r["domain"] for r in rows])
+
+
+class CCStreamTests(unittest.TestCase):
+    """一段读到一半被对方关掉连接时 http.client 抛 IncompleteRead(不是 URLError / OSError),原来接不住,
+    几 GB 的流整次作废。假服务器按请求头里的 Range 回字节,期望值按「整份文件原样拼回来」定。"""
+
+    URL = "https://data.commoncrawl.org/projects/hyperlinkgraph/x/domain/x-domain-edges.txt.gz"
+    BLOB = bytes(range(40))
+
+    class Sink:
+        def __init__(self):
+            self.buf, self.closed = bytearray(), False
+
+        def write(self, b):
+            self.buf += b
+
+        def close(self):
+            self.closed = True
+
+    class Resp:
+        def __init__(self, start, body, total, cut):
+            self.status, self.body, self.cut = 206, body, cut
+            self.headers = {"Content-Range": "bytes %d-%d/%d" % (start, start + len(body) - 1, total)}
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self):
+            if self.cut is not None:
+                raise http.client.IncompleteRead(self.body[:self.cut], len(self.body) - self.cut)
+            return self.body
+
+    def feed(self, plan, tries=300):
+        """plan:每次请求怎么回(ok / cut=N 读到一半断 / shift=N 回错位的段 / 503),用完都回 ok。"""
+        calls, sink = [], self.Sink()
+
+        def opened(req, timeout=None):
+            start = int(req.get_header("Range").split("=")[1].split("-")[0])
+            calls.append(start)
+            how = plan[len(calls) - 1] if len(calls) <= len(plan) else "ok"
+            if how == "503":
+                raise urllib.error.HTTPError(req.full_url, 503, "SlowDown", {}, None)
+            if how.startswith("shift="):
+                start += int(how[6:])
+            cut = int(how[4:]) if how.startswith("cut=") else None
+            return self.Resp(start, self.BLOB[start:start + 16], len(self.BLOB), cut)
+
+        opener = mock.Mock()
+        opener.open = opened
+        self.calls, self.sink = calls, sink
+        with mock.patch.object(L.urllib.request, "build_opener", lambda *h: opener), \
+                mock.patch.object(L.time, "sleep", lambda s: None):
+            L._feed(self.URL, sink, tries=tries, chunk=16, parallel=1)
+
+    def test_cut_off_chunk_is_retried(self):
+        self.feed(["ok", "cut=10"])
+        self.assertEqual(bytes(self.sink.buf), self.BLOB)
+        self.assertEqual(len(self.calls), 4)                     # 三段加一次重试
+        self.assertTrue(self.sink.closed)
+
+    def test_retries_are_bounded(self):
+        with self.assertRaises(SystemExit):
+            self.feed(["cut=0"] * 10, tries=4)
+        self.assertEqual(len(self.calls), 4)
+
+    def test_wrong_range_not_written(self):
+        self.feed(["shift=5"])
+        self.assertEqual(bytes(self.sink.buf), self.BLOB)
+        self.assertEqual(self.calls[:2], [0, 0])
 
 
 class ListicleEvidenceTests(unittest.TestCase):
