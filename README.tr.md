@@ -131,7 +131,7 @@ claude plugin install seo-suite@everyinfra-seo-skills
 
 ## Geliştirme etkinliği
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
 Özel ağ geçidi dahil (yalnızca sayımlar) tüm EveryInfra depolarındaki günlük commit sayısı ve haftalık sürüm sayısı. Grafik her gün yeniden oluşturulur ve güncelleme zamanını yazdırır.
 

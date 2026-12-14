@@ -178,9 +178,9 @@ cp -R seo-skills/skills/seo-suite ~/.claude/skills/
 
 ## 提交活跃度
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
-EveryInfra 全部仓库（含未公开的网关仓，只统计数量）每天的提交和每周的发版。图每天重新生成，图上写着更新时间。
+EveryInfra 全部仓库（含未公开的网关仓，只统计数量）每天的提交和每周的发版。图每周重新生成，图上写着更新时间。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-stats/activity-zh-dark.svg">
