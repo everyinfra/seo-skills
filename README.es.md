@@ -20,6 +20,8 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>Español</b> · <a href="README.tr.md">Türkçe</a></p>
 
+<p align="center"><a href="https://everyinfra.com/es/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">Opcional: resultados de búsqueda en vivo y datos de 121 plataformas con la API de EveryInfra →</a></p>
+
 **Descarga gratuita. Usa tu propia herramienta de IA y tu propio modelo.**
 
 **Instálala con una línea** (detecta <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor y otros entornos que tengas instalados):
@@ -28,7 +30,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> La mantiene [EveryInfra](https://everyinfra.com/es?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). Si una tarea necesita datos en vivo, EveryInfra tiene una [API de búsqueda web](https://everyinfra.com/es/products/search?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 herramientas) y [API de datos para 90 plataformas](https://everyinfra.com/es/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); esta skill no depende de ellas.
+> La mantiene [EveryInfra](https://everyinfra.com/es?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). Si una tarea necesita datos en vivo, EveryInfra tiene una [API de búsqueda web](https://everyinfra.com/es/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 herramientas) y [API de datos para 121 plataformas](https://everyinfra.com/es/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); esta skill no depende de ellas.
 
 EveryInfra SEO Skills va por la versión `0.48.4` y usa la licencia Apache-2.0. Es una sola skill de trabajo para SEO y GEO, `seo-suite`: instrucciones, notas de referencia y plantillas de salida. No llama a ningún modelo, no incluye proveedor, no necesita API key ni dependencias de ejecución. El modelo y su cuota son los de la herramienta de IA que ya usas.
 
