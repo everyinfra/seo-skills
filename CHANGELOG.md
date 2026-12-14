@@ -3,6 +3,17 @@
 以后内容或结构有变更时,提升版本号并增加一条带日期的记录。
 Future content or structure changes must bump the version and add a dated entry.
 
+## 未发版 / Unreleased
+
+- **`link_intel.py intersect` 给了 `--graph` 也守住页面级的三条规则**:文档第 5 步的命令同时给 `--graph` 和 `--crawl` / `--listicles`,而链接图里出现过的域原来一律跳过「同一页 ≥2 家」,链接图里的每个种子都记成 follow,0.41.0 两轮核验修的只算正文、同一页 ≥2 家、follow 计数三条对它们全部失效(反例:两页各链一家且都是 nofollow 的站,原来出成 `followed=2` 的候选)。Common Crawl 的边还来自 `<link>`、`<script>`、og:image、跳转和 robots.txt 的 Sitemap 行,不看 rel、不分正文和页脚(cc-pyspark `wat_extract_links.py`,核对 2026-11-06)。现在抓过页面的域只按页面判,链接图里的种子数另记新列 `graph_seeds`;只在链接图里出现的域 `followed` 留空、排在有页面证据的行后面,命令行输出标「只有链接图证据」。`link-intelligence.md` 数据源表和第 5 步同步。`tests/test_link_intel.py` 新增 4 条,修前全红。
+  `link_intel.py intersect`: with `--graph`, domains that have page evidence are judged by page evidence only (same page, body links, follow count); graph-only rows get an empty `followed` and rank after page-verified rows; new `graph_seeds` column.
+- **`link_intel.py` 解开榜单里的联盟跳转**:抽 46 篇代理榜单(2026-11-06 抓取),5 篇的厂商链接藏在自家 `/go/`、`/get/` 后面(proxyway.com 的总榜正文没有一个外站直链,16 个 `/get/<厂商>`),原来被当成站内链接丢掉,这类联盟评测站在 `intersect --listicles` 里也成了「链了 0 个种子」;5 篇经联盟平台的跟踪域,原来按注册域归成 go2cloud.org、pxf.io,go2cloud.org 排到第 5 个种子,Oxylabs 只算到 7 家。现在先离线解:查询串里带的目标网址(明文、百分号编码、base64)直接用;跟踪域 go2cloud.org(TUNE)、pxf.io / sjv.io / 7eer.net / ojrq.net(impact.com)按子域认广告主,再对到这批榜单里别处直链过的同名厂商域(`resolve_tracked`),对不上的单列、不进种子。离线解不开的站内跳转,对发榜单的站发一次不跟随跳转的 HEAD 读 Location:每页最多 40 次、整次 `--resolve-max` 默认 300 次、单次 8 秒超时、按网址缓存,不请求联盟平台(会给对方记点击);`--no-resolve` 只用离线规则。同一份样本只用离线规则:go2cloud.org、pxf.io 不再是种子,Oxylabs 7 → 12 家;proxyway 那页联网解一跳,发 14 次请求解开全部 16 条。`unlinked` 经跳转或跟踪域链到我们的也算链了;`deadlinks` 不再请求跟踪域。来源:TUNE 链接格式 https://docs.rokt.com/integration-guides/ads/conversion-tracking/measurement-partners/tune/ ,impact.com 链接格式 https://fmtc.atlassian.net/wiki/spaces/DI/pages/605814801/Impact (均核对 2026-11-06)。`tests/test_link_intel.py` 新增 7 条,修前全红。
+  `link_intel.py` resolves affiliate redirects in listicles (same-site `/go/` `/get/` links and TUNE / impact.com tracking subdomains) to the vendor domain, offline first and with one capped, non-following HEAD to the publisher otherwise; go2cloud.org and pxf.io no longer show up as seeds.
+- **`link_intel.py ccgraph` 断流不再整次作废**:一段读到一半对方关连接时抛的 `http.client.IncompleteRead` 现在按这一段失败重试;206 回的 Content-Range 起点不对也当失败,不写进流。问题和测试来自 @1596941391qq(#12)。
+  `link_intel.py ccgraph`: a chunk cut off mid-read (`IncompleteRead`) is retried instead of aborting the whole download, and a 206 whose Content-Range starts at the wrong offset is rejected. Reported with tests by @1596941391qq (#12).
+- **`field_data.py` 加读含软导航的 FCP 实验指标**(CrUX 2026-10 数据集起),只作参考;事实表补两个键。来自 @haseemajaz(#31)。
+  `field_data.py` also reads the experimental FCP metric with soft navigations (from the CrUX 2026-10 dataset), for reference only; two keys added to the fact table. By @haseemajaz (#31).
+
 ## 0.48.4 - 2026-12-07
 
 - **信源工单 #35(2026-12-02 至 12-07 共 5 轮)写进参考资料**,每条都打开一手原文核对:

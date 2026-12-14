@@ -16,7 +16,7 @@
 | 要的东西 | 免费来源 | 局限 |
 |---|---|---|
 | 种子站 | search MCP 搜榜单文章(best X、top X providers、X alternatives、X 推荐、X 哪个好),数每个站出现在几篇里 | 榜单偏英文;中文「验证码」查询会混进接码平台,要分清 |
-| 任意域名的入链域 | Common Crawl 域名级链接图(commoncrawl.org/web-graphs,每季度一版,顶点约 1GB、边约 8GB 压缩) | 只到域名级,没有页面和锚文本;只到该季度;Common Crawl 抓得少的站入链偏少。高峰时回 503 SlowDown,按出口 IP 限流(11-06 同一时刻本机 20MB/s、香港两台 503 或 2.5MB/s):脚本按 16MB 分段并发取(`LINK_INTEL_PARALLEL`,默认 4),每段失败轮换主站 / CloudFront 镜像 / `LINK_INTEL_PROXIES` 里的代理出口(逗号分隔的 http 代理)重试。过滤用 rg,没有就 awk 查表;不要用 macOS 自带 grep 多模式过滤(约 1MB/s,会把下载一起堵住,看起来像被限流) |
+| 任意域名的入链域 | Common Crawl 域名级链接图(commoncrawl.org/web-graphs,每季度一版,顶点约 1GB、边约 8GB 压缩) | 只到域名级,没有页面和锚文本;边不只来自正文里的 `<a>`,还有 `<link>`、`<script>`、og:image、跳转和 robots.txt 的 Sitemap 行,不看 rel、不分正文和页脚(cc-pyspark `wat_extract_links.py` 的 `ExtractHostLinksJob`,https://github.com/commoncrawl/cc-pyspark ,核对 2026-11-06),所以「链了」不等于「推荐了」,双向边也不等于互换;只到该季度;Common Crawl 抓得少的站入链偏少。高峰时回 503 SlowDown,按出口 IP 限流(11-06 同一时刻本机 20MB/s、香港两台 503 或 2.5MB/s):脚本按 16MB 分段并发取(`LINK_INTEL_PARALLEL`,默认 4),每段失败轮换主站 / CloudFront 镜像 / `LINK_INTEL_PROXIES` 里的代理出口(逗号分隔的 http 代理)重试。过滤用 rg,没有就 awk 查表;不要用 macOS 自带 grep 多模式过滤(约 1MB/s,会把下载一起堵住,看起来像被限流) |
 | 域名权重的替代 | 同一版的 harmonic centrality 名次(`--ranks`,再下 2.3GB) | 名次是全网图上的中心度,不是流量 |
 | 互换的页面证据 | 自己抓合作 / 集成 / 友链 / 资源页,以及路径里带对方品牌词的页(评测、合作方介绍、客座文章) | 只看静态 HTML;要 JS 渲染的页面认不出 |
 | 竞品排名 | search MCP 的 SERP 抽样(一词一次,前 10 名) | 一天的快照,只是抽样 |
@@ -27,6 +27,7 @@
 
 1. **种子站**:每个类别写 6–8 条英文、3–4 条本地语言的榜单意图查询,用 search MCP 取前 10 名,标出哪些是榜单 / 对比文章,存成 `listicles.json`(格式见 `link_intel.py` 文件头)。然后跑 `link_intel.py listicles --input listicles.json --min 2`,出现在 ≥2 篇榜单里的站进种子名单。再补上已知的直接竞品、已有的合作方和 SERP 抽样里的常客。
    - 榜单文章本身就是「求收录」外联对象:作者会更新榜单,把我们写进去比换链接更有用。
+   - 榜单里的厂商链接常走联盟跳转:自家 `/go/x`、`/get/x`,或联盟平台的跟踪域(`oxylabs.go2cloud.org`、`<品牌>.pxf.io`)。`listicles` 先离线解:查询串里带的目标网址(明文或 base64)直接用;跟踪域按子域认广告主,再对到这批榜单里别处直链过的同名厂商域,对不上的列在输出的 `redirects.unmatched_trackers`,不进种子。离线解不开的站内跳转,对发榜单的站发一次不跟随跳转的 HEAD 读 Location(每页最多 40 次、整次 `--resolve-max` 默认 300 次、单次 8 秒超时、间隔 `--delay`),不请求联盟平台,那边每次请求都会记一次点击;`--no-resolve` 只用离线规则。2026-11-06 抽 46 篇代理榜单:5 篇的厂商链接藏在站内跳转后面(例如 proxyway.com 的总榜正文没有一个外站直链),5 篇经跟踪域;不解开时 go2cloud.org 排第 5 个种子、Oxylabs 只算到 7 家,只用离线规则解开后 go2cloud.org 和 pxf.io 不再是种子,Oxylabs 12 家。
 2. **谁链谁**:跑 `link_intel.py ccgraph --targets seeds.txt --own 我们的域名 --ranks --out graph.json`。一次能查几百个目标域,瓶颈是下载约 9GB(20MB/s 时约 10 分钟),不落盘。
 3. **互换**:有两个来源。
    - 链接图里目标域之间的双向边:`graph.json` 的 `mutual` 字段。
@@ -41,6 +42,7 @@
    - 种子名单先过一遍:只留同类和相邻的厂商、服务(代理、指纹浏览器、验证码、爬虫 / 数据 API、搜索 API、AI 智能体工具)。论文、法规、标准、开源库文档、预约和表单组件、通用 SaaS 不算种子,脚本按平台名单自动去掉一批,剩下的人工删。
    - 只算正文里的链接:导航、页头、页脚、侧栏里的不算推荐(页脚里的姊妹站、页头的「预约演示」会把厂商自己顶成候选)。互换识别不受影响,页脚互链照样算。
    - `followed` 列是「至少有一条 follow 链接的种子数」;榜单里同行链接常是 nofollow,它仍是「求收录」对象,只是外链价值低一档。
+   - 两种证据分开判:抓过页面的域(`--crawl`、`--listicles` 里有它的页)只按页面判,链接图里它链了几个种子另记在 `graph_seeds`,不参与判断;只在链接图里出现的域 `followed` 留空(链接图没有 rel)、`evidence_kind=commoncrawl`,排在有页面证据的行后面,用前先抓页核实。
    - 然后逐个判断(人或模型都行,看首页和链了种子的那几页):是不是直接竞品;那几页的主题我们放不放得进去(讲云浏览器、指纹浏览器、代理的榜单,卖数据 API 的放不进去);是不是垃圾站;有没有现实途径放我们的链接。只把「值得联系」的交给外联。
    - 一次抓几百个站时,`crawl` 先抓路径带我们品牌词的页,再抓合作类页,最后才是带别家品牌词的页;否则别家品牌词的博客会把页数上限占满,给我们的那页抓不到。
 6. **竞品 SEO 底账**:按我们的产品面组 60–100 个词,覆盖平台词、品类词、替代 / 对比词和本地语言词,用 search MCP 抽 SERP,存成 `serp.json`。跑 `link_intel.py footprint --serp serp.json --own 我们的域名`,看三样:
