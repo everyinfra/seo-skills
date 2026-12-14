@@ -88,6 +88,6 @@ _For: {决策人} · Date: {YYYY-MM-DD} · Market: {市场/语言/locale} · Que
 
 ## Method Notes
 
-- 数据源与抓取时间:{工具+日期};记录地域、语言、设备、个性化状态,最好附截图。已知坑:{AI 概览和 AI 模式的点击计入 Search Console 效果报告的「网页」类型,拆不出来;Google 的生成式 AI 效果报告(已全球开放,[日期](../../references/overview/facts.md#gsc-genai))只报展示次数([帮助页](https://support.google.com/webmasters/answer/16984139))}。数字缺失写 [要追加: 数据源],禁编造。
+- 数据源与抓取时间:{工具+日期};记录地域、语言、设备、个性化状态,最好附截图。已知坑:{AI 概览和 AI 模式的点击计入 Search Console 效果报告的「网页」类型,拆不出来;Google 的生成式 AI 效果报告(已全球开放,[日期](../../references/overview/facts.md#gsc-genai))报点击、展示、CTR,但没有查询维度([帮助页](https://support.google.com/webmasters/answer/16984139))}。数字缺失写 [要追加: 数据源],禁编造。
 - 符号:特征计数=该查询出现的功能种类数;意图按 keyword-intent-taxonomy.md 分类,FAQ/HowTo 不计入缺口(见 serp-feature-taxonomy.md)。
 - 展示由搜索引擎自动决定:本报告的「可做的动作」只影响资格与可理解性,不保证出现。

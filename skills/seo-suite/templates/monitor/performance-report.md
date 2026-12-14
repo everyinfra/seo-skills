@@ -37,7 +37,7 @@ YoY 对照:{本期 vs 去年同期,一句话——季节性判断}。
 |---|---|---|---|---|
 | {ChatGPT/Claude/Perplexity/Gemini…} |  |  |  | {无 referrer 记直接,样本低估} |
 
-口径注记:AI 概览和 AI 模式的点击计入 Search Console 效果报告的「网页」搜索类型,拆不出来([AI 功能文档](https://developers.google.com/search/docs/appearance/ai-features))。Google 另有「生成式 AI 效果报告」(已全球开放,[日期与帮助页](../../references/overview/facts.md#gsc-genai)),**只报展示次数**,维度是页面、国家、日期、设备,不报点击;这些展示同时计入总体效果报告。效果报告的搜索类型筛选还区分文字网页搜索与多模态网页搜索(图片搜索、Google 镜头等,[帮助页](https://support.google.com/webmasters/answer/7576553);筛选上线日 2026-09-24 取自总控核对记录)。GA4 侧建自定义渠道组观测 AI 引荐。趋势同向即有效,数字绝对值只作内部跨期比较。
+口径注记:AI 概览和 AI 模式的点击计入 Search Console 效果报告的「网页」搜索类型,拆不出来([AI 功能文档](https://developers.google.com/search/docs/appearance/ai-features))。Google 另有「生成式 AI 效果报告」(已全球开放,[日期与帮助页](../../references/overview/facts.md#gsc-genai)),报点击、展示、CTR(点击 2026-12-01 起),维度是页面、国家、日期、设备,没有查询和排名;这些数同时计入总体效果报告,不能相加。效果报告的搜索类型筛选还区分文字网页搜索与多模态网页搜索(图片搜索、Google 镜头等,[帮助页](https://support.google.com/webmasters/answer/7576553);筛选上线日 2026-09-24 取自总控核对记录)。GA4 侧建自定义渠道组观测 AI 引荐。趋势同向即有效,数字绝对值只作内部跨期比较。
 
 ## Winners / Losers
 

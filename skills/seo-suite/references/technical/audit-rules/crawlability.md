@@ -301,8 +301,8 @@
 
 ### crawl-sitemap-lastmod
 - 源表:warn · 权重 5。无任何 lastmod,或非法/未来日期/90% 落在同一天。工具约定。建议优先级 medium。
-**依据**: Google 只在 lastmod "consistently and verifiably accurate" 时使用它;priority 与 changefreq 被忽略([sitemap 文档](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap))。lastmod 应是页面最后修改日,不是 sitemap 生成时间([协议](https://www.sitemaps.org/protocol.html))。核对 2026-10-18。
-**判据**: 通过=格式合法(W3C Datetime)、不晚于当前、日期有分布。失败=缺失、非法、未来,或集中在同一天(源表 90%)。
+**依据**: Google 只在 lastmod "consistently and verifiably accurate" 时使用它;priority 与 changefreq 被忽略([sitemap 文档](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap))。lastmod 应是页面最后修改日,不是 sitemap 生成时间([协议](https://www.sitemaps.org/protocol.html))。只写日期可以(按 UTC 零点算);写了时间就必须带时区偏移,如 `2026-02-21T18:00:15+00:00`,否则整个日期按无效处理(sitemap 文档 2026-12-07 更新)。核对 2026-10-18,时区一条核对 2026-12-14。
+**判据**: 通过=格式合法(W3C Datetime,带时间必带时区)、不晚于当前、日期有分布。失败=缺失、非法(含有时间没时区)、未来,或集中在同一天(源表 90%)。
 **执行**: `SITEMAP` 的「lastmod 三判定」:Coverage(期望 1.0)、Freshness(最新 ≤30 天)、Truthfulness(最大单日簇 >50% 且为今天=疑似构建期伪造);三条阈值均为本套件口径。
 **修复**: lastmod 绑定内容真实修改时间(git 提交时间/CMS updated_at),别用构建时间。全量重建且确实同日变更的静态站不适用。
 **关联**: crawl-sitemap-date-drift;[validation-guide.md](../validation-guide.md)

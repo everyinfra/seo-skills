@@ -17,7 +17,7 @@
 | 英文(全球) | Google AIO / ChatGPT / Perplexity / Gemini / Copilot;各引擎引用来源集中度不同([en.md](../markets/en.md)) | 2026-09 品牌词 AIO 出现率被追踪器报告骤增(DemandSphere、Ahrefs,第三方,口径是品牌词);引用 AIO 比例要写追踪器、月份和查询集 | Wikidata 实体一致+Bing 收录 |
 | 俄语区 | StatCounter 页面浏览 Yandex 第一、Google 第二([读数](facts.md#search-share));LiveInternet 来路口径 Google 领先——三套口径并记([ru.md](../markets/ru.md)) | Алиса AI 已进入结果页:2026 Q3 有 44% 的查询出现 Алиса AI 回答(Yandex 财报,Q2 为 42%);Ашманов и партнёры 样本:回答引用的非 top-10 站点占比 2025-08 至 2026-01 从 40% 降到 10% | Webmaster 验证+Metrica(个人数据按 152-ФЗ 评估) |
 | 韩语区 | 四个口径不能互换:StatCounter 页面浏览 Google 高于 Naver(2026-11 单月差距拉大;桌面 Google 领先、移动 Naver 领先,[读数](facts.md#search-share));인터넷트렌드来路构成 Naver 领先([ko.md](../markets/ko.md)) | AI 브리핑 2025-03-27 上线,月独立用户 3,000 万(Naver 官方);「引用多来自博客/카페 UGC」只有 Nasmedia 标题级线索,方法未读 | Search Advisor+Naver Blog |
-| 日语区 | Google 第一、Bing 第二、Yahoo! 第三(全设备,[读数](facts.md#search-share));桌面单月 Bing 可高于 Google,月间摆动大([ja.md](../markets/ja.md)) | Yahoo! JAPAN 搜索用 Google 的引擎(2010-07 宣布,现状为二手解读);LIFE 公司自测:1,843 个被引域名里只有 4.4% 被 4 个引擎全部引用(小样本) | GSC 生成式 AI 效果报告(已全球开放,只报展示,[日期](facts.md#gsc-genai))+Bing 可爬验证 |
+| 日语区 | Google 第一、Bing 第二、Yahoo! 第三(全设备,[读数](facts.md#search-share));桌面单月 Bing 可高于 Google,月间摆动大([ja.md](../markets/ja.md)) | Yahoo! JAPAN 搜索用 Google 的引擎(2010-07 宣布,现状为二手解读);LIFE 公司自测:1,843 个被引域名里只有 4.4% 被 4 个引擎全部引用(小样本) | GSC 生成式 AI 效果报告(已全球开放,报点击、展示、CTR,[日期](facts.md#gsc-genai))+Bing 可爬验证 |
 | 西语 | Google 主导(西班牙、墨西哥读数见 [es.md](../markets/es.md)),无本地引擎 | **`es-419` 不是 Google 支持的 hreflang 值**(Google 文档原文);西语查询的 AI 引用多指向西语源:Google AIO 与 Copilot 约 83–84%(Temso 2026-04,厂商研究) | `es` 兜底+需要时加国家码(`es-MX` 等) |
 | 葡语(巴西) | Google 主导;桌面 Bing 份额明显更高([pt.md](../markets/pt.md)) | ChatGPT 访问量约占 AI chatbot 站点的 99%(Cadastra×Similarweb 样本);ChatGPT App 月活约 5,400 万(Atlantico 报告经媒体转述,未读原文) | pt-BR 原生关键词+LLM 可见性优先 |
 | 阿拉伯 | Google 93.5–96.4%(沙特 94.55%、阿联酋 93.51%、埃及 96.42%);Bing 主要在桌面(7.6–11.0%)([ar.md](../markets/ar.md)) | RTL 全链;阿拉伯语占「已知内容语言」网站的 0.6%(W3Techs);方言页的 AI 引用预期单独校准(本套件口径) | `dir="rtl"`+MSA 骨架/方言层决策 |
@@ -70,7 +70,7 @@
 | 称谓/语域 | **德语 Sie/du 按国别定**(B2B 默认 Sie;德国 du 化快于奥/瑞);**日语です/ます 全站一致**(学术栏可用だ/である);韩语敬语体系统一 |
 | 语域分裂 | **阿拉伯=MSA 骨架+方言层**(埃及/海湾)进正文;**印尼=baku(正式)/gaul(口语)双轨**;**印地=Hinglish 混码**(罗马化/天城体/英语互换,真实量在 Hinglish 非纯印地语);越南=有调/无调双轨(移动端常不打入) |
 | 文字方向 | 阿拉伯全链 RTL:`dir="rtl"`+双向文本+镜像布局+逻辑 CSS 属性 |
-| 文字变体 | 日语全/半角(ＳＥＯ/SEO)与片假名转写变体归组;阿拉伯正字变体(hamza/ta-marbuta)归组;**波兰 9 个变音字母:内容带正确变音符写**(Google 有调/无调都匹配);**泰文无词间空格——密度工具与精确匹配计数失效**,须验证分词;土耳其黏着语长词干+屈折形式 |
+| 文字变体 | 日语全/半角(ＳＥＯ/SEO)与片假名转写变体归组;阿拉伯正字变体(hamza/ta-marbuta)归组;**波兰 9 个变音字母:内容带正确变音符写**(查询词有带调和不带调两种写法时,Google 两种页面都考虑,再按搜索者的语言设置套用该语言的规则,[官方](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites#multilingual),核对 2026-12-14);**泰文无词间空格——密度工具与精确匹配计数失效**,须验证分词;土耳其黏着语长词干+屈折形式 |
 | 排版细节 | 法语 `:;!?` 前有不换行空格;`1.000,00`(de)vs `1,000.00`(en/zh);中文日期 `2026年10月9日` |
 | FAQ | 中文 ≥10 对、答 80–200 字;英文覆盖 10 个真实买家问题 |
 

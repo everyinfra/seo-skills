@@ -91,8 +91,9 @@
 
 ### 2.4 易混淆情形
 
-- **垃圾内容更新(spam update)vs 人工操作**:垃圾内容更新由自动系统执行，无通知，按更新窗口对齐；人工操作有 Search Console 条目。2026 年的垃圾内容更新有 2026-06-24、2026-08-18、2026-09-24 三次（[Search Status Dashboard](https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu)，时间为太平洋时间）。两类同期出现时，用报告区分。Google 的说法:改正后，自动系统要「数月」才会学到站点已合规；链接垃圾更新（link spam update）之后，被消除的垃圾链接带来的排名收益不会回来（[垃圾内容更新说明](https://developers.google.com/search/updates/spam-updates)）。
+- **垃圾内容更新(spam update)vs 人工操作**:垃圾内容更新由自动系统执行，无通知，按更新窗口对齐；人工操作有 Search Console 条目。2026 年的垃圾内容更新有 03-24、06-24、08-18、09-24、12-08 五次（[Search Status Dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)，时间为太平洋时间，核对 2026-12-14）。两类同期出现时，用报告区分。Google 的说法:改正后，自动系统要「数月」才会学到站点已合规；链接垃圾更新（link spam update）之后，被消除的垃圾链接带来的排名收益不会回来（[垃圾内容更新说明](https://developers.google.com/search/updates/spam-updates)）。
 - **技术事故**:Search Status Dashboard 记录过一次排名问题：2024-08-15 17:15 至 2024-08-20 04:30（太平洋时间），与 8 月核心更新同期（[事件页](https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S)）。Google 自己的故障也会与更新混淆；对齐自家发布日历(drift-monitoring 五第 3 步)和这个面板后，再下结论。
+- **自己拦了 Googlebot,看起来像被罚**:2026-12-07 John Mueller 公开了一条 Google 通过 Search Console 发给站点的提醒:重要页面对 Googlebot 返回 403,页面会逐渐掉出搜索结果,可能是误拦;他说外人看这类技术问题很像「惩罚」（[SER 2026-12-07](https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html)转载原文）。排查照提醒里的做法:效果报告比较最近 28 天与上一期,按页面看展示差额,对掉得最多的 URL 跑网址检查,看有没有「因禁止访问(403)而被屏蔽」;再查 WAF、CDN 的拦 bot 规则。没有人工操作条目时先排除这一项。
 - **Yandex/百度口径**:Yandex 滤镜(Минусинск 类)与百度低质屏蔽是各自生态的算法性过滤,各市场实况见 [site-networks](../research/site-networks.md) 第三节;滤镜时长没有一手出处,不写数字。
 
 ## 三、恢复手册

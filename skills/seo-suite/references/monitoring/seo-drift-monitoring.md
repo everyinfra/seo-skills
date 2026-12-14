@@ -69,6 +69,10 @@ URL 归一化：scheme/host 小写、去默认端口 80/443、query 参数排序
 
 > [核对 2026-11-30] 续记(Dashboard 的 incidents.json 直接核对,美国太平洋时间):**2026 年 11 月核心更新** 2026-11-10 至 2026-11-24([事件页](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc))。**2026 年 12 月核心更新已预告、未开始**:2026-11-24 在 Dashboard 发预告([事件页](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)),只说 12 月推出,重点是理解和排序相关内容(包括更长、更复杂的问题),以及开了个性化的用户的个性化结果,适用全部地区和语言。这条记录没有结束时间,看起来像「进行中」;行业媒体称 Google 发言人确认尚未上线、上线当天另行公告([SER 2026-11-24](https://www.seroundtable.com/google-december-2026-core-update-42615.html))。归因窗口从「开始推出」那条更新算起,不从预告日算;时间线 JSON 里预告记 `status:"preannounced"`。
 >
+> [核对 2026-12-14] 续记(incidents.json,美国太平洋时间):**2026 年 12 月垃圾内容更新** 2026-12-08 00:29 至 2026-12-09 04:45([事件页](https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z)),全球全语言,事前没有预告,约 1 天 4 小时完成。12 月核心更新那条记录仍只有 11-24 的预告,没有开始推出。**12-11 起未确认波动**:行业媒体称多家工具和社区反馈波动变大、周末更高,Google 没有公告([SER 2026-12-11](https://www.seroundtable.com/google-pre-core-update-volatility-42744.html),第三方);归因记 `unconfirmed_volatility`,不写成核心更新已开始。垃圾内容更新的余波和 12 月核心更新很可能挨得近,12-08 前一周的基线现在就存。
+>
+> **Search Console 点击里的机器人(第三方,Google 未确认)**:Morningscore 称 2026-10-31 起机器人点击搜索结果并被计入点击;它的 28 个页面 Search Console 报 2,106 次点击,分析工具只记到 95 次访问,特征是排名很靠后却 CTR 很高([SER 2026-12-10](https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html))。只是一家的样本。查法(本套件口径):点击突增的页逐页对分析工具的落地页访问;差距集中在少数页、且平均排名 20 名以后 CTR 异常高,就把这些页单列,不算进增长。
+>
 > **官方预告规则(2026-11-24 新页)**:[How to stay informed](https://developers.google.com/search/docs/ranking/stay-informed) 写明两类变化会提前通知:需要站点调整的政策、技术指南或资格变化;可能造成大范围排名波动的更新(如核心更新)。英国用户可能遇到明显排名变化时,按英国 CMA 的 [fair ranking 行为要求](https://www.gov.uk/find-digital-markets-measures/google-search-fair-ranking-conduct-requirement)提前通知。预告、开始和完成都发在 Dashboard,可订阅 `https://status.search.google.com/en/feed.atom`。评估流量:等 Dashboard 标完成,再加至少一周推出后的数据;对排名变化的意见走[反馈页](https://developers.google.com/search/docs/ranking/submit-feedback)。上面「10–14 天定损」是行业做法,官方下限是完成后至少一周。
 
 **归因流程([官方《Debugging drops》](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)核对 2026-10-21 + 行业实践)**:
@@ -77,7 +81,7 @@ URL 归一化：scheme/host 小写、去默认端口 80/443、query 参数排序
 3. 时间对齐:下降首日 vs 官方更新窗口,**同时对照自家发布日历**——区分技术事故最硬的信号;
 4. 类目级传感器旁证;
 5. GSC 分层(query/page/device/国家);**impressions 平+clicks 降→不是算法,是 SERP 特性/竞品截流(如 AIO)**;
-6. **结论时点**:官方至少 1 周，本套件口径 1–2 周;2026 年 6、8、9 月连续有垃圾内容更新，须先排除上一次更新的余波与更新重叠。
+6. **结论时点**:官方至少 1 周，本套件口径 1–2 周;2026 年 6、8、9、12 月都有垃圾内容更新，须先排除上一次更新的余波与更新重叠。
 
 **时间线要点**(完整清单见 status.search.google.com，不预设每年次数):行业媒体称 2026-03-24 至 03-25 有一次不到 20 小时的垃圾内容更新，随后 03-27 开始核心更新（SEJ，第三方）；**2024-08-15 17:15 至 08-20 04:30（太平洋时间）官方记录了一次排名问题（[事件页](https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S)），与 8 月核心更新同期。技术事故和算法更新出现在同一个官方面板——归因必须能区分。**官方[排名系统指南](https://developers.google.com/search/docs/appearance/ranking-systems-guide)把 reviews system 列为现行系统；Dashboard 上不再看到独立的 reviews update，是本套件的观察，不是官方声明。
 
