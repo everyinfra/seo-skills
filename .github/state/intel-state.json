@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T14:24:33.377272+00:00",
+ "checked_at": "2026-12-14T15:35:09.547594+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -72,8 +72,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "176c09ec2427f38b9312970e65edb005",
-   "ts": "2026-12-13T14:24:15.672430+00:00"
+   "hash": "210edd0f10b6f4c2c814d665a0cbdcc3",
+   "ts": "2026-12-14T15:34:51.951823+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
@@ -120,25 +120,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "336df8e4ad7f589bda95f1dbabc0cc50",
-   "ts": "2026-12-13T14:24:29.576192+00:00"
+   "hash": "4be3fe18fd0fd019cee50a9c342fb097",
+   "ts": "2026-12-14T15:35:03.755305+00:00"
   },
   "statcounter-ai": {
-   "hash": "57eb78781b2541039b5039e5f0775a76",
-   "ts": "2026-12-13T14:24:30.135522+00:00"
+   "hash": "557f1e806bc1bfeefc4c9c06fa54542f",
+   "ts": "2026-12-14T15:35:04.510864+00:00"
   },
   "semrush-sensor": {
-   "hash": "a8b5930834a4913dc69ea1504590d78c",
-   "ts": "2026-12-10T15:20:47.705098+00:00"
+   "hash": "b2a6f18d98b994a8a5519f53b13a5c36",
+   "ts": "2026-12-14T15:35:05.245148+00:00"
   },
   "seroundtable": {
-   "top": "Google Drops Its Seasonal Holidays Doodle",
+   "top": "Google's John Mueller On What's Not Genuinely Useful Programmatic Content",
    "seen": [
-    "Google On When To Fix 404 Errors & Updates 404 & Sitemaps Docs",
-    "Daily Search Forum Recap: November 27, 2026",
-    "Search News Buzz Video Recap: Google November Core Update, December Core Preannounced, Search Ranking Hub, Google StarSearch & Search Ad News",
-    "Bing AI Mode Ads Blending More With Organic Results",
-    "Google AI Mode Image Results Ask A Follow Up Button",
     "Google Search Hanukkah Menorah Is Live For 2026",
     "Click Data Coming To Google Search Console Generative Al Report",
     "Google Search Ranking Volatility - The Calm Before The Storm",
@@ -183,12 +178,17 @@
     "Google Pre-Core Update Search Volatility Hits Hard",
     "Google AI Overviews External Links Drops To 15% After Reaching 70%",
     "Google AI Mode Where To Learn More Cards",
-    "Google Drops Its Seasonal Holidays Doodle"
+    "Google Drops Its Seasonal Holidays Doodle",
+    "Google's John Mueller On What's Not Genuinely Useful Programmatic Content",
+    "Google UGC Fresh Data Program: Creator Profiles & Adds Peer-to-Peer Q&A",
+    "Google Ads Manage Call Reporting Help Doc Updated",
+    "Hidden Google AI Overview Link Parameter Code Elements?",
+    "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon"
    ],
-   "ts": "2026-12-13T14:24:31.964392+00:00"
+   "ts": "2026-12-14T15:35:06.533075+00:00"
   },
   "google-docs-rss": {
-   "top": "Updated guidance on allowing Googlebot to fetch explicit video files",
+   "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
    "seen": [
     "Updating the Indexing API quota page",
     "Added documentation on the UGC Fresh Data Program",
@@ -214,9 +214,10 @@
     "Added button label options and a new button attribute to the favorites documentation",
     "Bringing the aggregator and supplier features to AI Mode and AI Overviews",
     "Ported still-relevant guidance from 2006 blog posts",
-    "Updated guidance on allowing Googlebot to fetch explicit video files"
+    "Updated guidance on allowing Googlebot to fetch explicit video files",
+    "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms"
    ],
-   "ts": "2026-12-10T15:20:48.220028+00:00"
+   "ts": "2026-12-14T15:35:05.852307+00:00"
   },
   "openai-bots-rss": {
    "hash": "f237661cad613ae8cbd3da9f508b2565",
