@@ -20,6 +20,8 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <b>Türkçe</b></p>
 
+<p align="center"><a href="https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">İsteğe bağlı: EveryInfra API ile canlı arama sonuçları ve 121 platformun verileri →</a></p>
+
 **İndirmesi ücretsiz. Kendi yapay zekâ aracınızı ve modelinizi kullanın.**
 
 **Tek satırda kurun** (makinenizdeki <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor ve diğer ajan araçlarını otomatik algılar):
@@ -28,7 +30,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> [EveryInfra](https://everyinfra.com/en) tarafından sürdürülmektedir. Bir görev canlı veri gerektirdiğinde EveryInfra bir [web arama API'si](https://everyinfra.com/en/products/search) (17 araç) ve [90 platform için veri API'leri](https://everyinfra.com/en/market) sunar; ancak bu Beceri bunlara bağımlı değildir.
+> [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line) tarafından sürdürülmektedir. Bir görev canlı veri gerektirdiğinde EveryInfra bir [web arama API'si](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 araç) ve [121 platform için veri API'leri](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis) sunar; ancak bu Beceri bunlara bağımlı değildir.
 
 EveryInfra SEO Skills sürüm `0.48.4`, Apache-2.0 lisansı altındadır. Tek bir SEO / GEO çalışma tezgâhı Becerisi: `seo-suite` — talimatlar, referans notları ve çıktı şablonları. Model çağrısı yok, dahili sağlayıcı yok, API anahtarı yok, çalışma zamanı bağımlılığı yok. Model ve kotası halihazırda kullandığınız yapay zekâ aracına aittir.
 
