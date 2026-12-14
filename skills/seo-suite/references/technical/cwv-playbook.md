@@ -2,7 +2,7 @@
 
 > 建立于 2026-10-09，2026-10-18 与 2026-10-21 两次逐条核对（2026-11-05 补第九节 SPA 软导航，复核于 2026-11-05） web.dev、Chrome 文档、CrUX 发布说明和 Google Search Central。本手册是 CWV 总纲：四指标全景、INP/CLS/TTFB 深度、第三方脚本治理、优化优先级。LCP 的四段拆解与诊断顺序见 [LCP.md](LCP.md)；JS 渲染策略见 [rendering-seo.md](rendering-seo.md)；审计扣分规则见 [audit-rule-catalog.md](audit-rule-catalog.md)。
 
-> **CrUX 软导航（实验性）**：2026-10-13 发布的 CrUX 2026-09 数据集新增 LCP/INP/CLS 的软导航实验变体（SPA 路由切换），BigQuery 和 CrUX API 都可查；API 指标名为 `experimental_largest_contentful_paint_with_softnavs` 等（[CrUX 发布说明](https://developer.chrome.com/docs/crux/release-notes)、[CrUX API](https://developer.chrome.com/docs/crux/api)，核对 2026-10-21）。同期全量统计：18,376,044 个 origin；LCP 良好 68.3%、CLS 81.7%、INP 85.4%、三项全过 55.9%；计入软导航后分别为 72.1%、85.1%、87.4%、59.5%。做竞品基准时注明「含/不含软导航」，两种口径不混用。2026-09-08 的发布说明提到 INP 持续回退，官方没有给出原因。引用软导航指标时标 [experimental]。发布日期、指标名和转正时间只写在[事实表](../overview/facts.md#crux-softnav)；SPA 怎么用见第九节。
+> **CrUX 软导航（实验性）**：2026-10-13 发布的 CrUX 2026-09 数据集新增 LCP/INP/CLS 的软导航实验变体（SPA 路由切换），BigQuery 和 CrUX API 都可查；API 指标名为 `experimental_largest_contentful_paint_with_softnavs` 等（[CrUX 发布说明](https://developer.chrome.com/docs/crux/release-notes)、[CrUX API](https://developer.chrome.com/docs/crux/api)，核对 2026-10-21）。同期全量统计：18,376,044 个 origin；LCP 良好 68.3%、CLS 81.7%、INP 85.4%、三项全过 55.9%；计入软导航后分别为 72.1%、85.1%、87.4%、59.5%。最新一期 2026-11 数据集（2026-12-08 发布，核对 2026-12-14）：17,965,345 个 origin；LCP 良好 70.1%、CLS 82.0%、INP 85.2%、三项全过 57.5%；计入软导航后分别为 75.1%、85.4%、87.0%、61.8%。官方说 LCP 和 FCP 变好主要在移动端，没有给出原因；自己站同期变好时先和全网涨幅比，不全记成改版功劳（本套件口径）。做竞品基准时注明「含/不含软导航」，两种口径不混用。2026-09-08 的发布说明提到 INP 持续回退，官方没有给出原因。引用软导航指标时标 [experimental]。发布日期、指标名和转正时间只写在[事实表](../overview/facts.md#crux-softnav)；SPA 怎么用见第九节。
 
 ## 一、四指标全景
 
@@ -271,7 +271,7 @@ SPA（单页应用）点链接时不重载整页，只用 JS 换内容并改 URL
   4. 软导航的数据记在用户导航到的那个 URL 下，按页定位问题比以前容易：先按 URL 查实验版，找出哪个路由差。
   5. 自建 RUM：按 Chrome 的[测量软导航文档](https://developer.chrome.com/docs/web-platform/soft-navigations)接入，口径和 CrUX 对齐。
 - **脚本**：`python3 scripts/field_data.py --url URL --key KEY` 有软导航数据时单列「含软导航（experimental）」一节，没有就不显示；实验值不进退出码、不进 `--as-cwv-csv`。
-- **会变的地方**：官方说转正前每月都可能调整测量方法；2026-11-11 的发布已在 CrUX API 加上 FCP 和导航类型的软导航数据，BigQuery 晚一个月（见[事实表](../overview/facts.md#crux-softnav)）。按月复核事实表。
+- **会变的地方**：官方说转正前每月都可能调整测量方法；2026-11-11 的发布已在 CrUX API 加上 FCP 和导航类型的软导航数据，BigQuery 从 2026-12-08 的发布起也有（见[事实表](../overview/facts.md#crux-softnav)）。按月复核事实表。
 
 ## 检查清单
 

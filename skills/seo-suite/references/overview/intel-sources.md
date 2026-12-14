@@ -92,13 +92,13 @@
 新仓扫描(双周):GitHub 搜索 `q=seo+claude+skill+created:>YYYY-MM-DD&sort=stars`、`q=geo|aeo|ai-visibility in:name,description created:>`、topics `generative-engine-optimization` / `chatgpt-seo`。Awesome 清单订阅 `commits.atom`:[bmpi-dev/awesome-seo](https://github.com/bmpi-dev/awesome-seo)、[amplifying-ai/awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization)、[DavidHuji/Awesome-GEO](https://github.com/DavidHuji/Awesome-GEO)(旧文写 "amplifying-ai/bmpi-dev awesome-seo",仓库名不对,已改)。codex-seo 已改名为 [AgriciDaniel/chatgpt-seo](https://github.com/AgriciDaniel/chatgpt-seo)。
 
 **商业产品风向标**(官方公告 + 第三方):
-- Search Console 生成式 AI 效果报告:先给部分站点,后对全部站点开放([日期](facts.md#gsc-genai));Search 报告含 AI Overviews 与 AI Mode,Discover 另有独立报告;2026-12-01 起给点击、展示和 CTR(此前只给展示),维度有页面、国家、日期、设备([Search Central 博文](https://developers.google.com/search/blog),[帮助页](https://support.google.com/webmasters/answer/16984139))。
+- Search Console 生成式 AI 效果报告:先给部分站点,后对全部站点开放([日期](facts.md#gsc-genai));Search 报告含 AI Overviews 与 AI Mode,Discover 另有独立报告;2026-12-01 起给点击、展示和 CTR(此前只给展示),维度有页面、国家、日期、设备;2026-12-09 起 API 可取([博文](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms))([Search Central 博文](https://developers.google.com/search/blog),[帮助页](https://support.google.com/webmasters/answer/16984139))。
 - 2026-09-24 起,效果报告新增「Web: multimodal」搜索类型(Lens、Circle to Search、上传图片、Chrome 右键搜图)([博文](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc))。
 - Google 官方页面写明正在测试 AI Mode 里的广告([Ads in AI Mode](https://business.google.com/us/accelerate/announcements/ads-in-ai-mode/));这会改变 AI Mode 的点击构成,数据层面要关注。
 - 厂商 MCP 化:Profound 在 2025-10-15 发布 MCP 服务器([博文](https://www.tryprofound.com/blog/bring-profound-data-directly-into-your-ai-workflow-with-mcp));竞品重心从 SEO 审计转向 AI 可见性监测加 MCP,是第三方观察。
 
 **风险信号(防套件建议过时)**:
-- Google 垃圾内容更新 2026 年共 4 次:03-24、06-24、08-18、09-24(Status Dashboard 的 Ranking 历史页)。核心更新 2026-03-27、2026-05-21。
+- Google 垃圾内容更新 2026 年截至 12-14 共 5 次:03-24、06-24、08-18、09-24、12-08(Status Dashboard 的 Ranking 历史页)。核心更新 2026-03-27、2026-05-21、2026-11-10;12 月核心更新已预告、未开始。
 - 垃圾内容政策页现在写明:试图操纵 Google 搜索里的生成式 AI 回答也属于 spam([spam policies](https://developers.google.com/search/docs/essentials/spam-policies),页面日期 2026-08-28)。文档更新记录 2026-05-15 有单列条目「Clarifying that spam policies apply to generative AI responses in Google Search」(旧版写「没有单列、不写日期」是错的,2026-11-05 更正)。2026-04-14 起垃圾举报可能直接触发人工操作(04-23 补充),见 [penalty-recovery.md](../monitoring/penalty-recovery.md) 1.1。
 - 2026-08-28 站点声誉政策更新,内容是调整欧洲经济区内的执法方式([文档更新记录](https://developers.google.com/search/updates))。
 - AI 内容检测的进展会影响「人类化改写」类建议的有效期,每季复核一次(本套件口径)。

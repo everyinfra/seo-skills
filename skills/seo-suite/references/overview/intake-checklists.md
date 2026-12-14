@@ -92,32 +92,36 @@
 
 | 表面 | 第一方可见性指标 | 点击/流量指标 | 不存在项 |
 |---|---|---|---|
-| Google AIO+AI Mode | GSC「生成式 AI 效果报告」:impressions 按 page/country/date/device([帮助页](https://support.google.com/webmasters/answer/16984139));Insights 报告的生成式 AI 查询组和 impression share(五档区间) | GSC 生成式 AI 报告的 clicks、CTR(2026-12-01 起);**GA4 里仍在 Organic Search 内**,只有英国用户的流量能按 `googsrc=ai-uk` 拆出来([validation-guide](../technical/validation-guide.md)) | 逐条查询(只给查询组);这份报告的 API |
+| Google AIO+AI Mode | GSC「生成式 AI 效果报告」:impressions 按 page/country/date/device([帮助页](https://support.google.com/webmasters/answer/16984139));Insights 报告的生成式 AI 查询组和 impression share(五档区间) | GSC 生成式 AI 报告的 clicks、CTR(2026-12-01 起;2026-12-09 起 API 可取);GA4 关联 Search Console 后有 Generative AI 报告(2026-12-10 起,见下一节);**GA4 的会话仍在 Organic Search 内**,只有英国用户的流量能按 `googsrc=ai-uk` 拆出来([validation-guide](../technical/validation-guide.md)) | 逐条查询(只给查询组,API 也不给);平均排名 |
 | Copilot/Bing 及伙伴 AI | Bing WMT AI Performance:citations、grounding queries([2026-02-10 公测](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/));Intents/Topics/Citation Share/Compare([2026-06-16 起 preview](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/)) | GA4 AI Assistant 通道 | 排名、权威、重要性(Bing 帮助页写明该报告只显示被引用次数,不衡量这些) |
 | Google Shopping(AI Mode/Gemini app) | Merchant Center AI performance insights([帮助页](https://support.google.com/merchants/answer/17200695):目前只对澳大利亚、加拿大、印度、新西兰和美国的 Merchant Center 账户、英文查询开放,先在账户里确认) | MC/Ads 转化报表 | 逐查询引用明细 |
-| ChatGPT/Claude/Perplexity/Gemini app | **无第一方引用报告**——只有合成探针,标注为探针 | GA4 AI Assistant 通道 | 一切官方引用/展示数 |
+| 百度搜索的 AI 答案 | 百度搜索资源平台「AI 流量分析」:引用量、曝光量、热门关键词和页面(分阶段开放,[公告](https://ziyuan.baidu.com/college/articleinfo?id=3519),口径见 [zh.md](../markets/zh.md) 第七节,核对 2026-12-14) | 同一处的点击量 | 点击率(官方说曝光和点击统计范围不同,不能相除);传统搜索以外的场景 |
+| ChatGPT | Business Hub 的 Insights(2026-11-10 起 beta,认领并验证商家后可看;[公告](https://openai.com/index/introducing-businesses-chatgpt/)、[帮助页](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt),核对 2026-12-14):mentions(线上商家 = 链接或引用你的网站,或购物结果里出现你店的报价;只提品牌名不算)、discovery topics(主题归类) | 同一处的 website clicks;GA4 AI Assistant 通道 | 单条提示词和对话;空白不等于 0(可能没到门槛);没认领的站只有合成探针 |
+| Claude/Perplexity/Gemini app | **无第一方引用报告**——只有合成探针,标注为探针 | GA4 AI Assistant 通道 | 一切官方引用/展示数 |
 
 **三源对账纪律**:探针(引擎*可能*怎么说)/GSC(实际展示了什么)/GA4(实际点来了多少)——健康项目三者同涨;两两发散即诊断信号:GSC≫探针→查询集太窄要扩;探针有而 GSC 少→主题搜索量低,转移 AEO 精力。探针分与第一方数永远分列两列各自标源标日期,背离(如 Citation Share 降而探针分升)按 finding 上报,不许平均掉。
 
-### GSC 生成式 AI 效果报告 事实卡(核对 2026-10-21;点击、查询组两条核对 2026-12-07)
+### GSC 生成式 AI 效果报告 事实卡(核对 2026-10-21;点击、查询组两条核对 2026-12-07;API 一条核对 2026-12-14)
 
 来源:[Search Central 博文](https://developers.google.com/search/blog)、[2026-12-01 博文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)、[帮助页](https://support.google.com/webmasters/answer/16984139)、[multimodal 博文 2026-09-24](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc)。
 
 - 先给一部分站点,**后对全球所有站点开放**([日期](facts.md#gsc-genai))。Search 报告含 AI Overviews 和 AI Mode;Discover 另有一份独立报告。
-- 指标:**点击、展示、CTR**(2026-12-01 起加点击和平均 CTR,Search 和 Discover 两份报告都加;此前只有展示);维度:页面、国家、日期、设备;日期粒度含小时、天、周、月。帮助页只写了导出按钮(图表与表格),没写 API。**2026-10-21 在官方页面找不到 API 说明;自动化前先复核 Search Console API 更新记录。** 2026-11-30 复核:Search Analytics API 的 `type` 取值里仍没有生成式 AI 报告。2026-12-07 复核:12-01 博文和帮助页都没提 API。
+- 指标:**点击、展示、CTR**(2026-12-01 起加点击和平均 CTR,Search 和 Discover 两份报告都加;此前只有展示);维度:页面、国家、日期、设备;日期粒度含小时、天、周、月。可用导出按钮,也可用 API(下一条)。
+- **2026-12-09 起有 API**([博文](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)、[API 文档](https://developers.google.com/webmaster-tools/v1/searchanalytics/query),核对 2026-12-14;此前只能导出):Search Analytics API 请求加 `"scope": "generativeAi"`,`type` 取 `web`、`webMultimodal` 或 `discover`,返回点击、展示、CTR;不传 `scope` 时是 `overall`,含 AI 功能,旧集成不用改。历史数据从 2026-05-18 起。没有平均排名和查询维度;没有 AI 展示时返回空行。平台属性(YouTube、Instagram、TikTok、X)同日进 Sites API 和 Search Analytics API(`siteUrl` 前缀 `sc-creator-profile:`,从 `sites.list` 取),也能开 BigQuery 批量导出;API 里不能增删平台属性。
 - **2026-11-16 API 新增三项**([博文](https://developers.google.com/search/blog/2026/11/search-analytics-api-update)、[API 文档](https://developers.google.com/webmaster-tools/v1/searchanalytics/query),核对 2026-11-30):`brandedClassification` 品牌 / 非品牌分组和过滤(口径见 [kpi-definitions.md](../monitoring/kpi-definitions.md) 品牌一条);`type: webMultimodal`(Lens、Circle to Search、上传图片);`filterLists` 一次传多个国家或设备(同一维度不能同时出现在 `filters` 和 `filterLists`)。开局取数时,多市场站点用 `filterLists` 一次拉区域,不再逐国请求。
 - **2026-12-01 四项更新**([博文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)、[帮助页](https://support.google.com/webmasters/answer/16984139),核对 2026-12-07):①两份生成式 AI 报告加点击和平均 CTR。②Insights 报告「Queries leading to your site」多一张 Generative AI features 卡:把语义相近的查询并成查询组(top、trending up、trending down),每组给展示数和 impression share。impression share 是该组查询的生成式 AI 回答里至少带一个你站链接的占比,只对展示超过 100 的组显示,分五档(0–20% 到 80–100%)。Google 说明出于隐私不给单条查询。③平台属性(YouTube、Instagram、TikTok、X)也有生成式 AI 报告。④property groups:同一品牌的网站和平台属性自动归成一组,一页看合计点击、展示和各属性的贡献。
-- **怎么用(本套件口径)**:点击从 2026-12-01 起记,官方没说历史是否回填,12-01 前后不做环比;impression share 是区间不是点值,只记档位变化;查询组不是查询,不和效果报告的查询表逐条对。2026-11-29 行业媒体「几周内加点击」的传闻([SER](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html))至此落地。
+- **怎么用(本套件口径)**:点击在界面上 2026-12-01 才出现,但 API 的历史数据从 2026-05-18 起(12-09 博文),做趋势用 API 拉同一段日期,不拿 12-01 前后的旧导出文件拼;`scope: generativeAi` 的数已含在 `overall` 里,不能相加;impression share 是区间不是点值,只记档位变化;查询组不是查询,不和效果报告的查询表逐条对。2026-11-29 行业媒体「几周内加点击」的传闻([SER](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html))至此落地。
 - 同一站点在一次生成式 AI 结果里出现多个链接,图表按属性只算一次展示;按页面分组时按页面聚合。和经典结果的展示口径不同,**不要一比一对比**(本套件口径)。
 - **2026-09-24 起**,效果报告和这份报告都多了「Web: multimodal」搜索类型(Lens、Circle to Search、上传图片、Chrome 右键搜图)。官方没说明历史数据是否回填,所以 9 月前后做环比,先分别按「Web: text-based」和「Web: multimodal」导出再比(本套件口径)。
-- 已知记录:2026-08-13 至 08-17 有日志错误,生成式 AI 报告的展示偏低([数据异常记录](https://support.google.com/webmasters/answer/6211453))。
+- 已知记录:2026-08-13 至 08-17 有日志错误,生成式 AI 报告的展示偏低;2026-11-09 至 11-11 又有一次日志错误,Search 的生成式 AI 报告展示偏低([数据异常记录](https://support.google.com/webmasters/answer/6211453),核对 2026-12-14)。
 - 属性看不到报告:记录原因和首次见到数据的日期,作为后续环比的真基线。
-- 旧稿里的「数据回填自 2026-05-18」「UK 先行」「AIO 展示 = 被用作 grounding source」找不到一手来源,已删。
+- 旧稿里的「UK 先行」「AIO 展示 = 被用作 grounding source」找不到一手来源,已删。「数据自 2026-05-18」曾因无一手来源删掉,2026-12-09 博文和 API 文档已写明,恢复。
 
 ### GA4 "AI Assistant" 通道盲区(2026-05-13 新增默认通道;[发布说明](https://support.google.com/analytics/answer/9164320)、[默认通道定义](https://support.google.com/analytics/answer/9756891))
 
-- 规则:`medium` 精确匹配 `ai-assistant`;覆盖 ChatGPT/Gemini/Claude/Deepseek/Copilot/Grok 等推荐流量;**明确排除 Google 自家 AIO 与 AI Mode(归 Organic Search,GA4 无任何维度可拆)**;
-- 三禁令:**不得把 AI Assistant 报成"全部 AI 流量"**(仅非 Google 助手);**不得从 GA4 推算"AIO 占 organic 的份额"**(无第一方指标,估计当数据=编造);AIO 展示涨而 organic 点击跌时,两数并列+明说 GA4 无法归因该点击;
+- 规则:`medium` 精确匹配 `ai-assistant`;覆盖 ChatGPT/Gemini/Claude/Deepseek/Copilot/Grok 等推荐流量;**明确排除 Google 自家 AIO 与 AI Mode(归 Organic Search,GA4 的会话数据没有维度可拆)**;
+- **2026-12-10 起 GA4 有 Generative AI 报告**([发布说明](https://support.google.com/analytics/answer/9164320)、[帮助页](https://support.google.com/analytics/answer/19061024),核对 2026-12-14):关联 Search Console 后,在「Search Console」报告集合里按页面、国家、设备看 AI Overviews 和 AI Mode 的展示、点击、CTR,数据从 2026-05-18 起。数来自 Search Console,单独显示,不和会话、活跃用户、关键事件合并,所以仍不能算 AI 功能带来的转化;
+- 三禁令:**不得把 AI Assistant 报成"全部 AI 流量"**(仅非 Google 助手);**不得从 GA4 推算"AIO 占 organic 的份额"**(GA4 会话里没有这个指标,估计当数据=编造;要看点击用 Search Console 或 GA4 的 Generative AI 报告);AIO 展示涨而 organic 点击跌时,两数并列+明说 GA4 会话无法归因该点击;
 - onboarding 检查:老属性等 backfill;自定义报表加该通道为 AEO 项目主 KPI;禁并入 Organic/Direct 旧模板。
 
 ### 快照漂移对比纪律(seo-drift 类分析)
@@ -125,14 +129,14 @@
 - 前置:**两快照必须同源**(GSC 配 Ahrefs=无效);每输入 ≥50 行;join 键(query/page/url)不得重复;noise 默认 5%,**YMYL 行业用 10%**(过滤质量评估员指南波动);
 - 六分类:growth / decline / **reshuffle**(指标反向大动,如展示涨位置跌)/ stable / new / lost;**reshuffle 飙升=AI Mode 意图重加权的前导指标,下季度才会显化为涨跌,勿抢跑反应**;>40% decline→跑内容+技术侧诊断;>20% reshuffle→AEO 意图对齐;>30% growth→内容放大;
 - position 特殊(低=好,方向自动反转);**position 噪声大于 impression/click**(8↔12 位摆动产生 ±30% 无意义摆动),诊断优先信展示/点击;GSC 数据滞后 ~3 天(取数窗口止于 3 天前);
-- **Core Update 纪律:rollout 期间不跑**,等 dashboard 标"rollout complete"+7-14 天沉淀;triage 跑两次——day-after(冲击态)与 14 天后(沉淀态),两者常不一致,以 14 天为准;AI 报告无点击,只能做 impressions drift。
+- **Core Update 纪律:rollout 期间不跑**,等 dashboard 标"rollout complete"+7-14 天沉淀;triage 跑两次——day-after(冲击态)与 14 天后(沉淀态),两者常不一致,以 14 天为准;AI 报告的点击、展示、CTR 都能做 drift(API 见上面事实卡)。
 
-### 算法更新状态卡(2026-10-21 按 Status Dashboard 重核;下次约 2026-12 复核)
+### 算法更新状态卡(2026-12-14 按 Status Dashboard 重核;12 月核心更新开始后再核)
 
 来源:[Google Search Status Dashboard · Ranking 历史](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)。
 
-- 2026 年已列事件:Discover update 02-05(持续约 21 天);**spam update 03-24**;**core update 03-27**(约 12 天);**core update 05-21**(约 12 天);**spam update 06-24**(约 2 天);**spam update 08-18**(约 2 天 16 小时);**spam update 09-24**(约 13 天 16 小时,已完成)。
-- 最近一次 core update 是 2026-05-21;**2026-09 和 2026-10 没有 core update**——有些 SEO 博客误报,只按 Dashboard 所列归因。
+- 2026 年已列事件:Discover update 02-05(持续约 21 天);**spam update 03-24**;**core update 03-27**(约 12 天);**core update 05-21**(约 12 天);**spam update 06-24**(约 2 天);**spam update 08-18**(约 2 天 16 小时);**spam update 09-24**(约 13 天 16 小时);**core update 11-10**(约 13 天 20 小时);**spam update 12-08**(约 1 天 4 小时,12-09 完成)。
+- 最近一次已完成的 core update 是 2026-11-10 至 11-24;12 月 core update 只有 11-24 的预告,截至 2026-12-14 Dashboard 没有开始推出的记录;**2026-09 和 2026-10 没有 core update**——有些 SEO 博客误报,只按 Dashboard 所列归因。
 - core update 重新衡量质量和政策信号,不是技术信号变更:更新窗口会*暴露*既有技术债(抓取预算浪费、断 canonical 链、soft-404、JS 渲染孤儿路由),但技术修复是背景工作,不是解药。更新窗口内的排名波动,先分方向(全站 vs 单板块 vs 单模板;根因不同),不做反应式改动,内容和 E-E-A-T 侧同步审。
 
 ### 各审计门与阈值速查(对应通用/technical/monitoring intake 的量化依据)

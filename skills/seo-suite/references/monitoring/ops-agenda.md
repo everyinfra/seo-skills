@@ -70,7 +70,7 @@ python3 scripts/project.py ops monthly           # 周单 + 内容退役候选 +
 | 外部数据包 | `seo-ops/raw/external-*.json`,见第 5 节 | GSC 趋势、交叉清单、复验、GEO 都跳过 |
 | 监控库 | `monitor.py`(seo-ops/monitor/) | 硬告警只靠本周轻检 |
 
-GSC AI 报告、Bing AI Performance 目前没有 API,先读它们的导出文件。
+GSC 生成式 AI 报告 2026-12-09 起能用 Search Analytics API 取([事实表](../overview/facts.md#gsc-genai));`gsc_api.py` 还没加 `scope` 参数,先用自己的导出脚本或导出文件。Bing AI Performance 仍先读导出文件。
 
 ## 5. 外部数据包(seo-ops.external.v1)
 

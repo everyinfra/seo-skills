@@ -15,13 +15,13 @@
 | [crux-window](#crux-window) | CrUX 数据窗口 | 28 天滚动聚合,每天约 04:00 UTC 更新 | Chrome for Developers | 2026-10-24 |
 | [gsc-anomaly](#gsc-anomaly) | Search Console 展示数据异常期 | 2025-05-13 至 2026-04-27:展示、CTR、平均排名记录有误;点击不受影响 | Search Console 帮助 | 2026-10-24 |
 | [rich-results](#rich-results) | FAQ / HowTo 富结果退役 | FAQ:2023-08-08 收窄到知名政府和健康站,2026-05-07 起不再展示,文档 2026-06-15 删除。HowTo:2023-08-08 起只在桌面展示,2023-09-13 起桌面也不展示,2023-09-14 文档删除 | Search Central | 2026-10-24 |
-| [gsc-genai](#gsc-genai) | Search Console 生成式 AI 效果报告与控制 | 报告 2026-06-03 公布、先给部分站点;报告和 Search generative AI 控制 2026-08-31 起对全球所有站点开放;报告 2026-12-01 起有点击和平均 CTR(此前只有展示) | Search Central / 帮助 | 2026-12-07 |
+| [gsc-genai](#gsc-genai) | Search Console 生成式 AI 效果报告与控制 | 报告 2026-06-03 公布、先给部分站点;报告和 Search generative AI 控制 2026-08-31 起对全球所有站点开放;报告 2026-12-01 起有点击和平均 CTR(此前只有展示);2026-12-09 起 Search Analytics API 可取(`scope: generativeAi`,数据从 2026-05-18 起) | Search Central / 帮助 | 2026-12-14 |
 | [gsc-retention](#gsc-retention) | Search Console 效果数据保留期 | 最近 16 个月 | Search Central | 2026-10-24 |
 | [sitemap-limits](#sitemap-limits) | sitemap 单文件上限 | 50,000 个 URL 或 50MB(未压缩),先到为准 | Search Central | 2026-10-24 |
 | [googlebot-size](#googlebot-size) | Googlebot 抓取文件上限 | 每个受支持文件类型的前 2MB(按解压后计),PDF 前 64MB;CSS、JS 等资源各自单独计 | Search Central | 2026-10-24 |
 | [api-quotas](#api-quotas) | API 配额与行数上限 | 见下方分表 | Search Console API / Indexing API / CrUX API | 2026-10-24 |
 | [indexnow-batch](#indexnow-batch) | IndexNow 单次 POST 上限 | 10,000 个 URL | indexnow.org | 2026-10-24 |
-| [crux-softnav](#crux-softnav) | CrUX 软导航实验指标(SPA) | 2026-10-13 发布(CrUX 2026-09 数据集起,BigQuery、CrUX API、History API 都有);三个 `experimental_*_with_softnavs` 指标;2026-11-11 起再加 `experimental_first_contentful_paint_with_softnavs` 和 `experimental_navigation_types_with_softnavs`(CrUX API 和 CrUX Vis,BigQuery 下月);目标 2027-05 转正,转正后 Search Console 换用;转正前稳定版 Core Web Vitals 不变 | web.dev / Chrome for Developers | 2026-11-22 |
+| [crux-softnav](#crux-softnav) | CrUX 软导航实验指标(SPA) | 2026-10-13 发布(CrUX 2026-09 数据集起,BigQuery、CrUX API、History API 都有);三个 `experimental_*_with_softnavs` 指标;2026-11-11 起再加 `experimental_first_contentful_paint_with_softnavs` 和 `experimental_navigation_types_with_softnavs`(CrUX API 和 CrUX Vis;BigQuery 从 2026-12-08 发布的 2026-11 数据集起);目标 2027-05 转正,转正后 Search Console 换用;转正前稳定版 Core Web Vitals 不变 | web.dev / Chrome for Developers | 2026-12-14 |
 | [search-share](#search-share) | 搜索引擎份额(StatCounter,2026-11,全设备) | 见下方分表 | StatCounter | 2026-12-07 |
 
 ## 机器可读值
@@ -119,7 +119,8 @@ share.tr.yandex = 21.27
 - 2026-06-03 公布生成式 AI 效果报告(Search 和 Discover 各一份),先给一部分站点。
 - 2026-08-31 起,报告和「设置 → Search generative AI」控制对全球所有站点开放。展示太少的站点可能看不到报告。
 - 2026-12-01 起,两份报告给点击、展示和平均 CTR(按页面、国家、设备、日期);此前只给展示。AI 功能的点击和展示同时仍计在效果报告的「网页」搜索类型里。同日 Insights 报告加生成式 AI 查询组和 impression share,平台属性也有这份报告,细节见 [intake-checklists.md](intake-checklists.md) 的事实卡。
-- 来源:[Search Central 博客 2026-06-03](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports);[报告帮助页](https://support.google.com/webmasters/answer/16984139)("rolled out these insights to all properties worldwide",指标一节列 Clicks、Impressions、CTR);[控制帮助页](https://support.google.com/webmasters/answer/16908024)(同日全球开放);[Search Central 博客 2026-12-01](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)(点击与 CTR)。核对 2026-12-07。
+- 2026-12-09 起 Search Analytics API 支持这份数据:请求加 `scope: "generativeAi"`(默认 `overall`),`type` 只能是 `web`、`webMultimodal`、`discover`;返回点击、展示、CTR,数据从 2026-05-18 起;没有平均排名,也不能按查询拆。
+- 来源:[Search Central 博客 2026-06-03](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports);[报告帮助页](https://support.google.com/webmasters/answer/16984139)("rolled out these insights to all properties worldwide",指标一节列 Clicks、Impressions、CTR);[控制帮助页](https://support.google.com/webmasters/answer/16908024)(同日全球开放);[Search Central 博客 2026-12-01](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)(点击与 CTR);[Search Central 博客 2026-12-09](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)和 [API 文档](https://developers.google.com/webmaster-tools/v1/searchanalytics/query)(`scope` 参数)。核对 2026-12-14。
 
 <a id="gsc-retention"></a>
 ### Search Console 效果数据保留期
@@ -167,10 +168,10 @@ share.tr.yandex = 21.27
 
 - Chrome 151 上线 Soft Navigations API 后,CrUX 从 2026-10-13 发布的数据集(2026-09 采集)起,给三项 Core Web Vitals 各加一个含软导航的实验版:`experimental_largest_contentful_paint_with_softnavs`、`experimental_interaction_to_next_paint_with_softnavs`、`experimental_cumulative_layout_shift_with_softnavs`。软导航 = SPA 用 JS 换内容并改 URL、不整页重载。实验版把软导航和硬导航合在一起算;CrUX API 里软导航的数据记在用户导航到的那个 URL 下(满足常规收录条件时)。
 - 类型同稳定版:CLS 为 2 位小数字符串,LCP、INP 为整数毫秒,都有 p75 和三档直方图。
-- 稳定版 Core Web Vitals 分数不变,实验版并列评估;官方目标 2027-05 转正(视反馈而定),转正后 Search Console 换用新数据。2026-11-11 发布的 CrUX 2026-10 数据集已在 CrUX API 加上含软导航的 FCP(`experimental_first_contentful_paint_with_softnavs`,int 毫秒,p75,同 FCP)和导航类型数据(experimental_navigation_types_with_softnavs,fractions 占比,不是 p75,脚本不请求),BigQuery 下个月跟上;CrUX Vis 同步更新。
+- 稳定版 Core Web Vitals 分数不变,实验版并列评估;官方目标 2027-05 转正(视反馈而定),转正后 Search Console 换用新数据。2026-11-11 发布的 CrUX 2026-10 数据集已在 CrUX API 加上含软导航的 FCP(`experimental_first_contentful_paint_with_softnavs`,int 毫秒,p75,同 FCP)和导航类型数据(experimental_navigation_types_with_softnavs,fractions 占比,不是 p75,脚本不请求);BigQuery 从 2026-12-08 发布的 2026-11 数据集起也有这两项;CrUX Vis 同步更新。
 - 影响面:全部 origin 里约 70% 几乎没有软导航(软导航 <5% 页面浏览),只有约 7–11% 的 origin 一半以上页面浏览是软导航;前 1,000 站里这个比例是 35%(Android)和 42%(桌面)。软导航占多数的站,LCP、CLS 良好率大幅上升,INP 约翻倍但仍落后多页站。
 - 用法:SPA 站做基准时稳定版和实验版并列,不混用;转正前不拿实验版当达标证据。
-- 来源:[web.dev 2026-10-13 博文](https://web.dev/blog/crux-experimental-soft-navs);[CrUX API 文档](https://developer.chrome.com/docs/crux/api)「Metric value types」表;[CrUX 指标方法论](https://developer.chrome.com/docs/crux/methodology/metrics)「Experimental soft navigation core web vitals metrics」;[CrUX 发布说明](https://developer.chrome.com/docs/crux/release-notes)「September 2026」「October 2026」。核对 2026-11-05;2026-11-30 按「October 2026」条补 FCP 与导航类型。
+- 来源:[web.dev 2026-10-13 博文](https://web.dev/blog/crux-experimental-soft-navs);[CrUX API 文档](https://developer.chrome.com/docs/crux/api)「Metric value types」表;[CrUX 指标方法论](https://developer.chrome.com/docs/crux/methodology/metrics)「Experimental soft navigation core web vitals metrics」;[CrUX 发布说明](https://developer.chrome.com/docs/crux/release-notes)「September 2026」「October 2026」「November 2026」。核对 2026-11-05;2026-11-30 按「October 2026」条补 FCP 与导航类型;2026-12-14 按「November 2026」条补 BigQuery。
 - 脚本常量:`scripts/field_data.py` 的 `CRUX_SOFTNAV_METRICS`。
 
 <a id="search-share"></a>
