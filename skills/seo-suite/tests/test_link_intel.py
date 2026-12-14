@@ -7,11 +7,14 @@
 references/research/link-intelligence.md「判据」(运营台已核实在线的回链)。
 """
 import gzip
+import http.client
 import os
 import shutil
 import sys
 import tempfile
 import unittest
+import urllib.error
+from unittest import mock
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(BASE, "scripts"))
@@ -91,6 +94,78 @@ class CCGraphTests(unittest.TestCase):
             "mutual": []}
         rows, _ = L.intersect(self.graph(), crawl, own="everyinfra.com", min_seeds=2)
         self.assertNotIn("proxyblog.net", [r["domain"] for r in rows])
+
+
+class CCStreamTests(unittest.TestCase):
+    """一段读到一半被对方关掉连接时 http.client 抛 IncompleteRead(不是 URLError / OSError),原来接不住,
+    几 GB 的流整次作废。假服务器按请求头里的 Range 回字节,期望值按「整份文件原样拼回来」定。"""
+
+    URL = "https://data.commoncrawl.org/projects/hyperlinkgraph/x/domain/x-domain-edges.txt.gz"
+    BLOB = bytes(range(40))
+
+    class Sink:
+        def __init__(self):
+            self.buf, self.closed = bytearray(), False
+
+        def write(self, b):
+            self.buf += b
+
+        def close(self):
+            self.closed = True
+
+    class Resp:
+        def __init__(self, start, body, total, cut):
+            self.status, self.body, self.cut = 206, body, cut
+            self.headers = {"Content-Range": "bytes %d-%d/%d" % (start, start + len(body) - 1, total)}
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self):
+            if self.cut is not None:
+                raise http.client.IncompleteRead(self.body[:self.cut], len(self.body) - self.cut)
+            return self.body
+
+    def feed(self, plan, tries=300):
+        """plan:每次请求怎么回(ok / cut=N 读到一半断 / shift=N 回错位的段 / 503),用完都回 ok。"""
+        calls, sink = [], self.Sink()
+
+        def opened(req, timeout=None):
+            start = int(req.get_header("Range").split("=")[1].split("-")[0])
+            calls.append(start)
+            how = plan[len(calls) - 1] if len(calls) <= len(plan) else "ok"
+            if how == "503":
+                raise urllib.error.HTTPError(req.full_url, 503, "SlowDown", {}, None)
+            if how.startswith("shift="):
+                start += int(how[6:])
+            cut = int(how[4:]) if how.startswith("cut=") else None
+            return self.Resp(start, self.BLOB[start:start + 16], len(self.BLOB), cut)
+
+        opener = mock.Mock()
+        opener.open = opened
+        self.calls, self.sink = calls, sink
+        with mock.patch.object(L.urllib.request, "build_opener", lambda *h: opener), \
+                mock.patch.object(L.time, "sleep", lambda s: None):
+            L._feed(self.URL, sink, tries=tries, chunk=16, parallel=1)
+
+    def test_cut_off_chunk_is_retried(self):
+        self.feed(["ok", "cut=10"])
+        self.assertEqual(bytes(self.sink.buf), self.BLOB)
+        self.assertEqual(len(self.calls), 4)                     # 三段加一次重试
+        self.assertTrue(self.sink.closed)
+
+    def test_retries_are_bounded(self):
+        with self.assertRaises(SystemExit):
+            self.feed(["cut=0"] * 10, tries=4)
+        self.assertEqual(len(self.calls), 4)
+
+    def test_wrong_range_not_written(self):
+        self.feed(["shift=5"])
+        self.assertEqual(bytes(self.sink.buf), self.BLOB)
+        self.assertEqual(self.calls[:2], [0, 0])
 
 
 class ListicleEvidenceTests(unittest.TestCase):
@@ -177,6 +252,56 @@ class SecondCheckTests(unittest.TestCase):
         self.assertEqual(flags, {"list.io": (0, 0), "brightdata.es": (1, 0), "blogspot.com": (0, 1)})
 
 
+class GraphPrecisionTests(unittest.TestCase):
+    """2026-11-06 审查:文档第 5 步的命令同时给 --graph 和 --crawl / --listicles,而链接图里出现过的域原来
+    一律跳过「同一页 ≥2 家」,链接图里的每个种子都记成 follow,上面两轮核验修的三条全部失效。
+    Common Crawl 的边来自 <a>、<link>、<script>、og:image、跳转、robots.txt Sitemap 行,不看 rel
+    (cc-pyspark wat_extract_links.py ExtractHostLinksJob.get_links / process_robotstxt,核对 2026-11-06)。
+    期望值按文档对各列的定义写:有页面证据的按页面判;只有链接图的 follow 未知。"""
+
+    GRAPH = {"inlinks": {"a-seed.com": ["x.com"], "b-seed.com": ["x.com"]}, "mutual": []}
+
+    @staticmethod
+    def crawl(pages):
+        return {"sites": [{"site": "x.com", "pages": pages}], "mutual": []}
+
+    @staticmethod
+    def page(url, links):
+        return {"url": url, "kind": "partner", "status": 200,
+                "links": [{"domain": d, "rel": rel, "chrome": ch} for d, rel, ch in links]}
+
+    def test_graph_does_not_bypass_same_page_rule(self):
+        """x.com 两页各链一家(都 nofollow),链接图里也有它:没有一页在推荐同行,不是候选。"""
+        crawl = self.crawl([self.page("https://x.com/p1", [("a-seed.com", ["nofollow"], False)]),
+                            self.page("https://x.com/p2", [("b-seed.com", ["nofollow"], False)])])
+        rows, _ = L.intersect(self.GRAPH, crawl, own="me.com", min_seeds=2)
+        self.assertEqual(rows, [])
+
+    def test_graph_does_not_fake_follow(self):
+        """同一页链了两家,两条都是 nofollow:followed 是 0,不因为链接图里有这两条边就变成 2。"""
+        crawl = self.crawl([self.page("https://x.com/best", [("a-seed.com", ["nofollow"], False),
+                                                              ("b-seed.com", ["sponsored"], False)])])
+        rows, _ = L.intersect(self.GRAPH, crawl, own="me.com", min_seeds=2)
+        self.assertEqual([(r["domain"], r["seeds_linked"], r["followed"]) for r in rows], [("x.com", 2, 0)])
+        self.assertEqual(rows[0]["graph_seeds"], 2)              # 链接图里的数另记一列,不参与判断
+
+    def test_graph_does_not_count_footer_links(self):
+        """两家都只在页脚:页面证据说它没在正文推荐同行,链接图(不分正文和页脚)不能把它加回来。"""
+        crawl = self.crawl([self.page("https://x.com/", [("a-seed.com", [], True), ("b-seed.com", [], True)])])
+        rows, _ = L.intersect(self.GRAPH, crawl, own="me.com", min_seeds=2)
+        self.assertEqual(rows, [])
+
+    def test_graph_only_rows_follow_unknown_and_ranked_after_page_rows(self):
+        """只有链接图证据的 y.com 链了 3 家,有页面证据的 z.com 链了 2 家:z.com 在前;y.com 的 follow 未知。"""
+        graph = {"inlinks": {"a-seed.com": ["y.com"], "b-seed.com": ["y.com"], "c-seed.com": ["y.com"]}, "mutual": []}
+        crawl = {"sites": [{"site": "z.com", "pages": [self.page("https://z.com/best", [
+            ("a-seed.com", [], False), ("b-seed.com", [], False)])]}], "mutual": []}
+        rows, _ = L.intersect(graph, crawl, own="me.com", min_seeds=2)
+        self.assertEqual([(r["domain"], r["followed"], r["evidence_kind"]) for r in rows],
+                         [("z.com", 2, "partner"), ("y.com", "", "commoncrawl")])
+        self.assertEqual(rows[1]["seeds_linked"], 3)
+
+
 class ExchangerTests(unittest.TestCase):
     def test_hosts_and_listed(self):
         """互换池:有 /partners 页列了 ≥3 个外站的站是「在做互换的站」;页上列的外站按被几家列出计数。
@@ -194,6 +319,114 @@ class ExchangerTests(unittest.TestCase):
         self.assertEqual(got, {("a-proxy.com", "host", 3, 1, 0), ("b-browser.com", "host", 3, 0, 0),
                                ("x.io", "listed", 2, 0, 0), ("y.io", "listed", 1, 0, 0),
                                ("z.io", "listed", 1, 0, 1), ("w.io", "listed", 1, 0, 0)})
+
+
+class AffiliateRedirectTests(unittest.TestCase):
+    """2026-11-06 审查:抽 46 篇代理榜单,5 篇把厂商链接藏在自家 /go/、/get/ 后面,5 篇经联盟跟踪域
+    (oxylabs.go2cloud.org、smartproxy.pxf.io)。原来前者被当成站内链接丢掉,后者按注册域归成 go2cloud.org、
+    pxf.io 冒充种子(样本里 go2cloud.org 排第 5,Oxylabs 只算到 7 家)。期望值按「链接最终指向哪家厂商」写。"""
+
+    @staticmethod
+    def fetched(pages):
+        """照 cmd_listicles 的做法:每篇正文外链的域(不发请求,只用离线规则)。"""
+        out = []
+        for url, html in pages:
+            links = [x for x in L.external_links(html, url) if not x["chrome"]]
+            out.append({"url": url, "status": 200, "domains": sorted({x["domain"] for x in links}),
+                        "nofollow": sorted({x["domain"] for x in links if "nofollow" in x["rel"]})})
+        return out
+
+    def test_tracker_subdomain_counts_for_vendor(self):
+        pages = [("https://a-review.net/best", '<a href="https://oxylabs.io/">O</a><a href="https://brightdata.com/">B</a>'),
+                 ("https://b-review.net/top", '<a href="https://oxylabs.go2cloud.org/aff_c?offer_id=7&aff_id=1">O</a>'
+                                              '<a href="https://brightdata.com/">B</a>'),
+                 ("https://c-review.net/x", '<a href="https://oxylabs.go2cloud.org/aff_c?offer_id=7&aff_id=2">O</a>'
+                                            '<a href="https://smartproxy.pxf.io/c/1/2/3">S</a>')]
+        f = self.fetched(pages)
+        seeds = {x["domain"]: x["publisher_count"] for x in L.aggregate_listicles(f, 2)}
+        self.assertEqual(seeds, {"oxylabs.io": 3, "brightdata.com": 2})     # go2cloud.org、pxf.io 不是种子
+        # 这批里没人直链 smartproxy 的域:对不上,单列出来给人补,不进种子
+        self.assertEqual(L.resolve_tracked(f)[2]["unresolved_trackers"], ["smartproxy.pxf.io"])
+
+    def test_destination_in_query_decoded_offline(self):
+        html = ('<a href="/go/?url=aHR0cHM6Ly93d3cubXlwcm94eS5leGFtcGxlL2FmZi5waHA%2FYWZmPTE%3D">M</a>'   # base64
+                '<a href="/out.php?u=https%3A%2F%2Fwebshare.io%2F%3Fref%3Dx">W</a>'
+                '<a href="/about/">about</a>')
+        links = L.external_links(html, "https://pub.example/best-proxies")
+        self.assertEqual([(x["domain"], x["via"]) for x in links], [("myproxy.example", "redirect"), ("webshare.io", "redirect")])
+        self.assertEqual(links[0]["url"], "https://www.myproxy.example/aff.php?aff=1")
+        self.assertTrue(links[0]["href"].startswith("https://pub.example/go/"))
+
+    def test_same_site_cloak_resolved_with_one_request_each(self):
+        calls = []
+
+        def single(url, method, timeout):
+            calls.append((url, method, timeout))
+            if "/get/bright-data" in url:
+                return 301, {"location": "https://brightdata.com/?aff=9"}, b""
+            if "/get/oxylabs" in url:
+                return 302, {"location": "https://oxylabs.go2cloud.org/aff_c?offer_id=7"}, b""
+            return 404, {}, b""
+        html = ('<a href="/get/bright-data/?pos=1">B</a><a href="/get/bright-data/?pos=2">B</a>'
+                '<a href="/get/oxylabs/">O</a><a href="/get/gone/">G</a>')
+        stats = {}
+        links = L.external_links(html, "https://reviews.example/best", L.CloakResolver(delay=0, single=single), stats)
+        self.assertEqual([x["domain"] for x in links], ["brightdata.com", "oxylabs.go2cloud.org"])
+        self.assertEqual(stats, {"resolved": 3, "unresolved": 1})
+        self.assertEqual({c[0].split("/")[2] for c in calls}, {"reviews.example"})   # 只问发榜单的站,不请求联盟平台
+        self.assertEqual(len(calls), 3)                                             # 同一路径只问一次
+        self.assertTrue(all(c[1] == "HEAD" and c[2] == L.RESOLVE_TIMEOUT for c in calls))
+
+    def test_resolver_limits(self):
+        calls = []
+
+        def single(url, method, timeout):
+            calls.append(url)
+            return 302, {"location": "https://v%d.example/" % len(calls)}, b""
+        r = L.CloakResolver(limit=3, per_page=2, delay=0, single=single)
+        html = "".join('<a href="/go/v%d">v</a>' % i for i in range(5))
+        st1, st2 = {}, {}
+        L.external_links(html, "https://p1.example/a", r, st1)
+        r.new_page()
+        L.external_links(html.replace("/go/v", "/go/w"), "https://p1.example/b", r, st2)
+        self.assertEqual(len(calls), 3)                     # 整次上限 3:第一页 2 次(每页上限),第二页 1 次
+        self.assertEqual((st1["resolved"], st1["unresolved"]), (2, 3))
+        self.assertEqual((st2["resolved"], st2["unresolved"]), (1, 4))
+
+    def test_listicles_as_crawl_maps_trackers(self):
+        res = {"fetched": [
+            {"url": "https://a-review.net/best", "status": 200, "domains": ["brightdata.com", "oxylabs.io"]},
+            {"url": "https://b-review.net/top", "status": 200, "domains": ["brightdata.com", "oxylabs.go2cloud.org"]}]}
+        rows, _ = L.intersect({"inlinks": {}, "mutual": []}, {"sites": L.listicles_as_crawl(res), "mutual": []},
+                              own="everyinfra.com", min_seeds=2, seeds=["brightdata.com", "oxylabs.io"])
+        self.assertEqual(sorted(r["domain"] for r in rows), ["a-review.net", "b-review.net"])
+
+    def test_share_search_and_login_links_are_not_recommendations(self):
+        """查询串里带网址、路径不像跳转的站内链接(分享、站内搜索、登录)不算推荐;out.php / click 这类照解。"""
+        html = ('<a href="/share?url=https%3A%2F%2Fexample.org%2Fpost">Share</a>'
+                '<a href="/search?q=x&to=https://news.example.net/a">Search</a>'
+                '<a href="/login?redirect=https%3A%2F%2Fapp.example.com%2F">Log in</a>'
+                '<a href="/out.php?url=https%3A%2F%2Fvendor.example%2F">Vendor</a>'
+                '<a href="/click?u=https%3A%2F%2Fother.example%2F">Other</a>')
+        links = L.external_links(html, "https://pub.test/best-proxies")
+        self.assertEqual([x["url"] for x in links], ["https://vendor.example/", "https://other.example/"])
+
+    def test_unlinked_counts_redirect_and_tracker_links(self):
+        pages = {"https://blog.example.net/a": "<p>We use EveryInfra daily.</p><a href='https://everyinfra.pxf.io/c/1/2/3'>try</a>",
+                 "https://blog.example.net/b": "<p>EveryInfra review</p><a href='/go/everyinfra'>try</a>"}
+
+        def single(url, method, timeout):
+            return 302, {"location": "https://www.everyinfra.com/?via=blog"}, b""
+        res = L.unlinked(list(pages), "everyinfra.com", r"every\s?infra", fetcher=lambda u: (200, u, pages[u]),
+                         resolver=L.CloakResolver(delay=0, single=single))
+        self.assertEqual(res, [])
+
+    def test_deadlinks_does_not_request_trackers(self):
+        checked = []
+        html = '<a href="https://oxylabs.go2cloud.org/aff_c?offer_id=7">O</a><a href="https://deadproxy.example/">D</a>'
+        L.deadlinks(["https://r.example/list"], fetcher=lambda u: (200, u, html),
+                    checker=lambda u: (checked.append(u), (404, ""))[1])
+        self.assertEqual(checked, ["https://deadproxy.example/"])   # 请求跟踪域会给对方记点击
 
 
 class CrawlBudgetTests(unittest.TestCase):
