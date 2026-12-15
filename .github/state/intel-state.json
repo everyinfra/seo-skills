@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T15:35:09.547594+00:00",
+ "checked_at": "2026-12-15T20:17:00.076392+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -20,8 +20,8 @@
    "ts": "2026-12-10T15:20:25.735690+00:00"
   },
   "google-updates": {
-   "hash": "906a439ead9ebe1f289e2d7024423257",
-   "ts": "2026-12-12T15:33:49.520484+00:00"
+   "hash": "6dffefa99b8e58e01107ff1fe4b248e1",
+   "ts": "2026-12-15T20:16:42.078208+00:00"
   },
   "gsc-announce": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -72,11 +72,11 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "210edd0f10b6f4c2c814d665a0cbdcc3",
-   "ts": "2026-12-14T15:34:51.951823+00:00"
+   "hash": "dc92947404c0acd0d172dc93a8832af8",
+   "ts": "2026-12-15T20:16:44.417913+00:00"
   },
   "ard-spec": {
-   "top": "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
+   "top": "Merge pull request #125 from jdamick/ard-1.0-catalog-composition",
    "seen": [
     "Merge pull request #85 from thegovind/conformance-extension-media-types",
     "Merge pull request #86 from aaitor/add-nevermined-payment-example",
@@ -91,25 +91,27 @@
     "Merge pull request #111 from 91pavan/docs/observability-section",
     "feat(spec): add informative observability guidance",
     "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
-    "spec: adopt AI Catalog's urn:air grammar (Appendix C, ADR-0011)"
+    "spec: adopt AI Catalog's urn:air grammar (Appendix C, ADR-0011)",
+    "Merge pull request #125 from jdamick/ard-1.0-catalog-composition",
+    "spec: ARD 1.0, compose the entry and results from the catalog entry"
    ],
-   "ts": "2026-11-25T09:48:02.161269+00:00"
+   "ts": "2026-12-15T20:16:44.729282+00:00"
   },
   "anthropic-crawl": {
-   "hash": "e0eb6eddb18c8e87bb6b9584bd6a3378",
-   "ts": "2026-12-09T12:42:29.552350+00:00"
+   "hash": "391aa5adeecdcf98b20a50329a8b32f8",
+   "ts": "2026-12-15T20:16:45.296760+00:00"
   },
   "schema-org": {
    "hash": "f1962f5d41ff0c11e5a16f8256512648",
    "ts": "2026-12-08T11:50:41.309414+00:00"
   },
   "crux": {
-   "hash": "9cee3f2051c59755791d1ff9ce27a940",
-   "ts": "2026-12-11T16:20:36.365789+00:00"
+   "hash": "2c753b28546a9f49b081d3a0f2f43851",
+   "ts": "2026-12-15T20:16:46.082230+00:00"
   },
   "yandex-wm": {
-   "hash": "2755320a0eecf88c8a7d34d96f146bb3",
-   "ts": "2026-12-10T15:20:30.658110+00:00"
+   "hash": "9b9c53e06554daa25115602b504e5b9f",
+   "ts": "2026-12-15T20:16:48.200784+00:00"
   },
   "naver-wm": {
    "hash": "c7cecc3dbbf0817fc2c170b41be174ca",
@@ -120,25 +122,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "4be3fe18fd0fd019cee50a9c342fb097",
-   "ts": "2026-12-14T15:35:03.755305+00:00"
+   "hash": "258ff9b790a09a60af0c50302ab80e64",
+   "ts": "2026-12-15T20:16:55.220646+00:00"
   },
   "statcounter-ai": {
-   "hash": "557f1e806bc1bfeefc4c9c06fa54542f",
-   "ts": "2026-12-14T15:35:04.510864+00:00"
+   "hash": "f6aceeac764b293b8dd27e353ef3ab62",
+   "ts": "2026-12-15T20:16:55.765303+00:00"
   },
   "semrush-sensor": {
    "hash": "b2a6f18d98b994a8a5519f53b13a5c36",
    "ts": "2026-12-14T15:35:05.245148+00:00"
   },
   "seroundtable": {
-   "top": "Google's John Mueller On What's Not Genuinely Useful Programmatic Content",
+   "top": "Google Ads Rolls Out Four AI Max Updates This Week",
    "seen": [
-    "Google Search Hanukkah Menorah Is Live For 2026",
-    "Click Data Coming To Google Search Console Generative Al Report",
-    "Google Search Ranking Volatility - The Calm Before The Storm",
-    "Daily Search Forum Recap: December 1, 2026",
-    "Google Search Console Generative Al Click, Query & Impression Share Data",
     "Google Search Console Cross Property Dashboard For Web, Social & Video",
     "Google Search Profiles Goes Global With Insights",
     "Google Favorites Combines Preferred Sources & Follow Features",
@@ -183,9 +180,14 @@
     "Google UGC Fresh Data Program: Creator Profiles & Adds Peer-to-Peer Q&A",
     "Google Ads Manage Call Reporting Help Doc Updated",
     "Hidden Google AI Overview Link Parameter Code Elements?",
-    "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon"
+    "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon",
+    "Google Ads Rolls Out Four AI Max Updates This Week",
+    "Insights For Google Search Profiles Now Live Globally",
+    "Daily Search Forum Recap: December 15, 2026",
+    "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
+    "Google Updates Connect Merchant Center Documentation"
    ],
-   "ts": "2026-12-14T15:35:06.533075+00:00"
+   "ts": "2026-12-15T20:16:57.332993+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
@@ -224,26 +226,34 @@
    "ts": "2026-10-18T05:51:38.708920+00:00"
   },
   "chrome-blog": {
-   "top": "What's New in WebGPU (Chrome 155-156)",
+   "top": "Direct3D 12 video encoding ships in Chrome on Windows",
    "seen": [
     "What's New in WebGPU (Chrome 155-156)",
     "Shipping JPEG XL in Chrome",
     "Email verification updates, October 2026",
     "Chrome 156 beta",
-    "HTML-in-Canvas updates: Iterating toward a better Web API"
+    "HTML-in-Canvas updates: Iterating toward a better Web API",
+    "Direct3D 12 video encoding ships in Chrome on Windows",
+    "Chrome DevTools' first year in the agentic era: How it all fits together",
+    "Steer your coding agent from Chrome DevTools with agent context comments",
+    "CSS Wrapped 2026",
+    "Shopify shares lessons from shipping WebMCP at scale"
    ],
-   "ts": "2026-11-06T07:53:59.823893+00:00"
+   "ts": "2026-12-15T20:16:57.565525+00:00"
   },
   "web-dev-blog": {
-   "top": "New to the web platform in September",
+   "top": "New to the web platform in November",
    "seen": [
     "New to the web platform in September",
     "August 2026 Baseline monthly digest",
     "Find features to support for Interop 2027 with your coding agent",
     "Submit your proposals for Interop 2027",
-    "New to the web platform in August"
+    "New to the web platform in August",
+    "New to the web platform in November",
+    "New to the web platform in October",
+    "Experimental soft navigation metrics now available in CrUX"
    ],
-   "ts": "2026-11-06T07:54:00.066950+00:00"
+   "ts": "2026-12-15T20:16:57.789473+00:00"
   },
   "cloudflare-blog": {
    "top": "Making sites using Cloudflare easier to find",
