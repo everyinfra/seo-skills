@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T20:17:00.076392+00:00",
+ "checked_at": "2026-12-16T12:20:20.675405+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -72,8 +72,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "dc92947404c0acd0d172dc93a8832af8",
-   "ts": "2026-12-15T20:16:44.417913+00:00"
+   "hash": "803f1a42756fe704d75b2b46234426c0",
+   "ts": "2026-12-16T12:20:01.548120+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #125 from jdamick/ard-1.0-catalog-composition",
@@ -103,7 +103,8 @@
   },
   "schema-org": {
    "hash": "f1962f5d41ff0c11e5a16f8256512648",
-   "ts": "2026-12-08T11:50:41.309414+00:00"
+   "ts": "2026-12-16T12:20:03.398714+00:00",
+   "unstable_streak": 1
   },
   "crux": {
    "hash": "2c753b28546a9f49b081d3a0f2f43851",
@@ -122,21 +123,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "258ff9b790a09a60af0c50302ab80e64",
-   "ts": "2026-12-15T20:16:55.220646+00:00"
+   "hash": "5f02b3d7223c4e6dc7ee54b6836ad4da",
+   "ts": "2026-12-16T12:20:15.483350+00:00"
   },
   "statcounter-ai": {
-   "hash": "f6aceeac764b293b8dd27e353ef3ab62",
-   "ts": "2026-12-15T20:16:55.765303+00:00"
+   "hash": "8f6623aa729a78bce5fc2507bb5fffed",
+   "ts": "2026-12-16T12:20:16.311772+00:00"
   },
   "semrush-sensor": {
    "hash": "b2a6f18d98b994a8a5519f53b13a5c36",
    "ts": "2026-12-14T15:35:05.245148+00:00"
   },
   "seroundtable": {
-   "top": "Google Ads Rolls Out Four AI Max Updates This Week",
+   "top": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
    "seen": [
-    "Google Search Console Cross Property Dashboard For Web, Social & Video",
     "Google Search Profiles Goes Global With Insights",
     "Google Favorites Combines Preferred Sources & Follow Features",
     "Gemini 4 Powers Google Search Live",
@@ -185,9 +185,10 @@
     "Insights For Google Search Profiles Now Live Globally",
     "Daily Search Forum Recap: December 15, 2026",
     "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
-    "Google Updates Connect Merchant Center Documentation"
+    "Google Updates Connect Merchant Center Documentation",
+    "Bing Webmaster Tools Rolls Out Temporary AI Preferences"
    ],
-   "ts": "2026-12-15T20:16:57.332993+00:00"
+   "ts": "2026-12-16T12:20:17.834387+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
