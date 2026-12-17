@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T12:20:20.675405+00:00",
+ "checked_at": "2026-12-17T07:13:21.849396+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -42,11 +42,11 @@
    "ts": "2026-12-10T15:20:26.348659+00:00"
   },
   "status-dashboard": {
-   "hash": "fe3e4bf2e923979d7346f29251365e15",
-   "ts": "2026-12-10T15:20:26.490100+00:00"
+   "hash": "3fa3c5909ce4deb842f28fc905a2cf42",
+   "ts": "2026-12-17T07:12:58.631903+00:00"
   },
   "lighthouse": {
-   "top": "v13.8.0",
+   "top": "v13.9.0",
    "seen": [
     "Lantern Test Data",
     "v13.5.0",
@@ -55,9 +55,10 @@
     "v13.3.0",
     "v13.6.0",
     "v13.7.0",
-    "v13.8.0"
+    "v13.8.0",
+    "v13.9.0"
    ],
-   "ts": "2026-12-10T15:20:27.445951+00:00"
+   "ts": "2026-12-17T07:12:59.440373+00:00"
   },
   "bing-wm": {
    "top": "Introducing Topics Portfolio (Beta) in AI Performance",
@@ -72,11 +73,11 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "803f1a42756fe704d75b2b46234426c0",
-   "ts": "2026-12-16T12:20:01.548120+00:00"
+   "hash": "41f1d537f0a01a9f97e7e8903fbb5c18",
+   "ts": "2026-12-17T07:12:59.860733+00:00"
   },
   "ard-spec": {
-   "top": "Merge pull request #125 from jdamick/ard-1.0-catalog-composition",
+   "top": "Merge pull request #134 from ards-project/author-update",
    "seen": [
     "Merge pull request #85 from thegovind/conformance-extension-media-types",
     "Merge pull request #86 from aaitor/add-nevermined-payment-example",
@@ -93,9 +94,14 @@
     "Merge pull request #119 from jdamick/adopt-ai-catalog-urn",
     "spec: adopt AI Catalog's urn:air grammar (Appendix C, ADR-0011)",
     "Merge pull request #125 from jdamick/ard-1.0-catalog-composition",
-    "spec: ARD 1.0, compose the entry and results from the catalog entry"
+    "spec: ARD 1.0, compose the entry and results from the catalog entry",
+    "Merge pull request #134 from ards-project/author-update",
+    "add jdamick to authors list",
+    "Merge pull request #131 from ards-project/jdamick-patch-1",
+    "Merge pull request #130 from jdamick/gaps-8-9-10",
+    "Fix formatting issues in ARD specification"
    ],
-   "ts": "2026-12-15T20:16:44.729282+00:00"
+   "ts": "2026-12-17T07:13:00.267673+00:00"
   },
   "anthropic-crawl": {
    "hash": "391aa5adeecdcf98b20a50329a8b32f8",
@@ -103,8 +109,8 @@
   },
   "schema-org": {
    "hash": "f1962f5d41ff0c11e5a16f8256512648",
-   "ts": "2026-12-16T12:20:03.398714+00:00",
-   "unstable_streak": 1
+   "ts": "2026-12-17T07:13:00.850823+00:00",
+   "unstable_streak": 0
   },
   "crux": {
    "hash": "2c753b28546a9f49b081d3a0f2f43851",
@@ -115,8 +121,8 @@
    "ts": "2026-12-15T20:16:48.200784+00:00"
   },
   "naver-wm": {
-   "hash": "c7cecc3dbbf0817fc2c170b41be174ca",
-   "ts": "2026-12-04T01:58:13.581150+00:00"
+   "hash": "eb0950fd2834b7ca5a1f77bfb537b115",
+   "ts": "2026-12-17T07:13:04.049412+00:00"
   },
   "baidu-ziyuan": {
    "hash": "e666f82e91325fa76165b5ec678abeee",
@@ -131,17 +137,12 @@
    "ts": "2026-12-16T12:20:16.311772+00:00"
   },
   "semrush-sensor": {
-   "hash": "b2a6f18d98b994a8a5519f53b13a5c36",
-   "ts": "2026-12-14T15:35:05.245148+00:00"
+   "hash": "525dc5007de4ee250a25ba1764110ad4",
+   "ts": "2026-12-17T07:13:19.002490+00:00"
   },
   "seroundtable": {
-   "top": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+   "top": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
    "seen": [
-    "Google Search Profiles Goes Global With Insights",
-    "Google Favorites Combines Preferred Sources & Follow Features",
-    "Gemini 4 Powers Google Search Live",
-    "Google Search Consolidated Some Of Its AI Documentation",
-    "Daily Search Forum Recap: December 2, 2026",
     "23 Years Covering The Search Industry",
     "Google AI Overviews For Brands & Its Reputation Management Concerns",
     "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
@@ -186,9 +187,14 @@
     "Daily Search Forum Recap: December 15, 2026",
     "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
     "Google Updates Connect Merchant Center Documentation",
-    "Bing Webmaster Tools Rolls Out Temporary AI Preferences"
+    "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+    "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+    "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
+    "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+    "Daily Search Forum Recap: December 16, 2026",
+    "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico"
    ],
-   "ts": "2026-12-16T12:20:17.834387+00:00"
+   "ts": "2026-12-17T07:13:19.944937+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
@@ -257,7 +263,7 @@
    "ts": "2026-12-15T20:16:57.789473+00:00"
   },
   "cloudflare-blog": {
-   "top": "Making sites using Cloudflare easier to find",
+   "top": "So much crawling goes\u00a0to waste. We looked at how to make it smarter.",
    "seen": [
     "Agents aren\u2019t humans (but they kinda are)",
     "See the agents, set the terms: new visibility and control for personal agents",
@@ -267,9 +273,10 @@
     "See the agents, set the terms: New visibility and control for personal agents",
     "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
     "Introducing Search for Agents",
-    "Making sites using Cloudflare easier to find"
+    "Making sites using Cloudflare easier to find",
+    "So much crawling goes\u00a0to waste. We looked at how to make it smarter."
    ],
-   "ts": "2026-12-09T12:42:47.187233+00:00"
+   "ts": "2026-12-17T07:13:20.425584+00:00"
   },
   "openai-news": {
    "top": "Perplexity builds and secures AI search with Codex and Daybreak",
