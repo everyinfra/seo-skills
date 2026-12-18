@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T07:13:21.849396+00:00",
+ "checked_at": "2026-12-18T06:30:56.438633+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -20,8 +20,8 @@
    "ts": "2026-12-10T15:20:25.735690+00:00"
   },
   "google-updates": {
-   "hash": "6dffefa99b8e58e01107ff1fe4b248e1",
-   "ts": "2026-12-15T20:16:42.078208+00:00"
+   "hash": "126a89c2d7b1c5c75d271d4f8af15bdc",
+   "ts": "2026-12-18T06:30:37.419749+00:00"
   },
   "gsc-announce": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -73,11 +73,11 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "41f1d537f0a01a9f97e7e8903fbb5c18",
-   "ts": "2026-12-17T07:12:59.860733+00:00"
+   "hash": "c1db01cab9172ceb8aac8a8576cf3fe8",
+   "ts": "2026-12-18T06:30:39.394280+00:00"
   },
   "ard-spec": {
-   "top": "Merge pull request #134 from ards-project/author-update",
+   "top": "Merge pull request #135 from liady/patch-1",
    "seen": [
     "Merge pull request #85 from thegovind/conformance-extension-media-types",
     "Merge pull request #86 from aaitor/add-nevermined-payment-example",
@@ -99,55 +99,54 @@
     "add jdamick to authors list",
     "Merge pull request #131 from ards-project/jdamick-patch-1",
     "Merge pull request #130 from jdamick/gaps-8-9-10",
-    "Fix formatting issues in ARD specification"
+    "Fix formatting issues in ARD specification",
+    "Merge pull request #135 from liady/patch-1",
+    "docs: use em dashes in acknowledgements, matching the rest of the list",
+    "Merge pull request #136 from ards-project/jbu/bump-v1.0",
+    "chore(spec): bump ARD specification version to v1.0",
+    "Add Ora and Vercel contributors"
    ],
-   "ts": "2026-12-17T07:13:00.267673+00:00"
+   "ts": "2026-12-18T06:30:39.819619+00:00"
   },
   "anthropic-crawl": {
    "hash": "391aa5adeecdcf98b20a50329a8b32f8",
    "ts": "2026-12-15T20:16:45.296760+00:00"
   },
   "schema-org": {
-   "hash": "f1962f5d41ff0c11e5a16f8256512648",
-   "ts": "2026-12-17T07:13:00.850823+00:00",
-   "unstable_streak": 0
+   "hash": "d8e592ec652860d5862d184c62b0dfeb",
+   "ts": "2026-12-18T06:30:40.501651+00:00"
   },
   "crux": {
-   "hash": "2c753b28546a9f49b081d3a0f2f43851",
-   "ts": "2026-12-15T20:16:46.082230+00:00"
+   "hash": "87e3c01c16da246a498afb0f6eab08a1",
+   "ts": "2026-12-18T06:30:41.720199+00:00"
   },
   "yandex-wm": {
    "hash": "9b9c53e06554daa25115602b504e5b9f",
    "ts": "2026-12-15T20:16:48.200784+00:00"
   },
   "naver-wm": {
-   "hash": "eb0950fd2834b7ca5a1f77bfb537b115",
-   "ts": "2026-12-17T07:13:04.049412+00:00"
+   "hash": "b76091cb3c90df776c1691170f13e861",
+   "ts": "2026-12-18T06:30:45.051367+00:00"
   },
   "baidu-ziyuan": {
    "hash": "e666f82e91325fa76165b5ec678abeee",
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "5f02b3d7223c4e6dc7ee54b6836ad4da",
-   "ts": "2026-12-16T12:20:15.483350+00:00"
+   "hash": "dba3579cdbf29fc9961d3a08e7276e84",
+   "ts": "2026-12-18T06:30:51.555836+00:00"
   },
   "statcounter-ai": {
-   "hash": "8f6623aa729a78bce5fc2507bb5fffed",
-   "ts": "2026-12-16T12:20:16.311772+00:00"
+   "hash": "5c888dc33f34c5f11c9dfdbb3074eac0",
+   "ts": "2026-12-18T06:30:52.444600+00:00"
   },
   "semrush-sensor": {
    "hash": "525dc5007de4ee250a25ba1764110ad4",
    "ts": "2026-12-17T07:13:19.002490+00:00"
   },
   "seroundtable": {
-   "top": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+   "top": "Daily Search Forum Recap: December 17, 2026",
    "seen": [
-    "23 Years Covering The Search Industry",
-    "Google AI Overviews For Brands & Its Reputation Management Concerns",
-    "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
-    "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
-    "Daily Search Forum Recap: December 3, 2026",
     "Google Hotel Center Updates Free Booking Link Impressions Reporting",
     "Google European Ecosystem Carousel Also Shows In AI Mode",
     "New Google AI Mode Navigational Site Feature",
@@ -192,9 +191,14 @@
     "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
     "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
     "Daily Search Forum Recap: December 16, 2026",
-    "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico"
+    "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+    "Daily Search Forum Recap: December 17, 2026",
+    "Google To Publishers Losing Google Discover Traffic: Adapt...",
+    "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
+    "Google Merchant Center Shipping Advanced Cost Table Increased",
+    "New Verified Listings May Take 30 Days To Show Consistently In Google Search"
    ],
-   "ts": "2026-12-17T07:13:19.944937+00:00"
+   "ts": "2026-12-18T06:30:54.158225+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
@@ -233,7 +237,7 @@
    "ts": "2026-10-18T05:51:38.708920+00:00"
   },
   "chrome-blog": {
-   "top": "Direct3D 12 video encoding ships in Chrome on Windows",
+   "top": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
    "seen": [
     "What's New in WebGPU (Chrome 155-156)",
     "Shipping JPEG XL in Chrome",
@@ -244,9 +248,12 @@
     "Chrome DevTools' first year in the agentic era: How it all fits together",
     "Steer your coding agent from Chrome DevTools with agent context comments",
     "CSS Wrapped 2026",
-    "Shopify shares lessons from shipping WebMCP at scale"
+    "Shopify shares lessons from shipping WebMCP at scale",
+    "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+    "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+    "What's new in WebGPU (Chrome 157-160)"
    ],
-   "ts": "2026-12-15T20:16:57.565525+00:00"
+   "ts": "2026-12-18T06:30:54.322092+00:00"
   },
   "web-dev-blog": {
    "top": "New to the web platform in November",
