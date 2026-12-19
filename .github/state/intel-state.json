@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T06:30:56.438633+00:00",
+ "checked_at": "2026-12-19T06:08:59.862903+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -42,11 +42,11 @@
    "ts": "2026-12-10T15:20:26.348659+00:00"
   },
   "status-dashboard": {
-   "hash": "3fa3c5909ce4deb842f28fc905a2cf42",
-   "ts": "2026-12-17T07:12:58.631903+00:00"
+   "hash": "5d68ec4d84a44a2275289ebd4168f3ad",
+   "ts": "2026-12-19T06:08:34.682588+00:00"
   },
   "lighthouse": {
-   "top": "v13.9.0",
+   "top": "v13.9.1",
    "seen": [
     "Lantern Test Data",
     "v13.5.0",
@@ -56,9 +56,10 @@
     "v13.6.0",
     "v13.7.0",
     "v13.8.0",
-    "v13.9.0"
+    "v13.9.0",
+    "v13.9.1"
    ],
-   "ts": "2026-12-17T07:12:59.440373+00:00"
+   "ts": "2026-12-19T06:08:35.542345+00:00"
   },
   "bing-wm": {
    "top": "Introducing Topics Portfolio (Beta) in AI Performance",
@@ -73,8 +74,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "c1db01cab9172ceb8aac8a8576cf3fe8",
-   "ts": "2026-12-18T06:30:39.394280+00:00"
+   "hash": "0e0f8b2921c9567d1a440ec61e25fb11",
+   "ts": "2026-12-19T06:08:35.986851+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #135 from liady/patch-1",
@@ -121,8 +122,8 @@
    "ts": "2026-12-18T06:30:41.720199+00:00"
   },
   "yandex-wm": {
-   "hash": "9b9c53e06554daa25115602b504e5b9f",
-   "ts": "2026-12-15T20:16:48.200784+00:00"
+   "hash": "256864c2870795132825a9cfc1e0c67a",
+   "ts": "2026-12-19T06:08:39.243401+00:00"
   },
   "naver-wm": {
    "hash": "b76091cb3c90df776c1691170f13e861",
@@ -133,25 +134,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "dba3579cdbf29fc9961d3a08e7276e84",
-   "ts": "2026-12-18T06:30:51.555836+00:00"
+   "hash": "1efbf7a1302b702274f0ff3b9df1e4b3",
+   "ts": "2026-12-19T06:08:54.807081+00:00"
   },
   "statcounter-ai": {
-   "hash": "5c888dc33f34c5f11c9dfdbb3074eac0",
-   "ts": "2026-12-18T06:30:52.444600+00:00"
+   "hash": "15cf9a3e4c846061cbfb43e6dba1a7ef",
+   "ts": "2026-12-19T06:08:55.613221+00:00"
   },
   "semrush-sensor": {
    "hash": "525dc5007de4ee250a25ba1764110ad4",
    "ts": "2026-12-17T07:13:19.002490+00:00"
   },
   "seroundtable": {
-   "top": "Daily Search Forum Recap: December 17, 2026",
+   "top": "Gemini Helium Now On Google AI Mode For Subscribers",
    "seen": [
-    "Google Hotel Center Updates Free Booking Link Impressions Reporting",
-    "Google European Ecosystem Carousel Also Shows In AI Mode",
-    "New Google AI Mode Navigational Site Feature",
-    "Daily Search Forum Recap: December 4, 2026",
-    "Google Updates Favorites Button Docs With More Customizations & Info",
     "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
     "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
     "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
@@ -196,9 +192,14 @@
     "Google To Publishers Losing Google Discover Traffic: Adapt...",
     "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
     "Google Merchant Center Shipping Advanced Cost Table Increased",
-    "New Verified Listings May Take 30 Days To Show Consistently In Google Search"
+    "New Verified Listings May Take 30 Days To Show Consistently In Google Search",
+    "Gemini Helium Now On Google AI Mode For Subscribers",
+    "Google Christmas Search Makes You Into A Unique Porcelain Keepsake",
+    "Daily Search Forum Recap: December 18, 2026",
+    "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
+    "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four..."
    ],
-   "ts": "2026-12-18T06:30:54.158225+00:00"
+   "ts": "2026-12-19T06:08:57.487495+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
