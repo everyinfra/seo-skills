@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-20T06:14:20.192644+00:00",
+ "checked_at": "2026-12-21T07:13:39.009729+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -74,8 +74,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "2be15bff694ab32345fed05f8f189039",
-   "ts": "2026-12-20T06:14:00.084063+00:00"
+   "hash": "9e7f0d5d45dd689eb35233e1de36fda0",
+   "ts": "2026-12-21T07:13:24.973723+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #135 from liady/patch-1",
@@ -134,21 +134,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "7722b3818cf01c14bd50f65afa9897db",
-   "ts": "2026-12-20T06:14:16.688294+00:00"
+   "hash": "7c278eb9a11f1692406823af3199c48a",
+   "ts": "2026-12-21T07:13:34.738951+00:00"
   },
   "statcounter-ai": {
-   "hash": "0ec3d3204ebc4bf243966f8a26413288",
-   "ts": "2026-12-20T06:14:17.027834+00:00"
+   "hash": "a2ff6197c096a9fcb5e1db5b51bc36b2",
+   "ts": "2026-12-21T07:13:35.442485+00:00"
   },
   "semrush-sensor": {
    "hash": "525dc5007de4ee250a25ba1764110ad4",
    "ts": "2026-12-17T07:13:19.002490+00:00"
   },
   "seroundtable": {
-   "top": "Gemini Helium Now On Google AI Mode For Subscribers",
+   "top": "Google Confirms: Far Fewer People Click Through To See The Source",
    "seen": [
-    "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
     "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
     "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
     "Google Unleashed The December 2026 Spam Update",
@@ -197,9 +196,10 @@
     "Google Christmas Search Makes You Into A Unique Porcelain Keepsake",
     "Daily Search Forum Recap: December 18, 2026",
     "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
-    "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four..."
+    "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
+    "Google Confirms: Far Fewer People Click Through To See The Source"
    ],
-   "ts": "2026-12-19T06:08:57.487495+00:00"
+   "ts": "2026-12-21T07:13:36.680584+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
