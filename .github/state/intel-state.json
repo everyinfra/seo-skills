@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-21T07:13:39.009729+00:00",
+ "checked_at": "2026-12-22T07:30:36.843732+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -74,8 +74,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "9e7f0d5d45dd689eb35233e1de36fda0",
-   "ts": "2026-12-21T07:13:24.973723+00:00"
+   "hash": "e9898d845b2ef7ea47628badfcb93136",
+   "ts": "2026-12-22T07:30:22.689327+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #135 from liady/patch-1",
@@ -122,8 +122,8 @@
    "ts": "2026-12-18T06:30:41.720199+00:00"
   },
   "yandex-wm": {
-   "hash": "256864c2870795132825a9cfc1e0c67a",
-   "ts": "2026-12-19T06:08:39.243401+00:00"
+   "hash": "f4d5a74bcb53353bcf8eea3ba9f14eba",
+   "ts": "2026-12-22T07:30:24.486480+00:00"
   },
   "naver-wm": {
    "hash": "b76091cb3c90df776c1691170f13e861",
@@ -134,25 +134,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "7c278eb9a11f1692406823af3199c48a",
-   "ts": "2026-12-21T07:13:34.738951+00:00"
+   "hash": "d7411f2fe0fabb2cf2965f3b88f9ef0e",
+   "ts": "2026-12-22T07:30:34.372534+00:00"
   },
   "statcounter-ai": {
-   "hash": "a2ff6197c096a9fcb5e1db5b51bc36b2",
-   "ts": "2026-12-21T07:13:35.442485+00:00"
+   "hash": "90daab39fe2864876345918d6d7ba0d2",
+   "ts": "2026-12-22T07:30:34.596127+00:00"
   },
   "semrush-sensor": {
-   "hash": "525dc5007de4ee250a25ba1764110ad4",
-   "ts": "2026-12-17T07:13:19.002490+00:00"
+   "hash": "acb73fe9ca5f22c75b4430b53e1083f5",
+   "ts": "2026-12-22T07:30:34.873711+00:00"
   },
   "seroundtable": {
-   "top": "Google Confirms: Far Fewer People Click Through To See The Source",
+   "top": "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues",
    "seen": [
-    "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
-    "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
-    "Google Unleashed The December 2026 Spam Update",
-    "Unified Pricing View In Google Merchant Center",
-    "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
     "Google Search Console Precision Improvements In Branded Query Classification",
     "Bing Search Hanukkah Dreidel Game",
     "Google Shopping Ads With AI Label",
@@ -197,9 +192,14 @@
     "Daily Search Forum Recap: December 18, 2026",
     "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
     "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
-    "Google Confirms: Far Fewer People Click Through To See The Source"
+    "Google Confirms: Far Fewer People Click Through To See The Source",
+    "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues",
+    "Google Trends Now Works In Ask Advisor",
+    "Google Search Santa Tracker Live For Christmas",
+    "Daily Search Forum Recap: December 21, 2026",
+    "Google Posts Confusing Advice On Markdown Files & llms.txt"
    ],
-   "ts": "2026-12-21T07:13:36.680584+00:00"
+   "ts": "2026-12-22T07:30:35.549581+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
@@ -238,7 +238,7 @@
    "ts": "2026-10-18T05:51:38.708920+00:00"
   },
   "chrome-blog": {
-   "top": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+   "top": "Polyfill view transitions with view-transitions-mock",
    "seen": [
     "What's New in WebGPU (Chrome 155-156)",
     "Shipping JPEG XL in Chrome",
@@ -252,9 +252,10 @@
     "Shopify shares lessons from shipping WebMCP at scale",
     "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
     "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-    "What's new in WebGPU (Chrome 157-160)"
+    "What's new in WebGPU (Chrome 157-160)",
+    "Polyfill view transitions with view-transitions-mock"
    ],
-   "ts": "2026-12-18T06:30:54.322092+00:00"
+   "ts": "2026-12-22T07:30:35.683929+00:00"
   },
   "web-dev-blog": {
    "top": "New to the web platform in November",
