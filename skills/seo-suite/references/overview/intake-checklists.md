@@ -131,12 +131,12 @@
 - position 特殊(低=好,方向自动反转);**position 噪声大于 impression/click**(8↔12 位摆动产生 ±30% 无意义摆动),诊断优先信展示/点击;GSC 数据滞后 ~3 天(取数窗口止于 3 天前);
 - **Core Update 纪律:rollout 期间不跑**,等 dashboard 标"rollout complete"+7-14 天沉淀;triage 跑两次——day-after(冲击态)与 14 天后(沉淀态),两者常不一致,以 14 天为准;AI 报告的点击、展示、CTR 都能做 drift(API 见上面事实卡)。
 
-### 算法更新状态卡(2026-12-14 按 Status Dashboard 重核;12 月核心更新开始后再核)
+### 算法更新状态卡(2026-12-23 按 Status Dashboard `incidents.json` 重核;2027 年 1 月核心更新开始推出后再核)
 
-来源:[Google Search Status Dashboard · Ranking 历史](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)。
+来源:[Google Search Status Dashboard · Ranking 历史](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)（JSON 源:`https://status.search.google.com/incidents.json`）。
 
-- 2026 年已列事件:Discover update 02-05(持续约 21 天);**spam update 03-24**;**core update 03-27**(约 12 天);**core update 05-21**(约 12 天);**spam update 06-24**(约 2 天);**spam update 08-18**(约 2 天 16 小时);**spam update 09-24**(约 13 天 16 小时);**core update 11-10**(约 13 天 20 小时);**spam update 12-08**(约 1 天 4 小时,12-09 完成)。
-- 最近一次已完成的 core update 是 2026-11-10 至 11-24;12 月 core update 只有 11-24 的预告,截至 2026-12-14 Dashboard 没有开始推出的记录;**2026-09 和 2026-10 没有 core update**——有些 SEO 博客误报,只按 Dashboard 所列归因。
+- 2026 年已列事件:Discover update 02-05(持续约 21 天);**spam update 03-24**;**core update 03-27**(约 12 天);**core update 05-21**(约 12 天);**spam update 06-24**(约 2 天);**spam update 08-18**(约 2 天 16 小时);**spam update 09-24**(约 13 天 16 小时);**core update 11-10**(约 13 天 20 小时);**spam update 12-08**(约 1 天 4 小时,12-09 完成);**core update 12-02**(11-24 预告,12-16 追认于 12-02 开始推出,12-18 完成,约 16 天)。
+- 最近一次已完成的 core update 是 **2026-12-02 至 12-18**([事件页](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X);注意该条 `begin` 仍记 11-24 预告日,归因按 12-02 实际推出起算,与 12-08~09 垃圾内容更新窗口重叠,定损需等到 12-25 以后);**2027 年 1 月 core update** 已于 2026-12-16 预告、尚未开始推出([事件页](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp),聚焦内容质量与时效性及更长复杂查询);**2026-09 和 2026-10 没有 core update**——有些 SEO 博客误报,只按 Dashboard 所列归因。
 - core update 重新衡量质量和政策信号,不是技术信号变更:更新窗口会*暴露*既有技术债(抓取预算浪费、断 canonical 链、soft-404、JS 渲染孤儿路由),但技术修复是背景工作,不是解药。更新窗口内的排名波动,先分方向(全站 vs 单板块 vs 单模板;根因不同),不做反应式改动,内容和 E-E-A-T 侧同步审。
 
 ### 各审计门与阈值速查(对应通用/technical/monitoring intake 的量化依据)
