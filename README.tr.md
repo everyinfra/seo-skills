@@ -30,7 +30,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line) tarafından sürdürülmektedir. Bir görev canlı veri gerektirdiğinde EveryInfra bir [web arama API'si](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 araç) ve [121 platform için veri API'leri](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis) sunar; ancak bu Beceri bunlara bağımlı değildir.
+> [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line) tarafından sürdürülmektedir. Bir görev canlı veri gerektirdiğinde EveryInfra bir [web arama API'si](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 araç) ve [156 platform için veri API'leri](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis) sunar; ancak bu Beceri bunlara bağımlı değildir.
 
 EveryInfra SEO Skills sürüm `0.48.5`, Apache-2.0 lisansı altındadır. Tek bir SEO / GEO çalışma tezgâhı Becerisi: `seo-suite` — talimatlar, referans notları ve çıktı şablonları. Model çağrısı yok, dahili sağlayıcı yok, API anahtarı yok, çalışma zamanı bağımlılığı yok. Model ve kotası halihazırda kullandığınız yapay zekâ aracına aittir.
 
