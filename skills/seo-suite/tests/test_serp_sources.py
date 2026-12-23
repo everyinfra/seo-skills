@@ -378,5 +378,77 @@ class RunChecksWiringTests(unittest.TestCase):
             M.check_robots, M.check_page, M.check_redirect_variants = orig_others
 
 
+# ---------- 8. 默认源返回结果但全是别的域名 ≠ 真 0 ----------
+
+# Bing 偶尔不理会 site:,返回一页全是别域名的结果
+BING_OFFSITE_HTML = (
+    "<html><body><ol>"
+    "<li><cite>https://other.org \u203a elsewhere</cite></li>"
+    "<li><cite>https://another.net \u203a page</cite></li>"
+    "</ol></body></html>")
+
+DDG_OFFSITE_HTML = '<a class="result__a" href="https://other.org/x">X</a>'
+
+
+class OffSiteResultsRecheckTests(unittest.TestCase):
+    """解析出结果但没有一条属于本站:等一会重查,再用另一个源核对,三次一致才记真 0。"""
+
+    PREV = {"visibility": {"site": {"state": "ok", "visible_pages": 10}}}
+
+    def setUp(self):
+        self.waits = []
+        missing = object()
+        orig = getattr(M, "SERP_RECHECK_SLEEP", missing)
+        M.SERP_RECHECK_SLEEP = self.waits.append          # 测试里不真等
+
+        def restore():
+            if orig is missing:
+                del M.SERP_RECHECK_SLEEP
+            else:
+                M.SERP_RECHECK_SLEEP = orig
+        self.addCleanup(restore)
+
+    def _check(self, bing, ddg):
+        """bing: 按调用顺序给出的响应列表;ddg: 单个响应。→ (check 结果, 可见性告警, 查过的源)。"""
+        queue = list(bing)
+        with _StubGet(lambda u: queue.pop(0) if "bing.com" in u else ddg) as st:
+            out = M.check_visibility("https://example.com")
+        alerts = M.compute_alerts(self.PREV, M.snapshot_from_results({"visibility": out}), CFG)
+        hit = [a for a in alerts if a["code"] in ("visibility_zero", "visibility_drop")]
+        return out, hit, ["bing" if "bing.com" in u else "ddg" for u in st.calls]
+
+    def test_other_source_sees_site_so_no_alert(self):
+        out, hit, asked = self._check([BING_OFFSITE_HTML] * 2, DDG_HTML)
+        self.assertEqual(hit, [])
+        self.assertEqual(out["state"], "unparseable")
+        self.assertNotIn("visible_pages", out["metrics"])
+        self.assertTrue(any("不一致" in n for n in out["notes"]))
+        self.assertEqual(asked, ["bing", "bing", "ddg"])
+        self.assertEqual(self.waits, [20])
+
+    def test_no_source_sees_site_still_alerts(self):
+        out, hit, asked = self._check([BING_OFFSITE_HTML] * 2, DDG_OFFSITE_HTML)
+        self.assertEqual(asked, ["bing", "bing", "ddg"])
+        self.assertEqual(self.waits, [20])
+        self.assertEqual((out["state"], out["metrics"]["visible_pages"]), ("ok", 0))
+        self.assertEqual([(a["code"], a["level"]) for a in hit], [("visibility_zero", "critical")])
+
+    def test_retry_sees_site_uses_retry(self):
+        out, hit, asked = self._check([BING_OFFSITE_HTML, BING_HTML], DDG_OFFSITE_HTML)
+        self.assertEqual((out["state"], out["metrics"]["visible_pages"]), ("ok", 3))
+        self.assertEqual(asked, ["bing", "bing"])
+
+    def test_unconfirmed_zero_never_alerts(self):
+        """重查或核对那一次没有成功返回 → 不能记真 0。"""
+        for bing2, ddg in ((M.FetchError("down"), DDG_OFFSITE_HTML),
+                           ({"status": 429, "body": ""}, DDG_OFFSITE_HTML),
+                           (BING_OFFSITE_HTML, M.FetchError("down")),
+                           (BING_OFFSITE_HTML, {"status": 202, "body": ""}),
+                           (BING_OFFSITE_HTML, "<html>bots use DuckDuckGo</html>"),
+                           (BING_OFFSITE_HTML, "<html>redesigned</html>")):
+            out, hit, _ = self._check([BING_OFFSITE_HTML, bing2], ddg)
+            self.assertEqual((out["state"], hit), ("unparseable", []), "%r / %r" % (bing2, ddg))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

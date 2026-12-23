@@ -1148,6 +1148,9 @@ SERP_SOURCES = {
 }
 
 DEFAULT_SERP_SOURCE_ID = "bing"
+# 解析出结果但没有一条属于本站时,隔多久重查一次(测试替换 SERP_RECHECK_SLEEP,不真等)
+SERP_RECHECK_DELAY_SEC = 20
+SERP_RECHECK_SLEEP = time.sleep
 
 
 def resolve_serp_source(serp_cfg):
@@ -1177,51 +1180,78 @@ def resolve_serp_source(serp_cfg):
     return src, []
 
 
-def check_visibility(site, serp_cfg=None):
-    """site: 抽查可见页(D1 P2 第 13 条:SERP 源可配,serpbear 式适配层;默认
-    Bing HTML 端点,无 serp_source 配置时与旧版行为逐字节一致)。
-    防假 0 纪律(serpbear)对一切源生效:抓取失败=skipped/非 200 或反爬文案=
-    blocked/解析不出结果=unparseable——三态都不当"真 0"参与告警判定
-    (diff 侧 == "ok" 门挡住);真 0 只在端点成功返回且解析出结果时成立。"""
-    src, warns = resolve_serp_source(serp_cfg)
-    out = {"check": "visibility", "state": "ok", "metrics": {}, "notes": list(warns)}
-    reg = registrable_domain(site)
-    q = src["build_url"](site)
+def _serp_fetch(src, site):
+    """查一次 src → (check 结果, 解析出的链接)。state != ok 时链接为空、check 即终态。"""
+    out = {"check": "visibility", "state": "ok", "metrics": {}, "notes": []}
     try:
-        r = http_get(q)
+        r = http_get(src["build_url"](site))
     except FetchError as e:
         out["state"] = "skipped"
         out["metrics"] = {"error": str(e)}
         out["notes"].append("可见性端点抓取失败→skipped 不告警(不猜)")
-        return out
+        return out, []
+    out["metrics"] = {"status": r["status"]}
     if r["status"] != 200:
         out["state"] = "blocked"
-        out["metrics"] = {"status": r["status"]}
         out["notes"].append("site: 端点返回 %d→blocked 不告警" % r["status"])
-        return out
+        return out, []
     results = src["parse"](r["body"])
     if not results and re.search(src["blocked_re"], r["body"], re.I):
         out["state"] = "blocked"
-        out["metrics"] = {"status": r["status"]}
         out["notes"].append("site: 端点疑似人机验证→blocked 不告警")
-        return out
+        return out, []
     if not results:
         # audit 05 P1:端点改版 DOM(解析不出结果、无反爬文案)≠ 真 0 页。
         # 解析健全性检查:解析不出来就不当"真 0"参与告警判定(对一切源生效)。
         out["state"] = "unparseable"
-        out["metrics"] = {"status": r["status"], src["zero_metrics_key"]: 0}
+        out["metrics"][src["zero_metrics_key"]] = 0
         out["notes"].append(src["unparseable_note"])
+    return out, results
+
+
+def check_visibility(site, serp_cfg=None):
+    """site: 抽查可见页(D1 P2 第 13 条:SERP 源可配,serpbear 式适配层;默认
+    Bing HTML 端点)。
+    防假 0 纪律(serpbear)对一切源生效:抓取失败=skipped/非 200 或反爬文案=
+    blocked/解析不出结果=unparseable——三态都不当"真 0"参与告警判定
+    (diff 侧 == "ok" 门挡住)。端点有时不理会 site:、返回一页全是别的域名,
+    所以解析出结果但没有一条属于本站时:等 SERP_RECHECK_DELAY_SEC 秒重查,
+    仍没有再用另一个内置源核对;三次都成功返回且都没有本站才记真 0,
+    否则记 unparseable。"""
+    src, warns = resolve_serp_source(serp_cfg)
+    reg = registrable_domain(site)
+
+    def own(links):
+        return [(i, u) for i, u in enumerate(links[:10], 1) if reg and reg in u]
+
+    out, results = _serp_fetch(src, site)
+    out["notes"][:0] = warns
+    if out["state"] != "ok":
         return out
-    sample, visible, ranks = [], 0, []
-    for i, u in enumerate(results[:10], 1):
-        if reg and reg in u:
-            visible += 1
-            ranks.append(i)
-            if len(sample) < 5:
-                sample.append(u)
-    out["metrics"] = {"status": r["status"], "visible_pages": visible, "sample": sample}
-    if src.get("ranked") and ranks:
-        out["metrics"]["ranks"] = ranks               # 命中结果的 SERP 排名(1 基,前 10)
+    if reg and not own(results):
+        SERP_RECHECK_SLEEP(SERP_RECHECK_DELAY_SEC)
+        again, results = _serp_fetch(src, site)
+        doubt = None
+        if again["state"] != "ok":
+            doubt = "%s 重查未成功返回(%s)" % (src["id"], again["state"])
+        elif not own(results):
+            other = next(v for k, v in SERP_SOURCES.items() if k != src["id"])
+            second, links = _serp_fetch(other, site)
+            if second["state"] != "ok":
+                doubt = "%s 核对未成功返回(%s)" % (other["id"], second["state"])
+            elif own(links):
+                doubt = "%s 查得到本站" % other["id"]
+        if doubt:
+            out["state"] = "unparseable"
+            out["notes"].append("两边结果不一致或无法确认:%s 返回的结果里没有本站,%s"
+                                "→unparseable 不告警,不当真 0" % (src["id"], doubt))
+            return out
+        out = again
+        out["notes"][:0] = warns
+    hits = own(results)
+    out["metrics"].update(visible_pages=len(hits), sample=[u for _, u in hits[:5]])
+    if src.get("ranked") and hits:
+        out["metrics"]["ranks"] = [i for i, _ in hits]   # 命中结果的 SERP 排名(1 基,前 10)
     if src["id"] != DEFAULT_SERP_SOURCE_ID:
         out["metrics"]["serp_source"] = src["id"]     # 非默认源留痕(diff 的 method_note 用)
     out["notes"].append(src["method_note"])
