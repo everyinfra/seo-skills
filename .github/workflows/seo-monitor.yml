@@ -178,8 +178,8 @@ jobs:
         run: |
           gh label create "seo-monitor-active" --color d73a4a || true
           SUMMARY=$(python3 - <<'PY'
-          import json
-          d = json.load(open("$MDIR/alerts.json"))
+          import json, os
+          d = json.load(open(os.path.join(os.environ["MDIR"], "alerts.json"), encoding="utf-8"))
           lines = ["[%s] %s: %s" % (a["level"].upper(), a["code"], a["message"])
                    for a in d.get("alerts", []) if a["level"] in ("critical", "warn")]
           print("\n".join(lines) or "(counts only)")
@@ -246,13 +246,21 @@ jobs:
       - name: safety net (workflow 自身失败兜底通知)
         if: failure()
         run: |
-          printf '{"site": "%s", "generated": "%s", "alerts": [{"level": "critical", \
-          "code": "monitor_run_failed", "key": "workflow", "message": "seo-monitor workflow \
-          步骤失败(详见 Actions 日志 %s/%s/actions/runs/%s)", "action": "检查 workflow 日志与 \
-          cron/heartbeat 配置", "boundary": "human"}]}' \
-            "$SITE" "$(date -u +%FT%T)" \
-            "${{ github.repository }}" "${{ github.ref_name }}" "${{ github.run_id }}" \
-            > /tmp/runtime-alerts.json
+          python3 - <<'PY' > /tmp/runtime-alerts.json
+          import datetime, json, os
+          e = os.environ
+          run_url = "%s/%s/actions/runs/%s" % (
+              e["GITHUB_SERVER_URL"], e["GITHUB_REPOSITORY"], e["GITHUB_RUN_ID"])
+          print(json.dumps({
+              "site": e["SITE"],
+              "generated": datetime.datetime.now().isoformat(timespec="seconds"),
+              "alerts": [{
+                  "level": "critical", "code": "monitor_run_failed", "key": "workflow",
+                  "message": "seo-monitor workflow 步骤失败(详见 Actions 日志 %s)" % run_url,
+                  "action": "检查 workflow 日志与 cron/heartbeat 配置", "boundary": "human",
+              }],
+          }, ensure_ascii=False))
+          PY
           python3 skills/seo-suite/scripts/notify.py run \
             --dir "$MDIR" --alerts /tmp/runtime-alerts.json --max-age 60 || true
         env:
