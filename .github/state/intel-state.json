@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T07:30:36.843732+00:00",
+ "checked_at": "2026-12-23T07:12:05.281019+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -74,8 +74,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "e9898d845b2ef7ea47628badfcb93136",
-   "ts": "2026-12-22T07:30:22.689327+00:00"
+   "hash": "2dd2c07cdb707c648132101899eefea8",
+   "ts": "2026-12-23T07:11:49.066158+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #135 from liady/patch-1",
@@ -122,8 +122,8 @@
    "ts": "2026-12-18T06:30:41.720199+00:00"
   },
   "yandex-wm": {
-   "hash": "f4d5a74bcb53353bcf8eea3ba9f14eba",
-   "ts": "2026-12-22T07:30:24.486480+00:00"
+   "hash": "8c1e58e0cc7df749a577fe46ca4b91bc",
+   "ts": "2026-12-23T07:11:51.332724+00:00"
   },
   "naver-wm": {
    "hash": "b76091cb3c90df776c1691170f13e861",
@@ -134,25 +134,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "d7411f2fe0fabb2cf2965f3b88f9ef0e",
-   "ts": "2026-12-22T07:30:34.372534+00:00"
+   "hash": "36dc1e87ec18c45468ee8db1f6fec046",
+   "ts": "2026-12-23T07:12:02.155518+00:00"
   },
   "statcounter-ai": {
-   "hash": "90daab39fe2864876345918d6d7ba0d2",
-   "ts": "2026-12-22T07:30:34.596127+00:00"
+   "hash": "2f7756ab3d5932bab1ce255fb5e00475",
+   "ts": "2026-12-23T07:12:02.446356+00:00"
   },
   "semrush-sensor": {
-   "hash": "acb73fe9ca5f22c75b4430b53e1083f5",
-   "ts": "2026-12-22T07:30:34.873711+00:00"
+   "hash": "0ddce25088565706875fe1bebf32bc4d",
+   "ts": "2026-12-23T07:12:02.802278+00:00"
   },
   "seroundtable": {
-   "top": "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues",
+   "top": "Google Search Console MCP Leaked",
    "seen": [
-    "Google Search Console Precision Improvements In Branded Query Classification",
-    "Bing Search Hanukkah Dreidel Game",
-    "Google Shopping Ads With AI Label",
-    "Google Search Iterating To Get It Right For Creators",
-    "ChatGPT Business Hub Disables Updating Logo",
     "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
     "Google: How & What People Searched In 2026",
     "Daily Search Forum Recap: December 10, 2026",
@@ -197,9 +192,14 @@
     "Google Trends Now Works In Ask Advisor",
     "Google Search Santa Tracker Live For Christmas",
     "Daily Search Forum Recap: December 21, 2026",
-    "Google Posts Confusing Advice On Markdown Files & llms.txt"
+    "Google Posts Confusing Advice On Markdown Files & llms.txt",
+    "Google Search Console MCP Leaked",
+    "Google Search Kwanzaa Decorations Are Live",
+    "Google Search & AI Mode Christmas Snowflakes Animation",
+    "Google Christmas Celebration 2026 Doodle Logo",
+    "Daily Search Forum Recap: December 22, 2026"
    ],
-   "ts": "2026-12-22T07:30:35.549581+00:00"
+   "ts": "2026-12-23T07:12:03.653676+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
@@ -272,7 +272,7 @@
    "ts": "2026-12-15T20:16:57.789473+00:00"
   },
   "cloudflare-blog": {
-   "top": "So much crawling goes\u00a0to waste. We looked at how to make it smarter.",
+   "top": "Lessons from the\u00a0front lines: Defending against AI-powered cyber attacks",
    "seen": [
     "Agents aren\u2019t humans (but they kinda are)",
     "See the agents, set the terms: new visibility and control for personal agents",
@@ -283,9 +283,10 @@
     "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
     "Introducing Search for Agents",
     "Making sites using Cloudflare easier to find",
-    "So much crawling goes\u00a0to waste. We looked at how to make it smarter."
+    "So much crawling goes\u00a0to waste. We looked at how to make it smarter.",
+    "Lessons from the\u00a0front lines: Defending against AI-powered cyber attacks"
    ],
-   "ts": "2026-12-17T07:13:20.425584+00:00"
+   "ts": "2026-12-23T07:12:04.085995+00:00"
   },
   "openai-news": {
    "top": "Perplexity builds and secures AI search with Codex and Daybreak",
