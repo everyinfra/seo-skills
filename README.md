@@ -1,7 +1,13 @@
 # EveryInfra SEO Skills
 
 <!-- rq223-banner -->
-<p align="center"><img alt="EveryInfra SEO Skills — Free global SEO and GEO skills for Claude Code, Codex and 10 agent hosts" src="assets/banner-en.jpg" width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/d1-seo-skills-banner-1280x640-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/d1-seo-skills-banner-1280x640-light.png">
+    <img alt="EveryInfra SEO Skills — Free global SEO and GEO skills for Claude Code, Codex and 10 agent hosts" src="assets/d1-seo-skills-banner-1280x640-light.png" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
