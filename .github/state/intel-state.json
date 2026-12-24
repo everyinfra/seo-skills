@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T07:12:05.281019+00:00",
+ "checked_at": "2026-12-24T07:22:56.036027+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -74,8 +74,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "2dd2c07cdb707c648132101899eefea8",
-   "ts": "2026-12-23T07:11:49.066158+00:00"
+   "hash": "8967def923776a15df710332ae4448b0",
+   "ts": "2026-12-24T07:22:40.320138+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #135 from liady/patch-1",
@@ -122,8 +122,8 @@
    "ts": "2026-12-18T06:30:41.720199+00:00"
   },
   "yandex-wm": {
-   "hash": "8c1e58e0cc7df749a577fe46ca4b91bc",
-   "ts": "2026-12-23T07:11:51.332724+00:00"
+   "hash": "cb7743fdd4bd53473cd03468ab346f8f",
+   "ts": "2026-12-24T07:22:43.047653+00:00"
   },
   "naver-wm": {
    "hash": "b76091cb3c90df776c1691170f13e861",
@@ -134,25 +134,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "36dc1e87ec18c45468ee8db1f6fec046",
-   "ts": "2026-12-23T07:12:02.155518+00:00"
+   "hash": "f7c46c70de7d52a9b33eec830c81fd70",
+   "ts": "2026-12-24T07:22:50.652475+00:00"
   },
   "statcounter-ai": {
-   "hash": "2f7756ab3d5932bab1ce255fb5e00475",
-   "ts": "2026-12-23T07:12:02.446356+00:00"
+   "hash": "a1360c7bfa64d1d697b46337eb04ac75",
+   "ts": "2026-12-24T07:22:51.431431+00:00"
   },
   "semrush-sensor": {
    "hash": "0ddce25088565706875fe1bebf32bc4d",
    "ts": "2026-12-23T07:12:02.802278+00:00"
   },
   "seroundtable": {
-   "top": "Google Search Console MCP Leaked",
+   "top": "Daily Search Forum Recap: December 23, 2026",
    "seen": [
-    "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
-    "Google: How & What People Searched In 2026",
-    "Daily Search Forum Recap: December 10, 2026",
-    "Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting",
-    "Google AI Mode Tests URLs On Sponsored Results",
     "Bots Impacting Google Search Console Performance Reports",
     "Google Search Stock Charts Links To AI Generated Financial Research",
     "Daily Search Forum Recap: December 11, 2026",
@@ -197,9 +192,14 @@
     "Google Search Kwanzaa Decorations Are Live",
     "Google Search & AI Mode Christmas Snowflakes Animation",
     "Google Christmas Celebration 2026 Doodle Logo",
-    "Daily Search Forum Recap: December 22, 2026"
+    "Daily Search Forum Recap: December 22, 2026",
+    "Daily Search Forum Recap: December 23, 2026",
+    "Google Ads Is Not Blocking AI Agents Yet",
+    "Google: Content Marketing In Competitive Niches Not Enough",
+    "Google's Next Spam Target: AI Visibility Abuse & Inauthentic Mentions",
+    "Google Ads Expands AI Campaign Translation Tool Languages"
    ],
-   "ts": "2026-12-23T07:12:03.653676+00:00"
+   "ts": "2026-12-24T07:22:52.845838+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
@@ -272,7 +272,7 @@
    "ts": "2026-12-15T20:16:57.789473+00:00"
   },
   "cloudflare-blog": {
-   "top": "Lessons from the\u00a0front lines: Defending against AI-powered cyber attacks",
+   "top": "Beyond prefill-decode: scaling open-weight multimodal LLMs\u00a0with TEPD disaggregation",
    "seen": [
     "Agents aren\u2019t humans (but they kinda are)",
     "See the agents, set the terms: new visibility and control for personal agents",
@@ -284,9 +284,10 @@
     "Introducing Search for Agents",
     "Making sites using Cloudflare easier to find",
     "So much crawling goes\u00a0to waste. We looked at how to make it smarter.",
-    "Lessons from the\u00a0front lines: Defending against AI-powered cyber attacks"
+    "Lessons from the\u00a0front lines: Defending against AI-powered cyber attacks",
+    "Beyond prefill-decode: scaling open-weight multimodal LLMs\u00a0with TEPD disaggregation"
    ],
-   "ts": "2026-12-23T07:12:04.085995+00:00"
+   "ts": "2026-12-24T07:22:53.780788+00:00"
   },
   "openai-news": {
    "top": "Perplexity builds and secures AI search with Codex and Daybreak",
