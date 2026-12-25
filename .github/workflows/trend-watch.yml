@@ -52,9 +52,9 @@ jobs:
       TREND_CONFIG: .github/trend-config.json
       TREND_MARKET: ${{ vars.SEO_MARKET || 'en' }}   # env 间接引用(照 audit-pr-gate 模式)
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
 
@@ -76,7 +76,7 @@ jobs:
       # .github/state/trend/,避免切换日去重记忆清零;restore-only 不再回存旧路径
       - name: Restore legacy trend state (迁移 shim;旧路径只读)
         if: env.SKIP_TREND != 'true'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: |
             artifacts/trend-state.json
@@ -100,7 +100,7 @@ jobs:
       # cache 仅在 push 失败等场景兜住更新的 state)
       - name: Restore trend state (cache 加速;权威=git)
         if: env.SKIP_TREND != 'true'
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: .github/state/trend
           key: trend-state-git-${{ github.run_id }}
@@ -151,7 +151,7 @@ jobs:
 
       - name: Upload trend decision briefs (决策件 artifact;GO 才上传)
         if: env.SKIP_TREND != 'true' && steps.watch.outputs.rc == '1'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: trend-decisions
           path: .github/state/trend/briefs/
