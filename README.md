@@ -26,7 +26,7 @@
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center"><a href="https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">Optional: live search results and data from 171 platforms through the EveryInfra API →</a></p>
+<p align="center"><a href="https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">Optional: live search results and data from 176 platforms through the EveryInfra API →</a></p>
 
 **Free to download. Use your own AI tool and model.**
 
@@ -36,7 +36,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> Maintained by [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). When a task needs live data, EveryInfra offers a [web search API](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 tools) and [1,753 data APIs across 171 platforms](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); this Skill does not depend on them.
+> Maintained by [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). When a task needs live data, EveryInfra offers a [web search API](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 tools) and [1,785 data APIs across 176 platforms](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); this Skill does not depend on them.
 
 EveryInfra SEO Skills is version `0.48.5`, licensed under Apache-2.0. One SEO / GEO workbench Skill: `seo-suite` — instructions, reference notes and output templates. No model calls, no bundled provider, no API key, no runtime dependency. The model and its quota are whatever AI tool you already use.
 
