@@ -1,0 +1,84 @@
+{
+  "site": "https://github.com/everyinfra/seo-skills",
+  "market": null,
+  "kind": "daily",
+  "ts": "2026-12-25T10:29:41",
+  "status": "ok",
+  "budget_used_sec": 2.1,
+  "checks": {
+    "robots": {
+      "state": "absent",
+      "notes": [
+        "无 robots.txt(=默认全放行,合法;仅记录)"
+      ]
+    },
+    "home": {
+      "state": "ok",
+      "notes": []
+    },
+    "redirects": {
+      "state": "ok",
+      "notes": []
+    },
+    "visibility": {
+      "state": "ok",
+      "notes": [
+        "方法限制:Bing HTML 端点无 SLA,非官方索引数;仅作抽查方向"
+      ]
+    },
+    "gsc": {
+      "state": "skipped",
+      "notes": [
+        "未找到 gsc.csv(GSC 导出)→流量问跳过,不猜数"
+      ]
+    }
+  },
+  "key_pages": {
+    "/": "ok"
+  },
+  "snapshot": {
+    "robots": {
+      "robots": {
+        "state": "absent"
+      }
+    },
+    "pages": {
+      "/": {
+        "status": 200,
+        "latency_ms": 407.3,
+        "title": "GitHub - everyinfra/seo-skills: Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) · GitHub",
+        "meta_desc": "Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) - everyinfra/seo-skills",
+        "canonical": "",
+        "og_title": "GitHub - everyinfra/seo-skills: Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools)",
+        "og_desc": "Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools) - everyinfra/seo-skills",
+        "final_url": "https://github.com/everyinfra/seo-skills/",
+        "h1": "EveryInfra SEO Skills",
+        "hreflang_hash": "e3b0c44298fc1c14",
+        "word_count": 2954,
+        "indexable": true,
+        "canonical_target_status": null,
+        "mixed_content": 0,
+        "title_meta_hash": "7453bb10c651ef0b",
+        "canonical_fail_streak": 0
+      }
+    },
+    "redirects": {
+      "variants": {
+        "http://github.com": "ok"
+      }
+    },
+    "visibility": {
+      "site": {
+        "status": 200,
+        "visible_pages": 8,
+        "sample": [
+          "https://github.com",
+          "https://github.com/login",
+          "https://api.github.com",
+          "https://help.github.com",
+          "https://docs.github.com"
+        ]
+      }
+    }
+  }
+}

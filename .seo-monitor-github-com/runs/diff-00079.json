@@ -1,0 +1,78 @@
+{
+ "generated": "2026-12-25T10:29:41",
+ "site": "https://github.com/everyinfra/seo-skills",
+ "market": null,
+ "curr_run": 79,
+ "prev_run": 78,
+ "baseline_run": 73,
+ "baseline_missing": false,
+ "baseline_kind_mismatch": false,
+ "alerts": [
+  {
+   "level": "info",
+   "code": "title_meta_drift",
+   "key": "/",
+   "message": "首页 字段漂移: title+meta_desc+og_title+og_desc",
+   "details": {
+    "fields": [
+     "title",
+     "meta_desc",
+     "og_title",
+     "og_desc"
+    ],
+    "prev_title": "GitHub - everyinfra/seo-skills: Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery. · GitHub",
+    "prev_meta_desc": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery. - everyinfra/seo-skills",
+    "prev_og_title": "GitHub - everyinfra/seo-skills: Free global SEO/GEO skill for Claude Code, Codex &amp; 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
+    "prev_og_desc": "Free global SEO/GEO skill for Claude Code, Codex &amp;amp; 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO...",
+    "curr_title": "GitHub - everyinfra/seo-skills: Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) · GitHub",
+    "curr_meta_desc": "Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) - everyinfra/seo-skills",
+    "curr_og_title": "GitHub - everyinfra/seo-skills: Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools)",
+    "curr_og_desc": "Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools) - everyinfra/seo-skills"
+   },
+   "action": "确认变更是否有意;无意则恢复基线(draft PR)",
+   "boundary": "draft_pr"
+  }
+ ],
+ "healed": [],
+ "suppressed": [],
+ "inhibited": [],
+ "accepted": 0,
+ "slo": null,
+ "counts": {
+  "critical": 0,
+  "warn": 0,
+  "info": 1,
+  "low": 0
+ },
+ "persisted": {
+  "inserted": [
+   {
+    "level": "info",
+    "code": "title_meta_drift",
+    "key": "/",
+    "message": "首页 字段漂移: title+meta_desc+og_title+og_desc",
+    "details_row": {
+     "details": {
+      "fields": [
+       "title",
+       "meta_desc",
+       "og_title",
+       "og_desc"
+      ],
+      "prev_title": "GitHub - everyinfra/seo-skills: Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery. · GitHub",
+      "prev_meta_desc": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery. - everyinfra/seo-skills",
+      "prev_og_title": "GitHub - everyinfra/seo-skills: Free global SEO/GEO skill for Claude Code, Codex &amp; 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
+      "prev_og_desc": "Free global SEO/GEO skill for Claude Code, Codex &amp;amp; 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO...",
+      "curr_title": "GitHub - everyinfra/seo-skills: Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) · GitHub",
+      "curr_meta_desc": "Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) - everyinfra/seo-skills",
+      "curr_og_title": "GitHub - everyinfra/seo-skills: Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools)",
+      "curr_og_desc": "Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools) - everyinfra/seo-skills"
+     },
+     "action": "确认变更是否有意;无意则恢复基线(draft PR)",
+     "boundary": "draft_pr"
+    }
+   }
+  ],
+  "resolved": []
+ }
+}
