@@ -60,12 +60,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       # cache 仅加速(权威=git 的 .github/state/intel-state.json);路径=脚本
       # STATE_FILE 原生位置,故它同时是旧 cache 的一次性迁移源,无需额外 shim
       - name: Restore intel state (cache 加速/迁移;权威=git)
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: skills/seo-suite/.intel-state.json
           key: intel-state-${{ github.run_id }}
@@ -143,7 +143,7 @@ jobs:
 
       - name: Open issue or append task as comment
         if: steps.intel.outputs.result == 'changed'
-        uses: actions/github-script@v7
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
         with:
           script: |
             const fs = require('fs');
@@ -188,7 +188,7 @@ jobs:
       # if: always() 保证上游步骤(push 失败等)红了也照常巡检。
       - name: Flag stale intel issues (>72h pending → ::warning;不自动关)
         if: always()
-        uses: actions/github-script@v7
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
         with:
           script: |
             const { data: issues } = await github.rest.issues.listForRepo({
@@ -237,9 +237,9 @@ jobs:
     permissions:
       contents: read    # 覆盖 workflow 级 contents:write——只读检查+上传说明,最小权限
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
 
@@ -312,7 +312,7 @@ jobs:
 
       - name: Upload drift explanation artifact
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: capability-drift-explanation
           path: |

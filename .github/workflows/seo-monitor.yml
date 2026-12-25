@@ -97,9 +97,9 @@ jobs:
       SITE: ${{ matrix.site }}
       SEO_MONITOR_HEARTBEAT_URL: ${{ secrets.SEO_MONITOR_HEARTBEAT_URL }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
 
@@ -112,7 +112,7 @@ jobs:
 
       # 迁移期兜底:首次切到 commit-back 前从旧 cache 恢复(audit 02 rec1)
       - name: Restore monitor state (cache 兜底,基线以 commit-back 为准)
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ${{ env.MDIR }}
           key: seo-monitor-${{ env.HOST }}-${{ github.run_id }}
@@ -286,9 +286,9 @@ jobs:
       MIN_SCORE: "80"   # health_score 主分下限(Good 档 71+ 起步,先松后紧)
       MIN_PAGES: "1"    # 样本地板:可评分页 <N 直接失败,防"只爬 1 页也绿灯";多页门按站调大
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
 
@@ -440,9 +440,9 @@ jobs:
       OUT_DIR: artifacts/envelope        # 本期产物(audit/health/priority/envelope/compare)
       REMEDIATION_FILE: artifacts/remediations.json   # R0-5:持久化工单(随 baseline commit-back)
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
 
@@ -457,7 +457,7 @@ jobs:
 
       - name: Restore dated baseline archive (cache 加速;权威=git 的 baseline/)
         if: env.SKIP_ENVELOPE != 'true'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: artifacts/baseline
           key: envelope-baseline-${{ github.run_id }}
@@ -483,7 +483,7 @@ jobs:
       # 快照写完即存 cache:后续任何步骤失败都不丢归档(显式 save,不等 post 步骤)
       - name: Save dated baseline archive
         if: env.SKIP_ENVELOPE != 'true'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: artifacts/baseline
           key: envelope-baseline-${{ github.run_id }}
@@ -652,7 +652,7 @@ jobs:
 
       - name: Upload envelope artifacts (保留 90 天)
         if: env.SKIP_ENVELOPE != 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: envelope-report-${{ env.TODAY }}
           path: artifacts/envelope/
