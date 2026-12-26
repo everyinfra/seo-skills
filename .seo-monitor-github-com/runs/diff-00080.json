@@ -1,0 +1,55 @@
+{
+ "generated": "2026-12-26T09:57:03",
+ "site": "https://github.com/everyinfra/seo-skills",
+ "market": null,
+ "curr_run": 80,
+ "prev_run": 79,
+ "baseline_run": 74,
+ "baseline_missing": false,
+ "baseline_kind_mismatch": false,
+ "alerts": [
+  {
+   "level": "info",
+   "code": "title_meta_drift",
+   "key": "/",
+   "message": "首页 字段漂移: title+meta_desc+og_title+og_desc",
+   "details": {
+    "fields": [
+     "title",
+     "meta_desc",
+     "og_title",
+     "og_desc"
+    ],
+    "prev_title": "GitHub - everyinfra/seo-skills: Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) · GitHub",
+    "prev_meta_desc": "Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) - everyinfra/seo-skills",
+    "prev_og_title": "GitHub - everyinfra/seo-skills: Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools)",
+    "prev_og_desc": "Open-source SEO &amp; Agent skills powered by EveryInfra (171 platforms, 1,753 APIs &amp; 17 search tools) - everyinfra/seo-skills",
+    "curr_title": "GitHub - everyinfra/seo-skills: Open-source SEO / GEO & Agent skills powered by EveryInfra (176 platforms, 1,818 APIs & 17 AI search tools) · GitHub",
+    "curr_meta_desc": "Open-source SEO / GEO & Agent skills powered by EveryInfra (176 platforms, 1,818 APIs & 17 AI search tools) - everyinfra/seo-skills",
+    "curr_og_title": "GitHub - everyinfra/seo-skills: Open-source SEO / GEO &amp; Agent skills powered by EveryInfra (176 platforms, 1,818 APIs &amp; 17 AI search tools)",
+    "curr_og_desc": "Open-source SEO / GEO &amp; Agent skills powered by EveryInfra (176 platforms, 1,818 APIs &amp; 17 AI search tools) - everyinfra/seo-skills"
+   },
+   "action": "确认变更是否有意;无意则恢复基线(draft PR)",
+   "boundary": "draft_pr",
+   "suppressed": true,
+   "suppressed_since": "2026-12-25T10:29:41"
+  }
+ ],
+ "healed": [],
+ "suppressed": [
+  "title_meta_drift:/"
+ ],
+ "inhibited": [],
+ "accepted": 0,
+ "slo": null,
+ "counts": {
+  "critical": 0,
+  "warn": 0,
+  "info": 0,
+  "low": 0
+ },
+ "persisted": {
+  "inserted": [],
+  "resolved": []
+ }
+}
