@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T07:38:23.833738+00:00",
+ "checked_at": "2026-12-26T07:13:26.174907+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -74,8 +74,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "f642c9abed9a33006acea848562d76d2",
-   "ts": "2026-12-25T07:38:08.353249+00:00"
+   "hash": "464158ba9c8e00fccc80e1e5193b4acc",
+   "ts": "2026-12-26T07:13:12.169721+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #135 from liady/patch-1",
@@ -122,8 +122,8 @@
    "ts": "2026-12-18T06:30:41.720199+00:00"
   },
   "yandex-wm": {
-   "hash": "d8b0b4d5a7414e4dda193398c47c25ae",
-   "ts": "2026-12-25T07:38:10.518970+00:00"
+   "hash": "a6cab3136a16c268c7e22323e6565d59",
+   "ts": "2026-12-26T07:13:14.807675+00:00"
   },
   "naver-wm": {
    "hash": "b76091cb3c90df776c1691170f13e861",
@@ -134,25 +134,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "41647d90d3511f33695e6ce44249b4f4",
-   "ts": "2026-12-25T07:38:20.999369+00:00"
+   "hash": "a45d3e63980d12a57a120041dbff83a1",
+   "ts": "2026-12-26T07:13:21.409896+00:00"
   },
   "statcounter-ai": {
-   "hash": "89a99c4dbfebb4a9cbb7107960cdded5",
-   "ts": "2026-12-25T07:38:21.291009+00:00"
+   "hash": "90ac78c038a84ab37e4db2679c517c43",
+   "ts": "2026-12-26T07:13:22.102114+00:00"
   },
   "semrush-sensor": {
    "hash": "0ddce25088565706875fe1bebf32bc4d",
    "ts": "2026-12-23T07:12:02.802278+00:00"
   },
   "seroundtable": {
-   "top": "Google: The Search Console MCP To Be Taken Down",
+   "top": "Daily Search Forum Recap: December 25, 2026",
    "seen": [
-    "Google AI Overviews External Links Drops To 15% After Reaching 70%",
-    "Google AI Mode Where To Learn More Cards",
-    "Google Drops Its Seasonal Holidays Doodle",
-    "Google's John Mueller On What's Not Genuinely Useful Programmatic Content",
-    "Google UGC Fresh Data Program: Creator Profiles & Adds Peer-to-Peer Q&A",
     "Google Ads Manage Call Reporting Help Doc Updated",
     "Hidden Google AI Overview Link Parameter Code Elements?",
     "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon",
@@ -197,9 +192,14 @@
     "Daily Search Forum Recap: December 24, 2026",
     "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
     "Google Ads Web Advertiser Console Now Supports Dark Mode",
-    "Bing Christmas Snow Globe On Home Page & Search Results"
+    "Bing Christmas Snow Globe On Home Page & Search Results",
+    "Daily Search Forum Recap: December 25, 2026",
+    "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
+    "Google's John Mueller Working On Christmas (2026 Edition)",
+    "Google Asking If The Discover Feed Is Too Salesy",
+    "Bing Tests Dotted Underlines In Search Snippets"
    ],
-   "ts": "2026-12-25T07:38:22.001050+00:00"
+   "ts": "2026-12-26T07:13:24.291320+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
