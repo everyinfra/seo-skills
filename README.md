@@ -36,7 +36,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> Maintained by [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). When a task needs live data, EveryInfra offers a [web search API](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 tools) and [1,785 data APIs across 176 platforms](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); this Skill does not depend on them.
+> Maintained by [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). When a task needs live data, EveryInfra offers a [web search API](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 tools) and [1,818 data APIs across 176 platforms](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); this Skill does not depend on them.
 
 EveryInfra SEO Skills is version `0.48.5`, licensed under Apache-2.0. One SEO / GEO workbench Skill: `seo-suite` — instructions, reference notes and output templates. No model calls, no bundled provider, no API key, no runtime dependency. The model and its quota are whatever AI tool you already use.
 
