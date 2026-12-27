@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T07:13:26.174907+00:00",
+ "checked_at": "2026-12-27T07:07:28.611709+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -74,8 +74,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "464158ba9c8e00fccc80e1e5193b4acc",
-   "ts": "2026-12-26T07:13:12.169721+00:00"
+   "hash": "79e117c718431719465541bd1d4a1cf4",
+   "ts": "2026-12-27T07:07:11.052835+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #135 from liady/patch-1",
@@ -134,12 +134,12 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "a45d3e63980d12a57a120041dbff83a1",
-   "ts": "2026-12-26T07:13:21.409896+00:00"
+   "hash": "9d9858f50257250c8e0017b86cbe9dec",
+   "ts": "2026-12-27T07:07:23.774541+00:00"
   },
   "statcounter-ai": {
-   "hash": "90ac78c038a84ab37e4db2679c517c43",
-   "ts": "2026-12-26T07:13:22.102114+00:00"
+   "hash": "5f20d9199070d27aa44f16640d28aa65",
+   "ts": "2026-12-27T07:07:24.547330+00:00"
   },
   "semrush-sensor": {
    "hash": "0ddce25088565706875fe1bebf32bc4d",
