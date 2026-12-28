@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T07:07:28.611709+00:00",
+ "checked_at": "2026-12-28T08:01:26.197821+00:00",
  "sources": {
   "google-blog": {
    "top": "Generative AI performance data and platform properties in the Search Console API",
@@ -114,8 +114,8 @@
    "ts": "2026-12-15T20:16:45.296760+00:00"
   },
   "schema-org": {
-   "hash": "f1962f5d41ff0c11e5a16f8256512648",
-   "ts": "2026-12-20T06:14:00.710493+00:00"
+   "hash": "d8e592ec652860d5862d184c62b0dfeb",
+   "ts": "2026-12-28T08:01:10.232914+00:00"
   },
   "crux": {
    "hash": "87e3c01c16da246a498afb0f6eab08a1",
@@ -134,21 +134,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "9d9858f50257250c8e0017b86cbe9dec",
-   "ts": "2026-12-27T07:07:23.774541+00:00"
+   "hash": "375e13228a4a7bb02861368796ca8193",
+   "ts": "2026-12-28T08:01:21.195404+00:00"
   },
   "statcounter-ai": {
-   "hash": "5f20d9199070d27aa44f16640d28aa65",
-   "ts": "2026-12-27T07:07:24.547330+00:00"
+   "hash": "c1d64271f499854ed299e422ff4860be",
+   "ts": "2026-12-28T08:01:21.742216+00:00"
   },
   "semrush-sensor": {
    "hash": "0ddce25088565706875fe1bebf32bc4d",
    "ts": "2026-12-23T07:12:02.802278+00:00"
   },
   "seroundtable": {
-   "top": "Daily Search Forum Recap: December 25, 2026",
+   "top": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
    "seen": [
-    "Google Ads Manage Call Reporting Help Doc Updated",
     "Hidden Google AI Overview Link Parameter Code Elements?",
     "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon",
     "Google Ads Rolls Out Four AI Max Updates This Week",
@@ -197,9 +196,10 @@
     "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
     "Google's John Mueller Working On Christmas (2026 Edition)",
     "Google Asking If The Discover Feed Is Too Salesy",
-    "Bing Tests Dotted Underlines In Search Snippets"
+    "Bing Tests Dotted Underlines In Search Snippets",
+    "Reports Of Spike In Google Business Profile Suspensions Over Christmas"
    ],
-   "ts": "2026-12-26T07:13:24.291320+00:00"
+   "ts": "2026-12-28T08:01:23.361974+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
