@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-12-29T08:16:37.269599+00:00",
+ "checked_at": "2026-12-30T07:51:50.611633+00:00",
  "sources": {
   "google-blog": {
-   "top": "Generative AI performance data and platform properties in the Search Console API",
+   "top": "Thank you, 2026! (With extra confetti and rubber chickens!)",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -15,16 +15,17 @@
     "New filtering and reporting capabilities in the Search Analytics API",
     "How to be heard within the AI search conversation",
     "Deeper insights into your Search generative AI and property group performance in Search Console",
-    "Generative AI performance data and platform properties in the Search Console API"
+    "Generative AI performance data and platform properties in the Search Console API",
+    "Thank you, 2026! (With extra confetti and rubber chickens!)"
    ],
-   "ts": "2026-12-10T15:20:25.735690+00:00"
+   "ts": "2026-12-30T07:51:31.510713+00:00"
   },
   "google-updates": {
    "hash": "126a89c2d7b1c5c75d271d4f8af15bdc",
    "ts": "2026-12-18T06:30:37.419749+00:00"
   },
   "gsc-announce": {
-   "top": "Generative AI performance data and platform properties in the Search Console API",
+   "top": "Thank you, 2026! (With extra confetti and rubber chickens!)",
    "seen": [
     "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
     "Announcing web multimodal Search performance reporting in Search Console",
@@ -37,9 +38,10 @@
     "New filtering and reporting capabilities in the Search Analytics API",
     "How to be heard within the AI search conversation",
     "Deeper insights into your Search generative AI and property group performance in Search Console",
-    "Generative AI performance data and platform properties in the Search Console API"
+    "Generative AI performance data and platform properties in the Search Console API",
+    "Thank you, 2026! (With extra confetti and rubber chickens!)"
    ],
-   "ts": "2026-12-10T15:20:26.348659+00:00"
+   "ts": "2026-12-30T07:51:32.046047+00:00"
   },
   "status-dashboard": {
    "hash": "5d68ec4d84a44a2275289ebd4168f3ad",
@@ -74,8 +76,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "1f364f0be48017533152612ad0efde56",
-   "ts": "2026-12-29T08:16:21.048817+00:00"
+   "hash": "f4c3d737504e5d7aca3ebf89fbf7d76f",
+   "ts": "2026-12-30T07:51:33.601163+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #138 from TomerShulman/fix/bare-text-markdown-info",
@@ -136,25 +138,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "c1fab15e4762bfb975caf061d024e240",
-   "ts": "2026-12-29T08:16:32.869937+00:00"
+   "hash": "b86a3f8a357f2c8c86b7043f943dc3a0",
+   "ts": "2026-12-30T07:51:45.994923+00:00"
   },
   "statcounter-ai": {
-   "hash": "a88d63d86c9aec4815c970ba68de7bdf",
-   "ts": "2026-12-29T08:16:33.351891+00:00"
+   "hash": "40ac48aef6135493bc32e715c440d3c3",
+   "ts": "2026-12-30T07:51:46.751433+00:00"
   },
   "semrush-sensor": {
    "hash": "f39ec4a6515947674f3ee9c22428a629",
    "ts": "2026-12-29T08:16:33.898754+00:00"
   },
   "seroundtable": {
-   "top": "LinkedIn Company Page Rankings Hit In Google Search",
+   "top": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
    "seen": [
-    "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
-    "Google Updates Connect Merchant Center Documentation",
-    "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
-    "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
-    "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
     "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
     "Daily Search Forum Recap: December 16, 2026",
     "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
@@ -199,9 +196,14 @@
     "Daily Search Forum Recap: December 28, 2026",
     "Google Algorithm Updates 2026 Infographic",
     "Google: Tools Are A Great Way To Get Ahead Of The Affiliate-Content-Problem",
-    "Google Ads Goat Slips Unicode Into Ad Headline"
+    "Google Ads Goat Slips Unicode Into Ad Headline",
+    "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
+    "Daily Search Forum Recap: December 29, 2026",
+    "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs",
+    "Google AI Mode Tests Location Tags On Product Images",
+    "Google Ads Lead Form Assets Adds Minimum Spend Requirements & More"
    ],
-   "ts": "2026-12-29T08:16:34.982909+00:00"
+   "ts": "2026-12-30T07:51:48.151090+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
@@ -351,7 +353,7 @@
    "ts": "2026-12-11T16:20:48.986463+00:00"
   },
   "arxiv-geo": {
-   "top": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
+   "top": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
    "seen": [
     "IntentGEO: Intent-aware Generative Engine Optimization for Recommendation",
     "Characterizing Adversarial GEO via Implicit Brand Injection",
@@ -363,9 +365,10 @@
     "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
     "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
     "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
-    "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization"
+    "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
+    "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model"
    ],
-   "ts": "2026-12-02T22:41:11.924968+00:00"
+   "ts": "2026-12-30T07:51:50.611014+00:00"
   }
  }
 }
