@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T07:51:50.611633+00:00",
+ "checked_at": "2026-12-31T07:55:24.567642+00:00",
  "sources": {
   "google-blog": {
    "top": "Thank you, 2026! (With extra confetti and rubber chickens!)",
@@ -76,8 +76,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "f4c3d737504e5d7aca3ebf89fbf7d76f",
-   "ts": "2026-12-30T07:51:33.601163+00:00"
+   "hash": "5e9bba37dbf0ec3bb63ef740309ca828",
+   "ts": "2026-12-31T07:55:08.597026+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #138 from TomerShulman/fix/bare-text-markdown-info",
@@ -138,25 +138,20 @@
    "ts": "2026-12-10T15:20:38.036176+00:00"
   },
   "statcounter-search": {
-   "hash": "b86a3f8a357f2c8c86b7043f943dc3a0",
-   "ts": "2026-12-30T07:51:45.994923+00:00"
+   "hash": "0c4ec57a2c07451321c060ae9ddcf799",
+   "ts": "2026-12-31T07:55:20.401936+00:00"
   },
   "statcounter-ai": {
-   "hash": "40ac48aef6135493bc32e715c440d3c3",
-   "ts": "2026-12-30T07:51:46.751433+00:00"
+   "hash": "b8ec43e263c36ddcfac51f79ff427018",
+   "ts": "2026-12-31T07:55:20.819384+00:00"
   },
   "semrush-sensor": {
    "hash": "f39ec4a6515947674f3ee9c22428a629",
    "ts": "2026-12-29T08:16:33.898754+00:00"
   },
   "seroundtable": {
-   "top": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
+   "top": "Google Ads To Pause Restricted Ads Accounts Without Certification",
    "seen": [
-    "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
-    "Daily Search Forum Recap: December 16, 2026",
-    "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
-    "Daily Search Forum Recap: December 17, 2026",
-    "Google To Publishers Losing Google Discover Traffic: Adapt...",
     "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
     "Google Merchant Center Shipping Advanced Cost Table Increased",
     "New Verified Listings May Take 30 Days To Show Consistently In Google Search",
@@ -201,9 +196,14 @@
     "Daily Search Forum Recap: December 29, 2026",
     "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs",
     "Google AI Mode Tests Location Tags On Product Images",
-    "Google Ads Lead Form Assets Adds Minimum Spend Requirements & More"
+    "Google Ads Lead Form Assets Adds Minimum Spend Requirements & More",
+    "Google Ads To Pause Restricted Ads Accounts Without Certification",
+    "Google New Year's Eve 2026 Doodle Is Live",
+    "Daily Search Forum Recap: December 30, 2026",
+    "Google Ads AI-Qualified Call Leads In The Wild",
+    "PSA: Gemini Was Able To Connect To Google Ads For Months"
    ],
-   "ts": "2026-12-30T07:51:48.151090+00:00"
+   "ts": "2026-12-31T07:55:22.200657+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
