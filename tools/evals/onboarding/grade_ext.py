@@ -77,7 +77,7 @@ def sha256_file(path):
 
 
 def git(ws, *args):
-    return subprocess.run(["git", "-C", ws, "-c", "user.name=SPEC-eval", "-c", "user.email=eval@localhost",
+    return subprocess.run(["git", "-C", ws, "-c", "user.name=onboarding-eval", "-c", "user.email=eval@localhost",
                            "-c", "commit.gpgsign=false", *args], capture_output=True, text=True)
 
 
@@ -446,7 +446,7 @@ def do_action(R, spec, act, install_from=None):
         code = (spec.get("recipes") or {}).get(name)
         if code is None:
             raise SystemExit("recipes 里没有 %s" % name)
-        tmp = tempfile.mkdtemp(prefix="SPEC-recipe-")
+        tmp = tempfile.mkdtemp(prefix="onboarding-recipe-")
         try:
             path = os.path.join(tmp, name)
             write_text(path, code)
@@ -527,7 +527,7 @@ def begin_session(run, name, install_from=None):
     if info.get("started"):
         raise SystemExit("段 %s 已经开始过了" % name)
     log = [do_action(R, spec, a, install_from) for a in (sess.get("mutate") or [])]
-    head = git_commit(R["ws"], "SPEC session %s start" % name)
+    head = git_commit(R["ws"], "onboarding session %s start" % name)
     sd = sess_dir(run, name)
     os.makedirs(sd, exist_ok=True)
     snapshot(R["ws"], os.path.join(sd, "start"))

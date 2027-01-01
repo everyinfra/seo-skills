@@ -1,6 +1,6 @@
 # EveryInfra SEO Skills
 
-<!-- SPEC-banner -->
+<!-- hero-banner -->
 <p align="center"><img alt="EveryInfra SEO Skills：免费的全球 SEO / GEO 技能，Claude Code、Codex 等 10 个宿主可用" src="assets/banner-zh.jpg" width="100%"></p>
 
 <p align="center">

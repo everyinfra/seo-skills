@@ -2,7 +2,7 @@
 """pm_context.py:开局确认后写回 .agents/product-marketing.md。
 
 期望值来源:
-- 规格说明例 11 原文:「仓库里已经有 marketingskills 写的 .agents/product-marketing.md……开局第 1 环直接读它当草稿……
+- 评测规格例 11 原文:「仓库里已经有 marketingskills 写的 .agents/product-marketing.md……开局第 1 环直接读它当草稿……
   改了的内容写回两边,格式不坏」。
 - 上游格式和更新规矩来自 coreyhaines31/marketingskills 的 skills/product-marketing/SKILL.md(第 3、4 步):
   文件头 `# Product Marketing Context`、`**Document version:** vN`、`**Last updated:** 日期`;

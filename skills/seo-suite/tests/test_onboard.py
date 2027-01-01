@@ -156,7 +156,7 @@ class OnboardGateTests(unittest.TestCase):
 
 
 class LifecycleStageTests(unittest.TestCase):
-    """阶段判定,期望值来自规格说明第 1 节阶段表的「怎么判断」一列。"""
+    """阶段判定,期望值来自评测规格第 1 节阶段表的「怎么判断」一列。"""
 
     def stage_of(self, signals, metrics=None, events=None):
         tmp = tempfile.mkdtemp(prefix="lc_test_")

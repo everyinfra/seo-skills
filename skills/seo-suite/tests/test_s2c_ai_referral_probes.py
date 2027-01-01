@@ -63,9 +63,8 @@ class ProbeExclusionTests(unittest.TestCase):
 
 
 class TrailingClientIpTests(unittest.TestCase):
-    """源站在隧道后:nginx log_format 在 combined 末尾追加 cip=<可信真实 IP>(EveryInfra edge-net 2026-10-21 起的格式,
-    deploy/edge.conf 的 sample_redacted)。期望值来源:那份 log_format 的字段定义——有值时是
-    Cloudflare/边缘节点给的访客地址,不可信或缺失时写 cip=-;旧行没有这个字段。"""
+    """源站在 CDN 或反向代理后:nginx log_format 在 combined 末尾追加 cip=<可信真实 IP>。
+    期望值来源:边缘节点透传可信访客 IP 时写入合法 IPv4/IPv6,不可信或缺失时写 cip=-;旧格式日志行不含此字段。"""
 
     def test_cip_field_replaces_the_hop_address(self):
         out = run([line("::1", "/pricing", 200, UA_CHATGPT) + " cip=1.2.3.4"])

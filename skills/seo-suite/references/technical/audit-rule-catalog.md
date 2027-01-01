@@ -109,7 +109,7 @@ jq/grep 片段(`crawl.json` 来自 `CRAWL`;已用样例数据实测):
 
 ## 七、site_audit 实际检查与目录对齐(2026-11-05,)
 
-`site_audit.py` 的每条检查都在下表登记(`tests/test_rq229_accuracy.py` 逐条核对 `RULE_SLUGS`,脚本新增检查而本表没写会红)。「依据」写一手出处;没有出处的写「本套件口径」。
+`site_audit.py` 的每条检查都在下表登记(`tests/test_audit_accuracy.py` 逐条核对 `RULE_SLUGS`,脚本新增检查而本表没写会红)。「依据」写一手出处;没有出处的写「本套件口径」。
 
 | 导出 slug | 级别 | 对应目录规则 | 依据 |
 |---|---|---|---|

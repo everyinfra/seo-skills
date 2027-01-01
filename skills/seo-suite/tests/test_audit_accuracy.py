@@ -3,7 +3,7 @@
 
 期望值来源(都不来自读实现):
 - 2026-11-05 评分的实测输入:sspai /sitemap.xml 原始响应(200 text/html 页面壳,2709 字节,
-  fixtures/SPEC-accuracy/sspai-sitemap-xml.html)、sspai 首页 og:url="/"、plausible 首页标题序列
+  fixtures/audit-accuracy/sspai-sitemap-xml.html)、sspai 首页 og:url="/"、plausible 首页标题序列
   h3 h3 h3 h1 h2、plausible sitemap 第 160 条之后的 Google 验证文件 URL(302)、everyinfra/plausible
   的 site_crawl 摘要把子域根页写成「loc<50 兜底开着」(实际 2769 / 167 条 loc)。
 - 规范原文:llmstxt.org v2(index.html.md 或 index.md)、ogp.me Types 表(URL 须 http(s)://)、
@@ -25,7 +25,7 @@ import urllib.error
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPTS = os.path.join(BASE, "scripts")
-FIX = os.path.join(BASE, "tests", "fixtures", "SPEC-accuracy")
+FIX = os.path.join(BASE, "tests", "fixtures", "audit-accuracy")
 REFS = os.path.join(BASE, "references")
 sys.path.insert(0, SCRIPTS)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

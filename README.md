@@ -1,6 +1,6 @@
 # EveryInfra SEO Skills
 
-<!-- SPEC-banner -->
+<!-- hero-banner -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/d1-seo-skills-banner-1280x640-dark.png">

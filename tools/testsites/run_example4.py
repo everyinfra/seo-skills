@@ -46,7 +46,7 @@ def main(argv=None):
     rows = []
 
     import static_site
-    tmp = tempfile.mkdtemp(prefix="rq229_ex4_")
+    tmp = tempfile.mkdtemp(prefix="seo_eval_ex4_")
     base = "http://127.0.0.1:8611"
     site = os.path.join(tmp, "static")
     proc = static_site.start("clean", site, 8611, base)

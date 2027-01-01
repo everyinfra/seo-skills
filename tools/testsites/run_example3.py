@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """复验闭环在自建测试站上跑三轮运营单,核对五态。
 
-判据(规格说明例 3,开工前写定):
+判据(评测规格例 3,开工前写定):
   - clean 轮:0 个问题(测试站本身没有杂质,否则后面的计数不可信)。
   - round1 轮:预埋 10 个,运营单「新增」正好是这 10 个(按 URL + area 对)。
   - round2 轮:已解决 4 / 仍在 6(其中变差 1)/ 新增 2,逐条对上 PLANTS / ROUND2,100% 才算过。
@@ -64,7 +64,7 @@ def main(argv=None):
         import next_site as S
         port = 8602
     base = "http://127.0.0.1:%d" % port
-    tmp = ns.keep or tempfile.mkdtemp(prefix="rq229_ex3_")
+    tmp = ns.keep or tempfile.mkdtemp(prefix="seo_eval_ex3_")
     site_dir = os.path.join(tmp, "site")
     ws_root = os.path.join(tmp, "ops")
     os.makedirs(ws_root, exist_ok=True)

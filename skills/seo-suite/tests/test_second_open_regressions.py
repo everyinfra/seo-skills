@@ -409,7 +409,7 @@ class StageAndExportTests(_Shared):
         self.assertNotIn("增长期", r.stdout.split("# 每周 运营单")[0])
 
     def test_young_site_over_threshold_still_prompts(self):
-        """站龄 35 天、展示连续 4 周超过上限:站龄不拦提示(规格说明:展示数连续 4 周超过阶段 2 的上限 → 提示)。"""
+        """站龄 35 天、展示连续 4 周超过上限:站龄不拦提示(评测规格:展示数连续 4 周超过阶段 2 的上限 → 提示)。"""
         w = self.fresh()
         p = os.path.join(w.ws, "context", "scan.json")
         with open(p, encoding="utf-8") as f:

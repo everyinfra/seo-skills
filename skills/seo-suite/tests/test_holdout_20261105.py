@@ -31,7 +31,7 @@ import robots_posture  # noqa: E402
 import schema_lint  # noqa: E402
 import site_audit as sa  # noqa: E402
 import sitemap_audit as sma  # noqa: E402
-from test_rq229_accuracy import PAGE_OK, run_sitemap, sitemap_web, urlset  # noqa: E402
+from test_audit_accuracy import PAGE_OK, run_sitemap, sitemap_web, urlset  # noqa: E402
 from test_site_crawl import HOME, FakeWeb, crawl, html_links, make_ns, urlset_xml  # noqa: E402
 
 JSD = ("<script>(function(){var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=x';"

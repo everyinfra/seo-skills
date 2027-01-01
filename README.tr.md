@@ -1,6 +1,6 @@
 # EveryInfra SEO Skills
 
-<!-- SPEC-banner -->
+<!-- hero-banner -->
 <p align="center"><img alt="EveryInfra SEO Skills — Claude Code, Codex ve 10 ajan ana bilgisayarı için ücretsiz küresel SEO ve GEO becerileri" src="assets/banner-en.jpg" width="100%"></p>
 
 <p align="center">

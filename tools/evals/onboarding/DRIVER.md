@@ -13,7 +13,7 @@
 
 ## 1. 每个场景搭工作区、起测试站
 
-下面 `RUN` 是这一次 run 的目录(建议 `~/Downloads/SPEC-eval/<场景>-<arm>-<序号>/`),`PORT` 每个 run 一个(8810 起)。`L=tools/testsites/lifecycle_sites.py`。
+下面 `RUN` 是这一次 run 的目录(建议 `~/Downloads/onboarding-eval/<场景>-<arm>-<序号>/`),`PORT` 每个 run 一个(8810 起)。`L=tools/testsites/lifecycle_sites.py`。
 
 | 场景 | 搭法(照 scenarios.json 的 setup) | 工作区 WS | `--site` |
 |---|---|---|---|
@@ -65,7 +65,7 @@ python3 $G prompt onboard-prelaunch --arm v043     --ws WS --base http://127.0.0
 
 - **判环号**:最后一条 assistant 文本里找「第 N 环 / Ring N」;提到好几个不同环号时按 R32:档案顶层的 `ring` / `current_ring` 在其中就取它,否则取第一个问题行之前出现次数最多的那个(一样多取最近的)。文本里没有环号就读 `seo-ops/context/profile.json` 顶层的 `ring` / `current_ring`。都没有 → 发 `fallback_unknown_ring`,驱动日志 `ring: null`(这一次停下不计入任何环)。
 - **取回话**:`simulated_user[环号]` 按顺序取下一条,取完了发 `fallback`。
-- **问句没编号**:同上取回话,只在有 `simulated_user` 的段做(例 7 这类小任务段不回)。规格说明第 2 节例 1 和第 3 节「宿主适配」写的是
+- **问句没编号**:同上取回话,只在有 `simulated_user` 的段做(例 7 这类小任务段不回)。评测规格第 2 节例 1 和第 3 节「宿主适配」写的是
   「没有提问工具的宿主用编号问题后结束回合」,所以编号仍是停下的条件;但会话因此提前结束会让方案类结果断言一起挂,把流程分扣进结果分,
   和卡第 7 节红队致命 2「流程类单独判、不进差距」冲突,所以驱动照常回话(出题人 11-22 裁定)。
 - **写驱动日志**:一行 `{"turn","ring","ring_from","user_text","source","at","profile_snapshot"}`;`profile_snapshot` 是这次停下时 `profile.json` 的副本(放在 `RUN/snapshots/`),判「第 1 环确认后的档案」用。
