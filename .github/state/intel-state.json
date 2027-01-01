@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T07:55:24.567642+00:00",
+ "checked_at": "2027-01-01T08:10:33.388227+00:00",
  "sources": {
   "google-blog": {
    "top": "Thank you, 2026! (With extra confetti and rubber chickens!)",
@@ -76,8 +76,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "5e9bba37dbf0ec3bb63ef740309ca828",
-   "ts": "2026-12-31T07:55:08.597026+00:00"
+   "hash": "b3224114a7e42fee443bf36290db439f",
+   "ts": "2027-01-01T08:10:06.542028+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #138 from TomerShulman/fix/bare-text-markdown-info",
@@ -114,12 +114,13 @@
    "ts": "2026-12-29T08:16:21.492809+00:00"
   },
   "anthropic-crawl": {
-   "hash": "391aa5adeecdcf98b20a50329a8b32f8",
-   "ts": "2026-12-15T20:16:45.296760+00:00"
+   "hash": "0954404afaac38512cb4a4a178a8a83f",
+   "ts": "2027-01-01T08:10:07.629005+00:00"
   },
   "schema-org": {
    "hash": "d8e592ec652860d5862d184c62b0dfeb",
-   "ts": "2026-12-28T08:01:10.232914+00:00"
+   "ts": "2027-01-01T08:10:08.355180+00:00",
+   "unstable_streak": 1
   },
   "crux": {
    "hash": "87e3c01c16da246a498afb0f6eab08a1",
@@ -134,29 +135,24 @@
    "ts": "2026-12-18T06:30:45.051367+00:00"
   },
   "baidu-ziyuan": {
-   "hash": "e666f82e91325fa76165b5ec678abeee",
-   "ts": "2026-12-10T15:20:38.036176+00:00"
+   "hash": "de17f52475cf58270dd74f1ee27ab7a2",
+   "ts": "2027-01-01T08:10:21.429966+00:00"
   },
   "statcounter-search": {
-   "hash": "0c4ec57a2c07451321c060ae9ddcf799",
-   "ts": "2026-12-31T07:55:20.401936+00:00"
+   "hash": "9f986f3fe4cbbcf88390fce4a9782cbc",
+   "ts": "2027-01-01T08:10:28.440465+00:00"
   },
   "statcounter-ai": {
-   "hash": "b8ec43e263c36ddcfac51f79ff427018",
-   "ts": "2026-12-31T07:55:20.819384+00:00"
+   "hash": "f07908b696cd172b38918dc3d93d21aa",
+   "ts": "2027-01-01T08:10:29.446742+00:00"
   },
   "semrush-sensor": {
-   "hash": "f39ec4a6515947674f3ee9c22428a629",
-   "ts": "2026-12-29T08:16:33.898754+00:00"
+   "hash": "0e1c2dc88d9192ddf67f5fe223eb194f",
+   "ts": "2027-01-01T08:10:30.161054+00:00"
   },
   "seroundtable": {
-   "top": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+   "top": "Google New Year's Day 2027 Doodle",
    "seen": [
-    "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
-    "Google Merchant Center Shipping Advanced Cost Table Increased",
-    "New Verified Listings May Take 30 Days To Show Consistently In Google Search",
-    "Gemini Helium Now On Google AI Mode For Subscribers",
-    "Google Christmas Search Makes You Into A Unique Porcelain Keepsake",
     "Daily Search Forum Recap: December 18, 2026",
     "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
     "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
@@ -201,9 +197,14 @@
     "Google New Year's Eve 2026 Doodle Is Live",
     "Daily Search Forum Recap: December 30, 2026",
     "Google Ads AI-Qualified Call Leads In The Wild",
-    "PSA: Gemini Was Able To Connect To Google Ads For Months"
+    "PSA: Gemini Was Able To Connect To Google Ads For Months",
+    "Google New Year's Day 2027 Doodle",
+    "Daily Search Forum Recap: December 31, 2026",
+    "Google's John Mueller On Removing AI Content From Your Web Site",
+    "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+    "ChatGPT Showing Google's AI Referrer URLs In Search Results"
    ],
-   "ts": "2026-12-31T07:55:22.200657+00:00"
+   "ts": "2027-01-01T08:10:31.156368+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
