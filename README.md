@@ -26,7 +26,7 @@
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center"><a href="https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">Optional: live search results and data from 184 platforms through the EveryInfra API →</a></p>
+<p align="center"><a href="https://everyinfra.com/en/market/search-seo?ref=d1-seo-sec-0102">Optional: live search results (17 AI search tools) and 1,914 data APIs across 184 platforms via EveryInfra (pure USD, failed sync calls $0) →</a></p>
 
 **Free to download. Use your own AI tool and model.**
 
@@ -36,7 +36,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> Maintained by [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). When a task needs live data, EveryInfra offers a [web search API](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 tools) and [1,913 data APIs across 184 platforms](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); this Skill does not depend on them.
+> Maintained by [EveryInfra](https://everyinfra.com/en/docs?ref=d1-seo-sec-0102). When an audit or research task needs live data, EveryInfra optionally offers a [web search API](https://everyinfra.com/en/market/search-seo?ref=d1-seo-sec-0102) (`17` AI search tools), [`1,914` data APIs across `184` platforms](https://everyinfra.com/en/market?ref=d1-seo-sec-0102), and a [zero-install remote HTTPS MCP server](https://everyinfra.com/en/mcp-server?ref=d1-seo-sec-0102) (pure USD from `$0.56 / 1,000` calls; failed synchronous calls are not charged). This Skill does not depend on them.
 
 EveryInfra SEO Skills is version `0.48.5`, licensed under Apache-2.0. One SEO / GEO workbench Skill: `seo-suite` — instructions, reference notes and output templates. No model calls, no bundled provider, no API key, no runtime dependency. The model and its quota are whatever AI tool you already use.
 
@@ -135,6 +135,43 @@ claude plugin install seo-suite@everyinfra-seo-skills
 
 **Any Agent Skills host (<img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/gemini.svg" width="16" height="16" alt=""> Gemini CLI, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> Copilot, Windsurf, Goose, Amp, …):** the `install.sh` one-liner above auto-detects installed hosts and adapts to each, or copy `skills/seo-suite` into the tool's skills directory, e.g. `~/.agents/skills/`. Per-host directories and invocation cheat sheet: [HOSTS.md](HOSTS.md). Form-factor analysis: [PACKAGING.md](PACKAGING.md).
 
+## Optional: Live Data, Read-Only Remote MCP & Budget Guardrails
+
+`seo-suite` itself stays **100% free, zero-dependency, and offline-capable** (Python stdlib only; zero API key required). If you also wire an AI agent to live SERP, competitor, or social data via the optional [EveryInfra MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-seo-sec-0102) or [REST API](https://everyinfra.com/en/docs?ref=d1-seo-sec-0102) (`184` platforms / `1,914` data capabilities + `17` AI search tools, pure USD [pricing](https://everyinfra.com/en/pricing?ref=d1-seo-sec-0102) from `$0.56 / 1,000` calls, **failed synchronous calls are not charged**), the gateway enforces four production safety rails out of the box:
+
+- **Zero-install remote HTTPS MCP (`POST https://api.everyinfra.com/mcp`):** no local daemon, no third-party wrapper package, and no shell or filesystem access. Exposes `10` fixed meta-tools (`9/10` annotated `readOnlyHint: true`, `10/10` annotated `destructiveHint: false`; only `everyinfra_create_ticket` creates a support ticket).
+- **Per-request cost ceiling (`max_cost_usd`):** `POST /api/v1/social` rejects any call whose estimated price exceeds your ceiling pre-execution with **`HTTP 422 max_cost_exceeded`** (`$0.00` charged).
+- **Per-key spend cap & instant revocation (`spend_limit_usd`):** issue isolated tenant/agent keys via `POST /api/v1/customer-keys` (`order_id`, `customer_id`, `spend_limit_usd`) and disable immediately via `POST /api/v1/customer-keys/{key_id}/disable`. Once a key hits its cap, further requests return **`HTTP 403`** before incurring new spend.
+- **24-hour idempotent retries (`Idempotency-Key`):** safely retry timed-out calls (`HTTP 503`, `$0.00` charged) without double billing; reusing the same `Idempotency-Key` with different parameters returns **`HTTP 409 idempotency_conflict`**.
+
+Verify the live read-only MCP tool annotations yourself with zero auth or installs:
+
+```bash
+curl -sS https://api.everyinfra.com/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
+  | python3 -c 'import sys,json; ts=json.load(sys.stdin)["result"]["tools"]; ro=sum(t["annotations"]["readOnlyHint"] for t in ts); nd=sum(not t["annotations"]["destructiveHint"] for t in ts); print(f"tools={len(ts)} readOnly={ro}/{len(ts)} nonDestructive={nd}/{len(ts)}")'
+# -> tools=10 readOnly=9/10 nonDestructive=10/10
+```
+
+Example guarded REST call (`max_cost_usd` + `Idempotency-Key`) and scoped key creation:
+
+```bash
+# Guarded sync call: rejected with HTTP 422 max_cost_exceeded ($0.00) if above max_cost_usd
+curl -sS -X POST https://api.everyinfra.com/api/v1/social \
+  -H "Authorization: Bearer $EVERYINFRA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: seo-audit-20270102-001" \
+  -d '{"platform":"google_trends","action":"interest_over_time","params":{"keywords":["technical seo","ai search"],"country":"us"},"max_cost_usd":0.02}'
+
+# Issue a spend-capped key ($5.00 USD ceiling -> HTTP 403 once reached)
+curl -sS -X POST https://api.everyinfra.com/api/v1/customer-keys \
+  -H "Authorization: Bearer $EVERYINFRA_MANAGEMENT_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"order_id":"ord-seo-agent-001","customer_id":"seo-ci-runner","spend_limit_usd":5.0}'
+```
+
 ## Shipping activity
 
 <!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
@@ -176,7 +213,7 @@ No single team knows all 18 markets from the inside. If you know how search work
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [EveryInfra Docs](https://everyinfra.com/en/docs?ref=d1-seo-sec-0102) · [MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-seo-sec-0102) · [Pricing (USD)](https://everyinfra.com/en/pricing?ref=d1-seo-sec-0102)
 <!-- /company-info -->
 
 ## License & attribution

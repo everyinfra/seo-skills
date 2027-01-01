@@ -20,7 +20,7 @@
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b> · <a href="README.es.md">Español</a> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center"><a href="https://everyinfra.com/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">可选：审计时要实时搜索结果和 156 个平台的数据，可以接 EveryInfra API →</a></p>
+<p align="center"><a href="https://everyinfra.com/market/search-seo?ref=d1-seo-sec-0102">可选：审计时要实时搜索（17 种 AI 检索）与 184 平台 1,914 项数据接口，可按纯 USD 接入 EveryInfra API（同步调用失败不收费）→</a></p>
 
 **免费下载，用你自己的 AI 工具和模型。**
 
@@ -30,7 +30,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> 由 [EveryInfra（万有引擎）](https://everyinfra.com/?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line) 维护。需要实时数据时，可以接 EveryInfra 的[全网搜索 API](https://everyinfra.com/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api)（17 种检索工具）和 [156 个平台的数据接口](https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis)（<img src="assets/icons/xiaohongshu.svg" width="16" height="16" alt=""> 小红书、<img src="assets/icons/douyin.svg" width="16" height="16" alt=""> 抖音、<img src="assets/icons/taobao.svg" width="16" height="16" alt=""> 淘宝等）；本 Skill 不依赖它们。
+> 由 [EveryInfra](https://everyinfra.com/docs?ref=d1-seo-sec-0102) 维护。需要实时数据时，可选接 EveryInfra 的[全网搜索 API](https://everyinfra.com/market/search-seo?ref=d1-seo-sec-0102)（`17` 种 AI 检索工具）、[`184` 个平台 `1,914` 项数据接口](https://everyinfra.com/market?ref=d1-seo-sec-0102)（<img src="assets/icons/xiaohongshu.svg" width="16" height="16" alt=""> 小红书、<img src="assets/icons/douyin.svg" width="16" height="16" alt=""> 抖音、<img src="assets/icons/taobao.svg" width="16" height="16" alt=""> 淘宝等）或[免安装远程 HTTPS MCP](https://everyinfra.com/mcp-server?ref=d1-seo-sec-0102)（纯 USD 计费，`$0.56 / 1,000` 次起，同步调用失败不收费）；本 Skill 不依赖它们。
 
 EveryInfra SEO Skills 的版本为 `0.48.5`，采用 Apache-2.0 许可协议。仓库里是一个 SEO / GEO 工作台 Skill：`seo-suite`。它是一组工作说明、参考资料和输出模板，本身不调用模型，不捆绑模型提供商，也没有 API Key 或运行时依赖。模型和模型额度来自你自己的 AI 工具。
 
@@ -176,6 +176,43 @@ cp -R seo-skills/skills/seo-suite ~/.claude/skills/
 
 其他兼容 Skill 的工具（<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor/<img src="assets/icons/vscode.svg" width="16" height="16" alt=""> VS Code <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> Copilot/<img src="assets/icons/gemini.svg" width="16" height="16" alt=""> Gemini CLI/Windsurf/Goose/Amp/Kiro 等）的目录与调用对照见 [HOSTS.md](HOSTS.md)。参考：[Build skills — <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex](https://developers.openai.com/codex/build-skills) · [Extend <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude with skills](https://code.claude.com/docs/en/skills)
 
+## 可选：实时数据、只读远程 HTTPS MCP 与预算硬护栏
+
+`seo-suite` 本身完全免费、零依赖、可离线运行（仅需 Python 标准库，不依赖任何 API Key）。若需要让 Agent 接入实时 SERP、社媒或电商平台数据，可选用 [EveryInfra 远程 MCP](https://everyinfra.com/mcp-server?ref=d1-seo-sec-0102) 或 [REST API](https://everyinfra.com/docs?ref=d1-seo-sec-0102)（覆盖 `184` 个平台 / `1,914` 项数据能力 + `17` 种 AI 搜索工具，纯 USD [定价](https://everyinfra.com/pricing?ref=d1-seo-sec-0102) `$0.56 / 1,000` 次起，**同步调用失败不收费**），网关默认提供四层安全与费用护栏：
+
+- **免安装远程 HTTPS MCP（`POST https://api.everyinfra.com/mcp`，中国大陆直连 `https://api-cn.everyinfra.com/mcp`）：** 无需本地守护进程、无需第三方 npm 包装器、不碰本地文件系统或 Shell；仅暴露 `10` 个固定元工具（`9/10` 标注 `readOnlyHint: true`，`10/10` 标注 `destructiveHint: false`，仅 `everyinfra_create_ticket` 用于提交工单）。
+- **单次调用费用上限（`max_cost_usd`）：** 调用 `POST /api/v1/social` 时若预估费用超过上限，执行前即返回 **`HTTP 422 max_cost_exceeded`**，计费 `$0.00`。
+- **单 Key 额度硬顶与即时吊销（`spend_limit_usd`）：** 通过 `POST /api/v1/customer-keys`（`order_id`、`customer_id`、`spend_limit_usd`）为每个任务或租户签发独立 Key，可随时调用 `POST /api/v1/customer-keys/{key_id}/disable` 停用；触顶后直接返回 **`HTTP 403`** 不再产生消费。
+- **24 小时幂等去重（`Idempotency-Key`）：** 超时失败（`HTTP 503`，不收费）可安全重试不重复扣费；相同 `Idempotency-Key` 携带不同参数将返回 **`HTTP 409 idempotency_conflict`**。
+
+无需鉴权或安装，一行命令即可亲自核验在线 MCP 工具只读注解：
+
+```bash
+curl -sS https://api.everyinfra.com/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
+  | python3 -c 'import sys,json; ts=json.load(sys.stdin)["result"]["tools"]; ro=sum(t["annotations"]["readOnlyHint"] for t in ts); nd=sum(not t["annotations"]["destructiveHint"] for t in ts); print(f"tools={len(ts)} readOnly={ro}/{len(ts)} nonDestructive={nd}/{len(ts)}")'
+# -> tools=10 readOnly=9/10 nonDestructive=10/10
+```
+
+带预算硬顶与幂等键的 REST 调用，以及独立限额 Key 签发示例：
+
+```bash
+# 单次同步调用限价：超出 max_cost_usd 执行前即返回 HTTP 422 max_cost_exceeded（$0.00）
+curl -sS -X POST https://api.everyinfra.com/api/v1/social \
+  -H "Authorization: Bearer $EVERYINFRA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: seo-audit-20270102-001" \
+  -d '{"platform":"google_trends","action":"interest_over_time","params":{"keywords":["technical seo","ai search"],"country":"us"},"max_cost_usd":0.02}'
+
+# 签发单 Key 消费上限（$5.00 USD 触顶即返回 HTTP 403）
+curl -sS -X POST https://api.everyinfra.com/api/v1/customer-keys \
+  -H "Authorization: Bearer $EVERYINFRA_MANAGEMENT_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"order_id":"ord-seo-agent-001","customer_id":"seo-ci-runner","spend_limit_usd":5.0}'
+```
+
 ## 提交活跃度
 
 <!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
@@ -233,6 +270,12 @@ seo-skills/
 ## 一起共创
 
 没有哪个团队能从内部看清 18 个市场。你熟悉某个市场的搜索，或者发现哪条建议过时了，欢迎写进来：补一个市场门户、修正一条规则、加一个脚本或模板，都看[共创指南](CONTRIBUTING.zh-CN.md)。每份贡献都由维护者手动审核，贡献者署名在 [CONTRIBUTORS.md](CONTRIBUTORS.md)。想法和提问到 [Discussions](https://github.com/everyinfra/seo-skills/discussions)。
+
+<!-- company-info -->
+## 公司信息
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [EveryInfra 文档](https://everyinfra.com/docs?ref=d1-seo-sec-0102) · [MCP 服务](https://everyinfra.com/mcp-server?ref=d1-seo-sec-0102) · [定价（USD）](https://everyinfra.com/pricing?ref=d1-seo-sec-0102)
+<!-- /company-info -->
 
 ## 许可证
 

@@ -20,7 +20,7 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>Español</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center"><a href="https://everyinfra.com/es/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">Opcional: resultados de búsqueda en vivo y datos de 156 plataformas con la API de EveryInfra →</a></p>
+<p align="center"><a href="https://everyinfra.com/es/market/search-seo?ref=d1-seo-sec-0102">Opcional: búsqueda en vivo (17 herramientas de búsqueda IA) y 1,914 APIs de datos en 184 plataformas con EveryInfra (USD, llamadas síncronas fallidas $0) →</a></p>
 
 **Descarga gratuita. Usa tu propia herramienta de IA y tu propio modelo.**
 
@@ -30,7 +30,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> La mantiene [EveryInfra](https://everyinfra.com/es?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line). Si una tarea necesita datos en vivo, EveryInfra tiene una [API de búsqueda web](https://everyinfra.com/es/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 herramientas) y [API de datos para 156 plataformas](https://everyinfra.com/es/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis); esta skill no depende de ellas.
+> La mantiene [EveryInfra](https://everyinfra.com/es/docs?ref=d1-seo-sec-0102). Si una tarea necesita datos en vivo, EveryInfra ofrece opcionalmente una [API de búsqueda web](https://everyinfra.com/es/market/search-seo?ref=d1-seo-sec-0102) (`17` herramientas de búsqueda IA), [`1,914` APIs de datos en `184` plataformas](https://everyinfra.com/es/market?ref=d1-seo-sec-0102) y un [servidor MCP HTTPS remoto sin instalación](https://everyinfra.com/es/mcp-server?ref=d1-seo-sec-0102) (facturación en USD desde `$0.56 / 1,000` llamadas; las llamadas síncronas fallidas no se cobran). Esta skill no depende de ellos.
 
 EveryInfra SEO Skills va por la versión `0.48.5` y usa la licencia Apache-2.0. Es una sola skill de trabajo para SEO y GEO, `seo-suite`: instrucciones, notas de referencia y plantillas de salida. No llama a ningún modelo, no incluye proveedor, no necesita API key ni dependencias de ejecución. El modelo y su cuota son los de la herramienta de IA que ya usas.
 
@@ -81,6 +81,10 @@ claude plugin install seo-suite@everyinfra-seo-skills
 
 **Cualquier entorno compatible con Agent Skills** (<img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/gemini.svg" width="16" height="16" alt=""> Gemini CLI, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> Copilot, Windsurf, Goose, Amp…): el instalador de una línea de arriba detecta los entornos instalados y se adapta a cada uno; también puedes copiar `skills/seo-suite` en la carpeta de skills de la herramienta, por ejemplo `~/.agents/skills/`. Carpetas y forma de invocación por entorno: [HOSTS.md](HOSTS.md).
 
+## Opcional: MCP HTTPS remoto de solo lectura y límites de presupuesto
+
+`seo-suite` funciona al 100 % sin claves ni dependencias externas. Si conectas datos en vivo a través de [EveryInfra MCP](https://everyinfra.com/es/mcp-server?ref=d1-seo-sec-0102) (`POST https://api.everyinfra.com/mcp`, `10` meta-herramientas fijas: `9/10` con `readOnlyHint: true`, `10/10` con `destructiveHint: false`) o la [API REST](https://everyinfra.com/es/docs?ref=d1-seo-sec-0102) (`184` plataformas / `1,914` capacidades + `17` herramientas de búsqueda IA, [precios en USD](https://everyinfra.com/es/pricing?ref=d1-seo-sec-0102), las llamadas síncronas fallidas no se cobran), el gateway aplica límites de fábrica: `max_cost_usd` (`HTTP 422 max_cost_exceeded`, `$0.00`), `spend_limit_usd` por clave vía `POST /api/v1/customer-keys` (`HTTP 403` al alcanzar el límite) y deduplicación `Idempotency-Key` de 24 horas (`HTTP 409 idempotency_conflict`). Ver los ejemplos ejecutables en [README.md](README.md#optional-live-data-read-only-remote-mcp--budget-guardrails).
+
 ## Actividad de desarrollo
 
 <!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
@@ -102,5 +106,11 @@ Ningún equipo conoce por dentro los 18 mercados. Si sabes cómo funciona la bú
 La descripción completa de capacidades, el apartado «Why now» con sus fuentes y la estructura del repositorio están en el [README en inglés](README.md) y en el [README en chino](README.zh-CN.md). Historial de versiones: [CHANGELOG.md](CHANGELOG.md).
 
 Problemas y sugerencias en [GitHub Issues](https://github.com/everyinfra/seo-skills/issues). No pegues API keys, credenciales, datos de clientes ni otra información confidencial.
+
+<!-- company-info -->
+## Empresa
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [Documentación](https://everyinfra.com/es/docs?ref=d1-seo-sec-0102) · [MCP Server](https://everyinfra.com/es/mcp-server?ref=d1-seo-sec-0102) · [Precios (USD)](https://everyinfra.com/es/pricing?ref=d1-seo-sec-0102)
+<!-- /company-info -->
 
 Apache-2.0; consulta [LICENSE](LICENSE) y [NOTICE](NOTICE).

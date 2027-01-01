@@ -20,7 +20,7 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <b>Türkçe</b></p>
 
-<p align="center"><a href="https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=top_cta">İsteğe bağlı: EveryInfra API ile canlı arama sonuçları ve 121 platformun verileri →</a></p>
+<p align="center"><a href="https://everyinfra.com/en/market/search-seo?ref=d1-seo-sec-0102">İsteğe bağlı: EveryInfra API ile canlı arama (17 yapay zekâ arama aracı) ve 184 platformda 1.914 veri API'si (USD, başarısız eşzamanlı çağrılar $0) →</a></p>
 
 **İndirmesi ücretsiz. Kendi yapay zekâ aracınızı ve modelinizi kullanın.**
 
@@ -30,7 +30,7 @@
 curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash
 ```
 
-> [EveryInfra](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=maintainer_line) tarafından sürdürülmektedir. Bir görev canlı veri gerektirdiğinde EveryInfra bir [web arama API'si](https://everyinfra.com/en/market/search-seo?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=search_api) (17 araç) ve [156 platform için veri API'leri](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=seo-skills&utm_content=data_apis) sunar; ancak bu Beceri bunlara bağımlı değildir.
+> [EveryInfra](https://everyinfra.com/en/docs?ref=d1-seo-sec-0102) tarafından sürdürülmektedir. Bir görev canlı veri gerektirdiğinde EveryInfra isteğe bağlı olarak bir [web arama API'si](https://everyinfra.com/en/market/search-seo?ref=d1-seo-sec-0102) (`17` yapay zekâ arama aracı), [`184` platform için `1.914` veri API'si](https://everyinfra.com/en/market?ref=d1-seo-sec-0102) ve [kurulumsuz uzak HTTPS MCP sunucusu](https://everyinfra.com/en/mcp-server?ref=d1-seo-sec-0102) sunar (yalnızca USD, `1.000` çağrı başına `$0.56` başlangıç fiyatı; başarısız eşzamanlı çağrılar ücretlendirilmez). Bu Beceri bunlara bağımlı değildir.
 
 EveryInfra SEO Skills sürüm `0.48.5`, Apache-2.0 lisansı altındadır. Tek bir SEO / GEO çalışma tezgâhı Becerisi: `seo-suite` — talimatlar, referans notları ve çıktı şablonları. Model çağrısı yok, dahili sağlayıcı yok, API anahtarı yok, çalışma zamanı bağımlılığı yok. Model ve kotası halihazırda kullandığınız yapay zekâ aracına aittir.
 
@@ -129,6 +129,10 @@ claude plugin install seo-suite@everyinfra-seo-skills
 
 **Herhangi bir Agent Skills ana bilgisayarı (<img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/gemini.svg" width="16" height="16" alt=""> Gemini CLI, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> Copilot, Windsurf, Goose, Amp, …):** yukarıdaki tek satırlık `install.sh` kurulu araçları otomatik algılar ve her birine uyarlar; veya `skills/seo-suite` klasörünü aracın beceri dizinine (ör. `~/.agents/skills/`) kopyalayın. Ana bilgisayar bazlı dizinler ve çağrı kopya kâğıdı: [HOSTS.md](HOSTS.md). Paketleme analizi: [PACKAGING.md](PACKAGING.md).
 
+## İsteğe bağlı: Salt okunur uzak HTTPS MCP ve bütçe korumaları
+
+`seo-suite` tamamen ücretsizdir ve hiçbir API anahtarı veya harici bağımlılık gerektirmez. Canlı arama veya platform verisi bağlamak istediğinizde [EveryInfra MCP](https://everyinfra.com/en/mcp-server?ref=d1-seo-sec-0102) (`POST https://api.everyinfra.com/mcp`, `10` sabit meta-araç: `9/10` `readOnlyHint: true`, `10/10` `destructiveHint: false`) veya [REST API](https://everyinfra.com/en/docs?ref=d1-seo-sec-0102) (`184` platform / `1.914` veri yeteneği + `17` yapay zekâ arama aracı, [USD fiyatlandırma](https://everyinfra.com/en/pricing?ref=d1-seo-sec-0102), başarısız eşzamanlı çağrılar ücretlendirilmez) yerleşik koruma sınırlarıyla gelir: istek başına `max_cost_usd` (`HTTP 422 max_cost_exceeded`, `$0.00`), `POST /api/v1/customer-keys` üzerinden anahtar başına `spend_limit_usd` (`HTTP 403` limit aşımında) ve 24 saatlik `Idempotency-Key` tekrar koruması (`HTTP 409 idempotency_conflict`). Çalıştırılabilir örnekler için [README.md](README.md#optional-live-data-read-only-remote-mcp--budget-guardrails) dosyasına bakın.
+
 ## Geliştirme etkinliği
 
 <!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
@@ -166,6 +170,12 @@ seo-skills/
 ## Bizimle birlikte geliştirin
 
 Hiçbir tek ekip 18 pazarın tamamını içeriden bilemez. Kendi pazarınızda aramanın nasıl işlediğini biliyorsanız veya güncelliğini yitirmiş bir tavsiye fark ederseniz ekleyin: bir pazar portalı, düzeltilmiş bir kural, bir betik veya bir şablon. Bkz. [CONTRIBUTING.md](CONTRIBUTING.md). Bakımcılar her katkıyı elle inceler ve katkıda bulunanlar [CONTRIBUTORS.md](CONTRIBUTORS.md) dosyasında anılır. Fikirler ve sorular için [Discussions](https://github.com/everyinfra/seo-skills/discussions) alanını kullanabilirsiniz.
+
+<!-- company-info -->
+## Şirket
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [EveryInfra Docs](https://everyinfra.com/en/docs?ref=d1-seo-sec-0102) · [MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-seo-sec-0102) · [Fiyatlandırma (USD)](https://everyinfra.com/en/pricing?ref=d1-seo-sec-0102)
+<!-- /company-info -->
 
 ## Lisans ve atıf
 
