@@ -11,11 +11,11 @@
 | 站型 | 八卡"识别信号"(site_crawl URL 型谱+schema 分布+页面构成) | 主卡+副卡(混合站) | 模糊→**列前二站型让用户确认**,不静默选一 |
 | 资源字段 | intake 通用节"资源与约束四问" | 内容产能/开发资源/工具层级/外包预算;风险容忍三类;时间窗;量化目标 | 未答→资源可行性按 0.5 下限计,报告注明"资源未知按保守计" |
 
-## 一点五、按产品阶段过滤(SPEC 第 2 批)
+## 一点五、按产品阶段过滤
 
 本文的九条策略是给**已上线、有数据**的站用的(阶段 2–4)。开局第 6 环先按产品阶段过滤:`plan.py build` 只从 `data/playbooks.json` 里 `stages` 含当前阶段的打法里选,打法的 `theme` 对应策略(技术修复 → tech,内容刷新 → refresh,pSEO → content 下的 pseo-gated,多语言 → expand,GEO → entity,外链 → links,内链 → content 下的 internal-links)。阶段 0、1 没有本文的候选池,用 [stage-0-idea](../lifecycle/stage-0-idea.md)、[stage-1-prelaunch](../lifecycle/stage-1-prelaunch.md) 的打法;阶段 5 用改版保护的打法。
 
-用户自己的打法(SPEC 第 4 批):站点仓 `seo-ops/playbook/plays.json` 里的打法(格式同 `data/playbooks.json`,必须带 `stages`)和内置打法进同一个候选池、按同一套分数排,同样过阶段、`only_if`、`veto`;用户禁用清单(`seo-ops/playbook/deny.json` 和档案的 `deny`)整条命中的打法不进候选、只沾边的注明「不含 X」,方案书里列出「你说过不做:……」。格式见 [playbook](playbook.md) 第四、二节。
+用户自己的打法:站点仓 `seo-ops/playbook/plays.json` 里的打法(格式同 `data/playbooks.json`,必须带 `stages`)和内置打法进同一个候选池、按同一套分数排,同样过阶段、`only_if`、`veto`;用户禁用清单(`seo-ops/playbook/deny.json` 和档案的 `deny`)整条命中的打法不进候选、只沾边的注明「不含 X」,方案书里列出「你说过不做:……」。格式见 [playbook](playbook.md) 第四、二节。
 
 - 本文的反指标在打法库里写成 `veto` 条件(比如页面不到 100 不做内链、不到 200 不做退役和实验),命中的写进战略书「不做什么」。
 - 「先基座」写成 `force_first_if`:体检查到 CRITICAL 时技术修复排第一;没跑过体检时不强制。

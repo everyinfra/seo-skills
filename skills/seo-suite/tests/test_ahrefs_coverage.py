@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SPEC 例 3:Ahrefs Site Audit 121 项「脚本实跑能报出来」补项的夹具测试(stdlib unittest,零网络)。
+"""Ahrefs Site Audit 121 项「脚本实跑能报出来」补项的夹具测试(stdlib unittest,零网络)。
 
 每一项都有两半:命中夹具必须报出来;对照夹具(按 Ahrefs 定义不该报)必须不报。
 期望值来自 Ahrefs 官方帮助文(help.ahrefs.com/en/articles/<编号>)和 Ahrefs 博客原文,编号写在各用例里;
@@ -499,7 +499,7 @@ class SiteAuditTests(unittest.TestCase):
         self.assertNotIn("compression-none", audit_page(TW))     # 没真的发过 Accept-Encoding(桩、离线)不判
 
     def test_soft_404(self):
-        """SPEC 例 7 规模场景复现:200 + title「Page not found | 品牌」,site_crawl 报了、site_audit 没报,
+        """规模场景复现:200 + title「Page not found | 品牌」,site_crawl 报了、site_audit 没报,
         走 site_audit → health_score 汇总时这一类整个丢掉。判法照 Screaming Frog Soft 404 Pages
         (找「Page Not Found」这类报错语)和 Google soft 404 定义(200 却告诉用户页面不存在)。"""
         gone = audit_page(TW, title="Page not found | Ridgeway Outfitters", h1="Page not found",

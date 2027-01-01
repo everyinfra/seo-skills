@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SPEC 例 4:URL → 源码映射,20 条人工标注(labels_example4.json)。
+"""URL → 源码映射,20 条人工标注(labels_example4.json)。
 
 判据写在 labels_example4.json 的 criterion(开工前写定):best 恰好等于标注才算对;另数「指错还敢动手」
 (actionable 但 best 不对),目标 0。通过线 ≥90%。

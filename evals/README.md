@@ -4,7 +4,7 @@
 `prompt.md`(frontmatter 是运行参数,正文是用户的话)+ `graders/*.md`(一个文件一个判分器),要预置工作区的另带
 `case.yaml` 和 `scaffold.sh`。
 
-| 用例 | 入口 | 判什么(期望值来自规格说明 SPEC) |
+| 用例 | 入口 | 判什么(期望值来自) |
 |---|---|---|
 | start-first-screen | start | 例 1:先跑 onboard.py start、用提问工具停下来问,第一屏之前不出方案(不跑 plan.py) |
 | start-small-task | start | 例 7:小任务直接做,不弹 6 环(不跑 onboard.py) |

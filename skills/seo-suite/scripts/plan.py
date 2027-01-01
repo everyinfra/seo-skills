@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""plan.py — 按产品阶段出方案、90 天路线和中英战略书(SPEC 第 2 批;stdlib only)。
+"""plan.py — 按产品阶段出方案、90 天路线和中英战略书。
 
 开局第 6 环用:先读开局档案(seo-ops/context/profile.json)和两条轴诊断,再从 data/playbooks.json 里
 **只取本阶段的打法**(不跨阶段),按成熟度最弱的一格加权排序,每条建议都把档案里的产品事实(产品线、

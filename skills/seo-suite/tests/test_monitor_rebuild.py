@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""SPEC 第 1 批:monitor.db 降为缓存,可从进 git 的 runs/*.json 重建。
+"""monitor.db 降为缓存,可从进 git 的 runs/*.json 重建。
 
-判据(规格说明 SPEC 第 3 节「状态统一」,11-05 红队意见):SQLite 二进制不进 git;
+判据:SQLite 二进制不进 git;
 新克隆没有 monitor.db 时,从 runs/run-*.json、diff-*.json、status-*.json 重放出的
 runs / snapshots / alerts 三表,要和原库逐行一致(告警的已解决状态、隔离状态也一致)。
 """

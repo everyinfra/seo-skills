@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""loops.py — 开局做完以后跟着产品走:统一格式的长期循环(SPEC 第 3 批;stdlib only)。
+"""loops.py — 开局做完以后跟着产品走:统一格式的长期循环。
 
 循环定义在 data/loops.json(触发、动手条件、自检、停止条件、去重、产出、回哪一环),用户在
 seo-ops/playbook/loops.json 可以加或覆盖。大多数轮次的结论是「查了,没事」:只记账(ledger/loops.jsonl),

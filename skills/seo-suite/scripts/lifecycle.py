@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""lifecycle.py — 两条轴诊断:产品在哪个阶段 × 每个方面成熟到几级(SPEC;stdlib only)。
+"""lifecycle.py — 两条轴诊断:产品在哪个阶段 × 每个方面成熟到几级。
 
 规则全在 data/lifecycle.json(阶段阈值、6 个阶段、5 维 × 5 级成熟度条件、按阶段的补短顺序);
 用户在 seo-ops/playbook/lifecycle.json 里写同名键可以覆盖(顶层键整体替换)。本脚本只做

@@ -1,5 +1,5 @@
 {
- "about": "SPEC 开局 6 环的问题库(onboard.py 读)。每环先由 agent 自己做 agent_steps 里的事,再把 questions 带着猜测发给用户,用户回了话才能确认这一环。每环最多 4 个问题(第 1 环最多 3 个:merge_into 的问题并进同一行问);covered_by 写的草稿事实已经由 .agents/product-marketing.md 给出时,这一问不再问、确认时取那份文件的值;required_if_missing 写的事实缺了才必答;required=true 的问题不答不能确认;sensitive=true 的答案存进 seo-ops/context/private/(不进 git);when 写了条件的只在条件成立时问。",
+ "about": "开局 6 环的问题库(onboard.py 读)。每环先由 agent 自己做 agent_steps 里的事,再把 questions 带着猜测发给用户,用户回了话才能确认这一环。每环最多 4 个问题(第 1 环最多 3 个:merge_into 的问题并进同一行问);covered_by 写的草稿事实已经由 .agents/product-marketing.md 给出时,这一问不再问、确认时取那份文件的值;required_if_missing 写的事实缺了才必答;required=true 的问题不答不能确认;sensitive=true 的答案存进 seo-ops/context/private/(不进 git);when 写了条件的只在条件成立时问。",
  "rings": [
   {
    "ring": 1,

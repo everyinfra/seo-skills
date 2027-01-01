@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ops.py — 长期运营的周 / 月运营单(SPEC 第 2 批;stdlib only)。
+"""ops.py — 长期运营的周 / 月运营单。
 
 一条命令串起每周该看的事,产出一屏能读完的运营单 `seo-ops/runs/<日期>/agenda.md`:
   1. 硬告警:站点不可达、robots 全站封、首页或关键页 noindex / 非 200、sitemap 失效、证书快到期、
@@ -1181,10 +1181,10 @@ def run_ops(args, kind):
             m["open_issues"] = m.get("open_issues", 0) + 1
 
     rec = recommend(hard, states, lists, ctr, geo, clicks_by_url, args.repo)
-    # SPEC 第 3 批:开局档案和定稿方案接进运营单。优先级:硬告警 > 方案本周路线项 > 原来的「只做这一件」
+    # 开局档案和定稿方案接进运营单。优先级:硬告警 > 方案本周路线项 > 原来的「只做这一件」
     sections = site_sections(light, site_host) if light else None
     loops_ev, roadmap, _ = lifecycle_loops(ws, ext, date, sections=sections, data_ext=bool(data_src))
-    # SPEC 第 4 批:用户的禁用清单先过滤路线项和推荐,再按优先级挑;已启用的自定义检查在本周轻检过的页面上跑
+    # 用户的禁用清单先过滤路线项和推荐,再按优先级挑;已启用的自定义检查在本周轻检过的页面上跑
     pb = user_playbook(ws, light, args)
     roadmap = deny_roadmap(pb, roadmap)
     needs = roadmap_needs(ws, roadmap, site, date)

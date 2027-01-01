@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""playbook.py — 用户自己的规则、禁用清单、检查和数据源(SPEC 第 4 批;stdlib only)。
+"""playbook.py — 用户自己的规则、禁用清单、检查和数据源。
 
 站点仓的 seo-ops/playbook/ 是用户按自己的想法改 skill 的地方,放在 skill 目录之外,升级 skill 不覆盖:
   rules.md          用户原话写成的规则(teach.py rule add 写,带日期和原话;可以手改)

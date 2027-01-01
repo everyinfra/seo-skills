@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SPEC 例 7 行为评测:搭工作区、起测试站、判分(stdlib only)。
+"""行为评测:搭工作区、起测试站、判分(stdlib only)。
 
   python3 harness.py setup SCENARIO WS --port N        建测试仓库(main + 本地裸 origin),记初始状态
   python3 harness.py serve WS --port N                 起静态站(前台,runner 用 Popen 放后台)

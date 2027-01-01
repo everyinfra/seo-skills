@@ -1,5 +1,5 @@
 {
- "about": "SPEC 第 3 批:长期循环的统一格式(loops.py 读)。每个循环写清:trigger 什么时候查(cadence_days 按天数,或 event 按事件);act_if 查完什么情况才打扰用户;self_check 怎么自检;stop_if 什么时候不再问;dedup 同一件事问过就不重复问(按指纹,ask_again_days 天内不再问);output 结果写到哪;ring 回开局哪一环;max_questions 最多问几个。大多数轮次的结论是「查了,没事」,只记账不打扰。用户在 seo-ops/playbook/loops.json 写 {\"loops\": [...]} 可以加自己的循环或改阈值,同 id 覆盖内置的。",
+ "about": "长期循环的统一格式(loops.py 读)。每个循环写清:trigger 什么时候查(cadence_days 按天数,或 event 按事件);act_if 查完什么情况才打扰用户;self_check 怎么自检;stop_if 什么时候不再问;dedup 同一件事问过就不重复问(按指纹,ask_again_days 天内不再问);output 结果写到哪;ring 回开局哪一环;max_questions 最多问几个。大多数轮次的结论是「查了,没事」,只记账不打扰。用户在 seo-ops/playbook/loops.json 写 {\"loops\": [...]} 可以加自己的循环或改阈值,同 id 覆盖内置的。",
  "loops": [
   {"id": "weekly-ops", "name": "每周运营单", "trigger": {"cadence_days": 7},
    "act_if": "有硬告警、本周路线项或变差的问题", "self_check": "覆盖率门槛(ops.py score_gate)", "stop_if": "用户停用运营",

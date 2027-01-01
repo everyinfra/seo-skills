@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pm_context.py — 和 marketingskills 的 product-marketing 共用产品上下文(SPEC 例 11;stdlib only)。
+"""pm_context.py — 和 marketingskills 的 product-marketing 共用产品上下文。
 
 文件:站点仓的 .agents/product-marketing.md(coreyhaines31/marketingskills 的 product-marketing skill 写的,
 格式照它 SKILL.md 第 3、4 步:`# Product Marketing Context`、`**Document version:** vN`、`**Last updated:** 日期`、

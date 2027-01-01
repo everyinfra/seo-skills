@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""guard_hook.py — 编码 agent 的改动前钩子:主干上不许直接改搜索引擎可见的索引控制(SPEC;stdlib only)。
+"""guard_hook.py — 编码 agent 的改动前钩子:主干上不许直接改搜索引擎可见的索引控制。
 
 规则(SKILL.md 使用原则 3):在站点仓库里改 robots.txt、noindex、canonical、重定向,一律在分支上改、开草稿 PR,
 不推主干、不合并。本钩子把这条从「写在文档里」变成「会拦」:当前分支是 main / master(或 --protect 指定的)时,

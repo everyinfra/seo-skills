@@ -58,7 +58,7 @@ SOURCES = {
         "modules": ["technical/ai-crawler-policy.md"]},
     "seroundtable": {"url": "https://www.seroundtable.com/index.xml", "type": "rss",
         "modules": ["monitoring/penalty-recovery.md", "technical/rendering-seo.md"]},
-    # 2026-11-05 扩源(SPEC):12 条漏报知识的回放,见 intel-sources.md 第五节
+    # 2026-11-05 扩源:12 条漏报知识的回放,见 intel-sources.md 第五节
     "chrome-blog": {"url": "https://developer.chrome.com/static/blog/feed.xml", "type": "rss",
         "modules": ["technical/cwv-playbook.md", "technical/agent-readiness.md",
                     "technical/agent-protocols.md", "monitoring/agent-growth-loop.md"]},

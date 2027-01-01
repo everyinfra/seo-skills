@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""launch_check.py — 上线清单:能自动查的查掉,查不了的列出来写负责人(SPEC 第 2 批;stdlib only)。
+"""launch_check.py — 上线清单:能自动查的查掉,查不了的列出来写负责人。
 
 清单在 data/launch-checklist.json(auto 项脚本查,manual 项列负责人和截止日)。在本地预览、预发环境或
 刚上线的正式站上都能跑;本地预览加 --allow-local(只放行本机回环,和 site_crawl 同一套 SSRF 守卫)。

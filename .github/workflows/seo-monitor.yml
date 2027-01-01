@@ -18,7 +18,7 @@
 #   5. GSC 流量问(可选):在 run 前把 GSC 导出放到 .seo-monitor-<host>/gsc.csv
 #      (没有该文件则该问自动跳过,不猜数)
 #
-# 状态持久化(audit 02 决策;审计③统一;SPEC 改):基线一律 commit-back——monitor job 只提交
+# 状态持久化(audit 02 决策;审计③统一):基线一律 commit-back——monitor job 只提交
 # runs/*.json(monitor.db 是缓存,不进 git:二进制没法合并、库里有 GSC 查询词;没有库时
 # monitor.py 自动从 runs/ 重建),envelope job 提交 artifacts/baseline/*.json 按日快照(永不过期、
 # 可 diff、可回滚);actions/cache 仅作加速/迁移期兜底,权威=git。config.json/
@@ -124,7 +124,7 @@ jobs:
         run: |
           if git fetch -q --depth=1 origin seo-monitor-state 2>/dev/null; then
             git archive FETCH_HEAD "$MDIR" 2>/dev/null | tar -x || echo "状态分支里还没有 $MDIR"
-            # SPEC:monitor.db 只当缓存。状态分支里旧版留下的库可能比 runs/ 旧,删掉让它从 runs/ 重建
+            # monitor.db 只当缓存。状态分支里旧版留下的库可能比 runs/ 旧,删掉让它从 runs/ 重建
             rm -f "$MDIR/monitor.db" "$MDIR/monitor.db-wal" "$MDIR/monitor.db-shm"
           else
             echo "还没有 seo-monitor-state 分支,沿用 cache"

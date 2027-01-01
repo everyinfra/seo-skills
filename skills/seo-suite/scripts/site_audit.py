@@ -198,7 +198,7 @@ def robots_directive_findings(meta_robots, meta_agents, xrobots):
         break
     return F
 
-# ---- Ahrefs Site Audit 补项(2026-11-06,SPEC 例 11 脚本实跑覆盖)。每条判据写 Ahrefs 官方原文出处。
+# ---- Ahrefs Site Audit 补项(2026-11-06,脚本实跑覆盖)。每条判据写 Ahrefs 官方原文出处。
 HTML_MAX_BYTES = 2 * 1024 * 1024   # Ahrefs「Oversized HTML (>2MB)」;Google:Googlebot「crawls the first 2MB of a
                                    # supported file type」(developers.google.com/search/docs/crawling-indexing/googlebot)
 ASKED_ENCODING_HDR = "x-seo-suite-accept-encoding"   # fetch 写进响应头 dict 的标记:这次请求声明过 gzip/deflate
@@ -1045,11 +1045,11 @@ def audit(url, market="en", serp_titles=None):
         if urlparse(c).netloc and norm_host(c) != norm_host(url):   # S5 修复⑥:小写+去默认端口后再比
             F.append(("INFO", "canonical", "指向外域(联合发布?让渡权重)"))
     else: F.append(("WARN", "canonical", "缺失"))
-    # S5 修复②:大小写无关取头;SPEC:按爬虫名分路(bingbot 专属 noindex 不当成 Google noindex)
+    # S5 修复②:大小写无关取头oindex 不当成 Google noindex)
     F.extend(robots_directive_findings(p.meta_robots, p.meta_agents, get_header(hdrs, "x-robots-tag") or ""))
     # 软 404:2xx、非 noindex 的页面是「找不到页面」。判法与 site_crawl 的 site_issues.soft_404 同一个函数(出处见
     # site_crawl.soft404_evidence:Google soft 404 文档、Screaming Frog Soft 404 Pages);多页审计没有它,
-    # 走 site_audit → health_score 汇总时这一类会整个丢掉(SPEC 例 7 规模场景)
+    # 走 site_audit → health_score 汇总时这一类会整个丢掉
     if 200 <= (st or 200) < 300 and not any(a == "robots" and m == "noindex" for _, a, m in F):
         h1s = [visible_text(h) for h in re.findall(r"<h1\b[^>]*>(.*?)</h1>", html, re.S | re.I)]
         ev = soft404_evidence(t, h1s, visible_text(html))

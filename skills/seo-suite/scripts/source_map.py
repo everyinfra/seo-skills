@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""source_map.py — 线上 URL → 站点仓库里生成它的源文件(SPEC;stdlib only,只读仓库)。
+"""source_map.py — 线上 URL → 站点仓库里生成它的源文件。
 
 支持两类站(其他框架给「不支持」,不猜):
   - Next.js App Router:`app/`(或 src/app、web/app 等)下的 page.{tsx,ts,jsx,js,mdx};认路由组 (group)、

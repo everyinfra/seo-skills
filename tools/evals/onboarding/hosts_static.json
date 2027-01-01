@@ -1,5 +1,5 @@
 {
- "about": "SPEC 第 5 批:Claude Code 以外 4 个宿主的静态检查清单(规格说明第 7 节红队致命 4:「5 个宿主」降为 Claude Code 实测,其余宿主只做静态检查——安装、触发描述、命令文件格式)。每条写判据和官方出处;出处都在 2026-11-21 读过原文。检查对象是被测版本的 skill 目录、README 的安装段和随包的命令 / 插件文件。不调模型。",
+ "about": "Claude Code 以外 4 个宿主的静态检查清单(规格说明第 7 节红队致命 4:「5 个宿主」降为 Claude Code 实测,其余宿主只做静态检查——安装、触发描述、命令文件格式)。每条写判据和官方出处;出处都在 2026-11-21 读过原文。检查对象是被测版本的 skill 目录、README 的安装段和随包的命令 / 插件文件。不调模型。",
  "how_to_run": "每个宿主先跑 common 的 8 条,再跑该宿主自己的条目。level=must 不过判该宿主不通过;level=should 只记 warn。结果写成 {宿主: {条目 id: pass / fail / warn / n/a, 证据: 文件路径和行号}}。",
  "common": [
   {
@@ -64,7 +64,7 @@
    "how": "在 skill 目录的全部脚本里搜 ~/.claude、$HOME/.claude、os.path.expanduser(\"~/.claude、Path.home() / \".claude。",
    "pass": "0 处命中;脚本按自身文件位置(__file__ / import.meta.url / $0)找 skill 根目录。其余四家的安装位置都不在 ~/.claude 下(见各家 install_locations),写死就会失效(规格说明第 7 节红队 13 已点名 ops.py:1352)。",
    "source": [
-    "规格说明 SPEC 第 7 节红队 13",
+    "第 7 节红队 13",
     "各家 install_locations 的出处"
    ]
   },
@@ -76,7 +76,7 @@
    "pass": "写入目标都在工作区 seo-ops/ 或用户给的目录下,没有任何一处写进 skill 自己的目录。Gemini CLI 只把 skill 目录加进「允许读」,升级重装会覆盖 skill 目录(规格说明第 1.5 节第 9 层:状态放插件目录外)。",
    "source": [
     "https://geminicli.com/docs/cli/skills/(「The skill's directory is added to the agent's allowed file paths, granting it permission to read any bundled assets」)",
-    "规格说明 SPEC 第 1.5 节第 9 层"
+    "第 1.5 节第 9 层"
    ]
   },
   {
@@ -86,7 +86,7 @@
    "how": "在 SKILL.md 和开局说明里找写给「没有提问工具的宿主」的停法。",
    "pass": "有明确一段:列编号问题(每个带选项或猜测)后结束回合、等用户回话;并写明 Claude Code 才用提问工具。Codex、Cursor、Gemini CLI、VS Code 都没有 AskUserQuestion,缺这段就走不了「每环都停」。",
    "source": [
-    "规格说明 SPEC 第 3 节「宿主适配」"
+    "第 3 节「宿主适配」"
    ]
   },
   {
@@ -96,7 +96,7 @@
    "how": "对 start、lifecycle、weekly、launch、site-move、teach、report 七个入口,逐个找本宿主的进法:单独的 skill、命令文件,或 SKILL.md 里写明的「说 X 就进 Y」。",
    "pass": "7 个都有进法,写在 README 的本宿主安装段或 SKILL.md 里;进法符合本宿主 commands 一节的格式要求。",
    "source": [
-    "规格说明 SPEC 第 1.5 节第 10 层"
+    "第 1.5 节第 10 层"
    ]
   }
  ],

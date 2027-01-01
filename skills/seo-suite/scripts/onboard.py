@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""onboard.py — 开局 6 环:先吃透产品,再一环一环问用户(SPEC;stdlib only)。
+"""onboard.py — 开局 6 环:先吃透产品,再一环一环问用户。
 
 流程:
   start    建工作区(没有就调 project.py init)→ product_scan.py 读站点和仓库 → lifecycle.py 判阶段和成熟度

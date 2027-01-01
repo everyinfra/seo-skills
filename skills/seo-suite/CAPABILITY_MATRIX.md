@@ -1,6 +1,6 @@
 # Capability Matrix(能力矩阵)
 
-机器可读版:[data/capability-matrix.json](data/capability-matrix.json)(**141 条 = 103 脚本 + 25 模板 + 13 references 主干**;schema_version 1.0)。本文件是人读版,2026-10-12 从 JSON 全量重刷,2026-11-05 补 ga4_api.py、guard_hook.py、ops.py、source_map.py,2026-11-06 补 link_intel.py,2026-11-08 补 product_scan.py、lifecycle.py、onboard.py(SPEC 开局)和 plan.py、launch_check.py、demand_check.py(SPEC 第 2 批)、loops.py、site_move.py(SPEC 第 3 批),2026-11-21 补 playbook.py、teach.py、pm_context.py(SPEC 第 4 批),2026-10-18 增补 question_align.py、ste_lint.py,两者由 [tests/test_capability_matrix.py](tests/test_capability_matrix.py) 守护一致性(改条目先改 JSON,再同步本文件)。
+机器可读版:[data/capability-matrix.json](data/capability-matrix.json)(**141 条 = 103 脚本 + 25 模板 + 13 references 主干**;schema_version 1.0)。本文件是人读版,2026-10-12 从 JSON 全量重刷,2026-11-05 补 ga4_api.py、guard_hook.py、ops.py、source_map.py,2026-11-06 补 link_intel.py,2026-11-08 补 product_scan.py、lifecycle.py、onboard.py和 plan.py、launch_check.py、demand_check.py、loops.py、site_move.py,2026-11-21 补 playbook.py、teach.py、pm_context.py,2026-10-18 增补 question_align.py、ste_lint.py,两者由 [tests/test_capability_matrix.py](tests/test_capability_matrix.py) 守护一致性(改条目先改 JSON,再同步本文件)。
 
 治理出处:[references/research/niubigeo-deep-read.md](references/research/niubigeo-deep-read.md) N10(CAPABILITY_MATRIX 治理格式)。借用其核心思想「**能力=完成**三条件」并按本套件改写:
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pm_context.py:开局确认后写回 .agents/product-marketing.md(SPEC 例 11;stdlib unittest,零网络)。
+"""pm_context.py:开局确认后写回 .agents/product-marketing.md。
 
 期望值来源:
 - 规格说明例 11 原文:「仓库里已经有 marketingskills 写的 .agents/product-marketing.md……开局第 1 环直接读它当草稿……

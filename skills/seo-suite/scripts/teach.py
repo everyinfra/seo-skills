@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""teach.py — 用户按自己的想法教 seo-suite:规则、禁用清单、自己的检查、提回开源仓(SPEC 第 4 批;stdlib only)。
+"""teach.py — 用户按自己的想法教 seo-suite:规则、禁用清单、自己的检查、提回开源仓。
 
 全部写在站点仓的 seo-ops/playbook/(skill 目录之外,升级不覆盖)。格式和流程见 references/overview/playbook.md。
 

@@ -1,5 +1,5 @@
 {
- "about": "SPEC 两条轴诊断的规则表(lifecycle.py 读;用户可在 seo-ops/playbook/lifecycle.json 覆盖同名条目)。阶段按产品生命周期分 6 档,成熟度按 5 个方面各 5 级(级别名借 Moz SEO client maturity 与 Conductor AEO maturity 的 5 级划分)。所有判定都是可检查的条件,不靠模型感觉;证据缺失时判为「未知」并列出要补什么,不猜。 级别 = 从 1 级往上、条件全部满足的最高一级;1 级都不满足记 0;某一级的条件缺证据就停在下面一级并列出缺什么,一级都没证实且缺证据记「未知」。",
+ "about": "两条轴诊断的规则表(lifecycle.py 读;用户可在 seo-ops/playbook/lifecycle.json 覆盖同名条目)。阶段按产品生命周期分 6 档,成熟度按 5 个方面各 5 级(级别名借 Moz SEO client maturity 与 Conductor AEO maturity 的 5 级划分)。所有判定都是可检查的条件,不靠模型感觉;证据缺失时判为「未知」并列出要补什么,不猜。 级别 = 从 1 级往上、条件全部满足的最高一级;1 级都不满足记 0;某一级的条件缺证据就停在下面一级并列出缺什么,一级都没证实且缺证据记「未知」。",
  "stage_thresholds": {
   "new_site_age_days": 90,
   "low_impressions_28d": 1000,

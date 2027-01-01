@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""留出站(SPEC 例 6,2026-11-05:ruanyifeng.com、buttondown.com、zenn.dev)测出的误报,逐条修前红、修后绿。
+"""留出站(2026-11-05:ruanyifeng.com、buttondown.com、zenn.dev)测出的误报,逐条修前红、修后绿。
 
 期望值来自独立核验子代理对照站点原始响应的判定(curl 原始 HTML、响应头、robots.txt、sitemap),
 夹具按原始响应的结构缩写,不是读实现推的:

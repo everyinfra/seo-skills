@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """guard_hook:主干上改索引控制要拦,分支上放行。
 
-期望值来自 SKILL.md 使用原则 3(SPEC 安全边界,Echo 11-05 批的规格说明第 3 节「安全边界统一」):
+期望值来自 SKILL.md 使用原则 3（安全边界规范）：
 「在站点仓库里改 robots.txt、noindex、canonical、重定向,一律开草稿 PR,不推主干、不合并。」
 """
 import os

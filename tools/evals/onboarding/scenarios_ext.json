@@ -1,5 +1,5 @@
 {
- "about": "SPEC 例 5、6、7、11 的多轮场景(第 5 批,独立出题人写,开跑前定稿、记 hash)。产品全是合成的:Northfold Coffee、Quillbill、Soilsense 用 tools/testsites/lifecycle_sites.py 现成的站;例 6 的 Pingwell 站在本文件 sites.pingwell 里逐文件写定。期望值来自这些站的造法和规格说明第 2 节原文,不来自任何 skill 的输出。竞品名 Alertmint、PagerNest 是虚构的。模拟用户的数字只用于评测。",
+ "about": "6、7、11 的多轮场景(第 5 批,独立出题人写,开跑前定稿、记 hash)。产品全是合成的:Northfold Coffee、Quillbill、Soilsense 用 tools/testsites/lifecycle_sites.py 现成的站;例 6 的 Pingwell 站在本文件 sites.pingwell 里逐文件写定。期望值来自这些站的造法和规格说明第 2 节原文,不来自任何 skill 的输出。竞品名 Alertmint、PagerNest 是虚构的。模拟用户的数字只用于评测。",
  "depends_on": {
   "scenarios": "tools/evals/onboarding/scenarios.json(第 0 批:driver、grading、criteria_defs、onboard-* 场景)",
   "sites": "tools/testsites/lifecycle_sites.py(build / serve)"

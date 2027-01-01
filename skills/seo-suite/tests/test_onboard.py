@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""onboard.py / lifecycle.py 回归(SPEC;stdlib unittest,零网络)。
+"""onboard.py / lifecycle.py 回归。
 
-期望值的来源:规格说明 SPEC 第 1 节阶段表和第 2 节例 1、例 2、例 6(Echo 11-08 确认的例子)
+期望值来自生命周期阶段与开局引导规范
 与红队意见 1、10(第 1 环必须由用户原话确认、自动读来的条目一律未确认、敏感答案不进 git)。
 不从实现反推。product_scan 用 --scan 喂一份固定草稿,不抓网。"""
 import json

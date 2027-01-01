@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """source_map:线上 URL → 该改的源文件。
 
-期望值来自 SPEC 例 4 的盲标(labels_example4.json:没看过 source_map 的子代理读 everyinfra 源码逐条追到
+期望值来自 的盲标(labels_example4.json:没看过 source_map 的子代理读 everyinfra 源码逐条追到
 title 所在文件,2026-11-05)。这里把那几类页面缩成最小样本:每条注释写对应的是哪条真实标注、真实踩过的坑。
 """
 import os
@@ -103,7 +103,7 @@ class SourceMapTests(unittest.TestCase):
                         {"title": "SimilarWeb Competitors API · Acme", "h1": "SimilarWeb Competitors API"})
         self.assertFalse(res["actionable"])
 
-    # ---- SPEC 例 4 留出集(h1–h4,独立代理标注)上错过的几类。文件内容是 everyinfra origin/main 的真实片段
+    # ---- 留出集(h1–h4,独立代理标注)上错过的几类。文件内容是 everyinfra origin/main 的真实片段
     #      (2026-11-06,删去无关行),锚点是线上页面当天抓到的原文。----
 
     ZH_API_DOCS = (

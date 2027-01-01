@@ -88,7 +88,7 @@ SUB_PROBE_BUDGET_S = 30           # 常见子域探测总预算(秒);超时剩�
 EXTERNAL_SAMPLE = 10             # --check-external 抽样域数
 EXTERNAL_TOP = 50                # external_domains 聚合表保留 Top N
 EXTERNAL_URL_SAMPLE = 50         # --check-external 外链 URL 3xx 抽检个数(按引用页数取前 N)
-# ---- Ahrefs Site Audit 补项(2026-11-06,SPEC 例 11):阈值出处见各行 ----
+# ---- Ahrefs Site Audit 补项(2026-11-06,):阈值出处见各行 ----
 HTML_LIMIT = 2 * 1024 * 1024     # Oversized HTML (>2MB);Googlebot「crawls the first 2MB of a supported file type」
 PAGE_READ_CAP = HTML_LIMIT + 1   # 页面最多读 2MB+1 字节:读满即判超限
 SLOW_MS_DEFAULT = 3000           # Slow page:Ahrefs 未公布阈值(帮助文 2570529 只说看 Loading time);本套件口径 3 秒,--slow-ms 可改
@@ -1304,7 +1304,7 @@ class Crawler:
         crawl_fallback 时沿内链续队(链④)。--max 截断记 truncated。
         sitemap ≥50 条(爬虫兜底关闭)时,站内链接指向、sitemap 没列的 URL 仍要请求:排在 sitemap 后面
         (source=link),同受 --max 预算,记状态码和重定向跳数,它们的出链也照样续队。没有这一步,
-        链到 404 的站内链接、被链接引用的重定向链、只从分页页链出去的页面都查不到(SPEC 例 7)。
+        链到 404 的站内链接、被链接引用的重定向链、只从分页页链出去的页面都查不到。
         --sitemap-only 恢复旧口径(链接只进图,不请求)。"""
         link_q = deque()
         follow_links = self.links_followed
@@ -1352,7 +1352,7 @@ class Crawler:
                 out.append({"domain": domain, "status": None, "error": str(e)})
         return out
 
-    # ---- Ahrefs 站点审计补项(2026-11-05 SPEC 第 3 批;判据原文与 URL 见各段注释) ----
+    # ---- Ahrefs 站点审计补项(2026-11-05 判据原文与 URL 见各段注释) ----
 
     def link_issues(self, inlinks_direct):
         """跨页链接/重定向问题。inlinks_direct: 页面 → 直接指向它的内链数(不经重定向)。
@@ -1439,7 +1439,7 @@ class Crawler:
                 "broken": [x for x in rows if x.get("broken")],
                 "errors": [x for x in rows if x.get("status") is None]}
 
-    # ---- Ahrefs 站点审计补项(2026-11-06,SPEC 例 11:脚本实跑覆盖 ≥90%)。判据原文见各段注释 ----
+    # ---- Ahrefs 站点审计补项(2026-11-06,脚本实跑覆盖 ≥90%)。判据原文见各段注释 ----
 
     def probe_extra(self):
         """canonical / hreflang 指向、但不在抓取集里的站内 URL:补抓一次(≤EXTRA_PROBE_CAP),拿状态码、

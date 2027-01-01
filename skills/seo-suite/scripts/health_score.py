@@ -100,7 +100,7 @@ MAPPING = {
     "duplicate_title": ("uniqueness", "duplicate_title", "WARN", "批内 title 重复(≥2 URL 同 title)"),
 }
 
-HIT_ONLY = ("injection", "viewport", "twitter", "lang", "hreflang", "redirect", "url", "size", "compression", "soft404")   # injection 0.40.0、viewport 0.40.1、其余 Ahrefs 补项 2026-11-06 新增;soft404 同日(SPEC 例 7)
+HIT_ONLY = ("injection", "viewport", "twitter", "lang", "hreflang", "redirect", "url", "size", "compression", "soft404")   # injection 0.40.0、viewport 0.40.1、其余 Ahrefs 补项 2026-11-06 新增;soft404 同日
 
 USAGE = """usage: health_score.py --input audit.json [--ignore r1,r2] [--severity rule=sev]
                        [--config rules.json] [--json]

@@ -1,6 +1,6 @@
 # Ahrefs Site Audit 121 项与本套件脚本的逐项对照
 
-> 2026-11-06,SPEC 例 3。清单来自 2026-11-05 独立评分的 `ahrefs-121.csv`(EveryInfra 仓 `docs/internal-ref`),121 项原样照用。
+> 2026-11-06,。清单来自 2026-11-05 独立评分的 `ahrefs-121.csv`（基于 2026-11-05 121 项公开基准核对）,121 项原样照用。
 > 「覆盖」= 脚本实际跑出来会点名这一项(不是只在文档里写了)。每项的命中夹具和不该命中的对照夹具在 `tests/test_ahrefs_coverage.py`。
 
 ## 覆盖率
@@ -50,7 +50,7 @@ Ahrefs 没公布判法或数字,下面 4 项按本套件口径判,报出来的�
 
 另有 2 个数字来自二手转录:Image file size too large 的 100KB(AWT 应用内说明),X (Twitter) card incomplete 的判法。
 
-## Ahrefs 清单之外的补项(2026-11-06,SPEC 例 7 规模站)
+## Ahrefs 清单之外的补项(2026-11-06,规模站)
 
 规模站(sitemap 300 多条)上实跑发现的缺口,都在 site_crawl 的 `site_issues` 里,夹具在 `tests/test_crawl_gaps_20261106.py`。
 

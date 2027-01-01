@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """例 8 并发:两个进程同时跑 `ops weekly`,只产出一份本周目录、台账无重复、谁也不崩。
 
-期望值来自规格说明 SPEC 例 8(Echo 11-05 确认):「两个进程同时跑 ops weekly:只产出一份本周目录、台账无重复、
+期望值来自并发一致性规范：「两个进程同时跑 ops weekly:只产出一份本周目录、台账无重复、
 git 无冲突文件」。11-05 实测修前:一个进程 FileNotFoundError(两边共用 light.json.tmp,一边 replace 走了另一边的)。
 """
 import http.server

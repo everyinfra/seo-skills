@@ -142,7 +142,7 @@ from xml.sax.saxutils import escape as _xml_escape
 
 UA = "Mozilla/5.0 (compatible; seo-suite-monitor/1.0; +https://example.com/bot)"
 DEFAULT_DIR = ".seo-monitor"
-OPS_MONITOR_DIR = os.path.join("seo-ops", "monitor")   # SPEC:新版统一工作区内的监控目录
+OPS_MONITOR_DIR = os.path.join("seo-ops", "monitor")   # 新版统一工作区内的监控目录
 
 
 def default_dir():
@@ -205,7 +205,7 @@ DEFAULT_THRESHOLDS = {
     "backlink_total_drop_pct": 10,
 }
 
-# report 用:告警码 → 修复动作与安全边界。SPEC 起没有「agent 直接改线上」这一档:
+# report 用:告警码 → 修复动作与安全边界。起没有「agent 直接改线上」这一档:
 # urgent_pr = 加急草稿 PR + 立即通知人合并(原 auto 项:回滚类、分秒必争);draft_pr = 草稿 PR 人审;
 # human = 人判断。改 robots、noindex、canonical、重定向一律走 PR,agent 不直接改线上或推主干。
 PLAYBOOK = {
@@ -471,7 +471,7 @@ def open_db(mdir):
     conn.execute("PRAGMA busy_timeout=30000")
     conn.executescript(SCHEMA)
     if fresh and glob.glob(os.path.join(mdir, "runs", "run-*.json")):
-        # SPEC:monitor.db 只是缓存(不进 git);新克隆或缓存丢了,从 runs/*.json 重建
+        # monitor.db 只是缓存(不进 git);新克隆或缓存丢了,从 runs/*.json 重建
         n_runs, n_alerts = rebuild_db(conn, mdir)
         print("[i] monitor.db 不存在,已从 runs/ 重建: %d 次 run、%d 条告警" % (n_runs, n_alerts))
     return conn
@@ -3022,7 +3022,7 @@ def cmd_diff(args):
                          "自愈: %s 的问题已消失(上次 %s)" % (row["key"], row["ts"]),
                          json.dumps({"prev_level": row["level"]}, ensure_ascii=False)))
             conn.commit()
-            # SPEC:写库内容同时落 runs/diff-NNNNN.json(进 git),monitor.db 丢了能重建
+            # 写库内容同时落 runs/diff-NNNNN.json(进 git),monitor.db 丢了能重建
             os.makedirs(os.path.join(mdir, "runs"), exist_ok=True)
             with open(os.path.join(mdir, "runs", "diff-%05d.json" % curr_id), "w",
                       encoding="utf-8") as f:

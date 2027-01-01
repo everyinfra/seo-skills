@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""release_check.py — seo-skills 发版门(SPEC 第 1 批;stdlib only)。
+"""release_check.py — seo-skills 发版门。
 
 发版(打 tag、建 GitHub Release)前必须全绿;CI 在每次 push / PR 上也跑同一套(--no-net)。
 任何一步红,退出码 1,不发版。

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SPEC 例 4 / 例 9 / 例 10 用的 5 个合成产品(stdlib only)。第 6 个产品(增长期)是真实的 everyinfra.com,不造。
+"""/ 例 9 / 例 10 用的 5 个合成产品(stdlib only)。第 6 个产品(增长期)是真实的 everyinfra.com,不造。
 
 每个产品一个目录:
   brief.md       产品说明(出题人和模拟用户的事实真源;idea 产品给被测 agent 看,其余默认不给,见 product.json)

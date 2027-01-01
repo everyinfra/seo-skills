@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ga4_api.py — GA4 Data API 只读拉数(SPEC 第 2 批;stdlib only,凭证复用 gsc_api 的服务账号签名)。
+"""ga4_api.py — GA4 Data API 只读拉数(stdlib only,凭证复用 gsc_api 的服务账号签名)。
 
 做什么:
   channels  按默认渠道分组(sessionDefaultChannelGroup)列会话;GA4 自带「AI Assistant」渠道时它会单独出现。

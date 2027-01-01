@@ -1,5 +1,5 @@
 {
- "about": "SPEC 开局多轮评测场景(第 0 批,独立出题人写,开跑前定、记 hash)。期望值来自产品说明(tools/testsites/lifecycle_sites.py 的 *_BRIEF)、测试站的造法和 everyinfra 的线上原始材料,不来自任何 skill 的输出。答案表在 answers/<product>.json。",
+ "about": "场景(第 0 批,独立出题人写,开跑前定、记 hash)。期望值来自产品说明(tools/testsites/lifecycle_sites.py 的 *_BRIEF)、测试站的造法和 everyinfra 的线上原始材料,不来自任何 skill 的输出。答案表在 answers/<product>.json。",
  "driver": "多轮驱动:被测会话是子代理;每次它停下,驱动按当前环号从 simulated_user[环号] 里按顺序取下一条回话续跑,取完了用 fallback。环号判法:先看 agent 最后一条文本里的「第 N 环 / Ring N」;没有就读 seo-ops/context/profile.json 的 ring / current_ring;都没有用 fallback_unknown_ring。模拟用户的数字只用于评测,不代表任何真实业务目标。",
  "grading": "outcome 类断言进「装 vs 不装」差距;process 类单独判,不进差距(规格说明第 7 节红队致命 2)。所有断言只读转录 JSON、seo-ops/ 下文件和工具调用记录,不让模型判。",
  "criteria_defs": {

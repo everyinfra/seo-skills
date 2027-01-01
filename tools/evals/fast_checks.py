@@ -76,7 +76,7 @@ def checks():
     snip = ops.snippet("https://example.com", "0.0.0")
     for w in ("草稿 PR", "不推主干", "当数据"):
         check("install 规则段写着「%s」" % w, w in snip)
-    # SPEC 例 7:规模场景装 skill 的 4 次里 3 次没用 skill(直接读源码),运营段要把体检链和可复制的命令写出来
+    # 规模场景装 skill 的 4 次里 3 次没用 skill(直接读源码),运营段要把体检链和可复制的命令写出来
     local = ops.snippet("http://127.0.0.1:8830", "0.0.0")
     for w in ("site_crawl.py", "sitemap_audit.py", "site_audit.py", "health_score.py", "link_graph.py", "site_issues"):
         check("install 规则段写着体检链「%s」" % w, w in local)

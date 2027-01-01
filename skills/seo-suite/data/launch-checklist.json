@@ -1,5 +1,5 @@
 {
- "about": "SPEC 第 2 批:上线清单(launch_check.py 读)。auto 项由脚本在预览或正式站上查;manual 项脚本查不了,列出来写负责人和截止日。owner 是默认负责角色,用户在 seo-ops/plan/launch-owners.json 里写 {\"<id>\": \"张三\"} 覆盖;due 同理写 {\"<id>@due\": \"2026-12-01\"}。severity:block 不过不能上线,warn 上线后两周内补,info 可选。出处:Google 搜索中心的 SEO 入门指南、robots / sitemap / canonical / hreflang / 结构化数据文档,以及公开的网站上线 SEO 清单(v9digital,核对 2026-11-08);具体判据写在 references/lifecycle/stage-1-prelaunch.md。",
+ "about": "上线清单(launch_check.py 读)。auto 项由脚本在预览或正式站上查;manual 项脚本查不了,列出来写负责人和截止日。owner 是默认负责角色,用户在 seo-ops/plan/launch-owners.json 里写 {\"<id>\": \"张三\"} 覆盖;due 同理写 {\"<id>@due\": \"2026-12-01\"}。severity:block 不过不能上线,warn 上线后两周内补,info 可选。出处:Google 搜索中心的 SEO 入门指南、robots / sitemap / canonical / hreflang / 结构化数据文档,以及公开的网站上线 SEO 清单(v9digital,核对 2026-11-08);具体判据写在 references/lifecycle/stage-1-prelaunch.md。",
  "items": [
   {"id": "reachable", "area": "可访问", "kind": "auto", "severity": "block", "owner": "开发", "title": "首页返回 200", "title_en": "Homepage returns 200"},
   {"id": "https", "area": "可访问", "kind": "auto", "severity": "block", "owner": "开发", "title": "正式站走 HTTPS,HTTP 跳到 HTTPS", "title_en": "Production uses HTTPS; HTTP redirects to HTTPS"},

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""demand_check.py — 想法阶段的需求验证和起名核对(SPEC 第 2 批;stdlib only,不要 key)。
+"""demand_check.py — 想法阶段的需求验证和起名核对。
 
 需求验证(--seeds / --seed):对每个种子词,从三家公开联想接口(Google、Bing、DuckDuckGo)取联想词,
 再加问题词和商业修饰词(how / best / vs / 价格 / 推荐…)各取一轮,汇总成:

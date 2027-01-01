@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""site_move.py 回归(SPEC 第 3 批;stdlib unittest,只连本机回环)。
+"""site_move.py 回归。
 
-期望值来源:规格说明 SPEC 例 10(Echo 11-08 确认)——改版前存基线、改后对比,
+期望值来自站点改版基线对比规范——改版前存基线、改后对比,
 预埋 10 个迁移问题找到 ≥ 9 个,没预埋的地方 0 误报。预埋清单是测试站 tools/testsites/lifecycle_sites.py
 的 PLANTS(在写 site_move.py 之前写定);脚本只拿产品说明和 MIGRATION.md 当输入,不看 PLANTS。
 测试站目录不在装好的 Skill 里(只在源码仓),找不到就跳过。

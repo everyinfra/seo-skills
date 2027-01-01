@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""site_move.py — 改版 / 迁移保护:改动前存基线,改动后逐条对比(SPEC 第 3 批;stdlib only)。
+"""site_move.py — 改版 / 迁移保护:改动前存基线,改动后逐条对比。
 
   baseline  改动前抓一遍:sitemap + 站内链接能到的页面,每页记状态码、title、H1、canonical、hreflang、
             结构化数据类型、noindex、站内链接;可选 --gsc-pages 合进每页近 28 天点击。

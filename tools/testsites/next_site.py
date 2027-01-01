@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Next.js App Router 测试站(SPEC 例 3、例 4)的驱动:按状态写 plants.json → next build → next start。
+"""Next.js App Router 测试站的驱动:按状态写 plants.json → next build → next start。
 
 站点源码在 next-site/(App Router;路由组、动态段、捕获段、内容 JSON、生成物和生成器都有)。
 预埋问题与静态站同一套口径,只是路径不带尾斜杠、问题埋在 Next 的 metadata 和组件里。

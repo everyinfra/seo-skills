@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""ops install 写进站点仓的钩子要找得到真实安装位置(SPEC 第 4 批第 10 项;stdlib unittest,零网络)。
+"""ops install 写进站点仓的钩子要找得到真实安装位置(第 10 项;stdlib unittest,零网络)。
 
 期望值来源:
-- 红队意见 13(规格说明 SPEC 第 7 节):「ops.py 写死 $HOME/.claude/skills,插件安装会失效,第 4 批修」。
+- 红队意见 13:「ops.py 写死 $HOME/.claude/skills,插件安装会失效,第 4 批修」。
   这里模拟的就是这种安装:skill 不在 ~/.claude/skills,而在 ~/.agents/skills(npx skills / 其他宿主的位置)。
 - 钩子退出码的意思来自 Claude Code 官方 hooks 文档:PreToolUse 退出码 2 = 拦下(stderr 给模型看),0 = 放行;
   guard_hook.py 文件头同样写着「退出码 2 = 拦下;0 = 放行」。

@@ -56,7 +56,7 @@ import urllib.parse
 from datetime import datetime, timezone
 
 TRIAGE_SCHEMA_VERSION = 1   # triage.json 的格式版本(和工作区 schema 分开,各自演进)
-SCHEMA_VERSION = 2          # 2 = seo-ops/ 统一工作区(SPEC);1 或缺字段 = 旧版 <slug>.seo/
+SCHEMA_VERSION = 2          # 2 = seo-ops/ 统一工作区;1 或缺字段 = 旧版 <slug>.seo/
 OPS_DIR = "seo-ops"         # 默认工作区:放在站点仓库根目录,可提交进 git(运行状态的唯一位置)
 OPS_MONITOR = "monitor"     # 新版工作区内的监控目录(旧版是 <ws>/.seo-monitor)
 # seo-ops/.gitignore:可重建的缓存和原始流量行不进 git(二进制没法合并;公开仓会泄露查询词)
@@ -185,7 +185,7 @@ MANAGED_KEYS = ("site", "market", "type", "created", "schema_version", "history_
 def write_project_yaml(path, site, market, site_type, created, extra=None):
     """写 project.yaml(受限子集,人可读注释带状态收敛说明)。
     extra:别的脚本追加的顶层标量(ops.py 的 skill_version、ga4_property 等),刷新时原样保留
-    (SPEC 红队:init 整份重写会把它们冲掉)。"""
+    。"""
     L = ["# seo-suite 项目工作区(project.py;受限 YAML 子集:顶层标量 + references 列表)",
          "site: %s" % site,
          "market: %s" % market,
@@ -193,7 +193,7 @@ def write_project_yaml(path, site, market, site_type, created, extra=None):
          "created: %s" % created,
          "schema_version: %d" % SCHEMA_VERSION,
          "history_dir: history",
-         "# 状态收敛说明(SPEC):长期运营的状态只放本目录。旧版状态如果还在下列位置,",
+         "# 状态收敛说明:长期运营的状态只放本目录。旧版状态如果还在下列位置,",
          "# 用 `project.py migrate` 搬进来(先复制核对,旧位置改名保留)。",
          "references:"]
     for name, _desc in SCATTERED_STATE:
@@ -907,7 +907,7 @@ def implemented_time(items, rem):
 
 
 def onboarding_state(ws):
-    """SPEC 开局:context/profile.json 不在,或 6 环还有没确认 / 没跳过的 → (当前环, 原因);开局完成 → None。"""
+    """开局:context/profile.json 不在,或 6 环还有没确认 / 没跳过的 → (当前环, 原因);开局完成 → None。"""
     prof = load_json_tolerant_quiet(os.path.join(ws, "context", "profile.json"))
     if prof is None:
         return 1, "还没开局(seo-ops/context/profile.json 不在):先读透产品、一环一环问用户"

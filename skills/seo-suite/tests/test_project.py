@@ -31,7 +31,7 @@ SCRIPTS = os.path.join(BASE, "scripts")
 sys.path.insert(0, SCRIPTS)
 
 SITE = "https://stub.example"
-WS_NAME = "seo-ops"   # SPEC:默认工作区改为 seo-ops/
+WS_NAME = "seo-ops"   # 默认工作区改为 seo-ops/
 
 AUDIT_BLOB = json.dumps({
     "schema_version": 1, "audited": 2, "critical": 1,
@@ -64,7 +64,7 @@ def mk_ws(cwd, site=SITE, market="en", type_="", onboarded=True):
     r = run_project(["init", "--site", site, "--market", market] + (["--type", type_] if type_ else []), cwd)
     assert r.returncode == 0, r.stderr
     ws = os.path.join(cwd, "seo-ops")
-    if onboarded:                     # SPEC:开局 6 环做完才进五阶段;五阶段用例默认开局已完成
+    if onboarded:                     # 开局 6 环做完才进五阶段;五阶段用例默认开局已完成
         os.makedirs(os.path.join(ws, "context"), exist_ok=True)
         with open(os.path.join(ws, "context", "profile.json"), "w", encoding="utf-8") as f:
             json.dump({"schema": 1, "rings": {str(i): {"status": "confirmed" if i == 1 else "skipped"}
@@ -234,7 +234,7 @@ class ProjectInitTests(ProjectTestCase):
         self.assertEqual(data["market"], "ja")
 
     def test_init_refresh_keeps_keys_other_scripts_appended(self):
-        """SPEC 红队:ops.py install 往 project.yaml 追加 skill_version,ops weekly 读 ga4_property;
+        """红队:ops.py install 往 project.yaml 追加 skill_version,ops weekly 读 ga4_property;
         再跑一次 init 不能把这两个键冲掉(修前 init 整份重写,两键丢失)。"""
         ws = mk_ws(self.tmp, market="en")
         ypath = os.path.join(ws, "project.yaml")
@@ -440,7 +440,7 @@ class NextTests(ProjectTestCase):
         return it
 
     def test_next_stage_verify_with_newer_audit(self):
-        # SPEC:先后按记录里的时间判(体检目录名 / implemented_at),不看文件修改时间
+        # 先后按记录里的时间判(体检目录名 / implemented_at),不看文件修改时间
         ws = mk_ws(self.tmp)
         run1 = fabricate_run(ws, "20261012-080000")              # 修复前体检
         rem = write_rem(ws, [self._implemented("REM-001", local_iso(2026, 10, 12, 8, 30))])
@@ -526,7 +526,7 @@ class HelpSmokeTests(ProjectTestCase):
 
 
 class ProjectOnboardingGateTests(ProjectTestCase):
-    """SPEC:没开局 / 开局没做完时,next 指向 onboard.py,不直接进体检(卡例 1:先不给建议)。"""
+    """没开局 / 开局没做完时,next 指向 onboard.py,不直接进体检(卡例 1:先不给建议)。"""
 
     def test_next_without_profile_points_to_onboard_start(self):
         mk_ws(self.tmp, onboarded=False)
