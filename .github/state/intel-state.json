@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T08:10:33.388227+00:00",
+ "checked_at": "2027-01-02T07:41:41.723006+00:00",
  "sources": {
   "google-blog": {
    "top": "Thank you, 2026! (With extra confetti and rubber chickens!)",
@@ -76,8 +76,8 @@
    "ts": "2026-10-14T06:06:27.928530+00:00"
   },
   "openai-bots": {
-   "hash": "b3224114a7e42fee443bf36290db439f",
-   "ts": "2027-01-01T08:10:06.542028+00:00"
+   "hash": "7a4e88fd1d84f98861aff6dfefa81d43",
+   "ts": "2027-01-02T07:41:28.694419+00:00"
   },
   "ard-spec": {
    "top": "Merge pull request #138 from TomerShulman/fix/bare-text-markdown-info",
@@ -118,9 +118,8 @@
    "ts": "2027-01-01T08:10:07.629005+00:00"
   },
   "schema-org": {
-   "hash": "d8e592ec652860d5862d184c62b0dfeb",
-   "ts": "2027-01-01T08:10:08.355180+00:00",
-   "unstable_streak": 1
+   "hash": "f1962f5d41ff0c11e5a16f8256512648",
+   "ts": "2027-01-02T07:41:29.245370+00:00"
   },
   "crux": {
    "hash": "87e3c01c16da246a498afb0f6eab08a1",
@@ -139,22 +138,20 @@
    "ts": "2027-01-01T08:10:21.429966+00:00"
   },
   "statcounter-search": {
-   "hash": "9f986f3fe4cbbcf88390fce4a9782cbc",
-   "ts": "2027-01-01T08:10:28.440465+00:00"
+   "hash": "26b140c5ef34b3fa5e1fcf9d71319122",
+   "ts": "2027-01-02T07:41:38.802771+00:00"
   },
   "statcounter-ai": {
-   "hash": "f07908b696cd172b38918dc3d93d21aa",
-   "ts": "2027-01-01T08:10:29.446742+00:00"
+   "hash": "7a11dd234bfd20335786ed44de075f77",
+   "ts": "2027-01-02T07:41:39.072129+00:00"
   },
   "semrush-sensor": {
    "hash": "0e1c2dc88d9192ddf67f5fe223eb194f",
    "ts": "2027-01-01T08:10:30.161054+00:00"
   },
   "seroundtable": {
-   "top": "Google New Year's Day 2027 Doodle",
+   "top": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
    "seen": [
-    "Daily Search Forum Recap: December 18, 2026",
-    "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
     "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
     "Google Confirms: Far Fewer People Click Through To See The Source",
     "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues",
@@ -202,9 +199,11 @@
     "Daily Search Forum Recap: December 31, 2026",
     "Google's John Mueller On Removing AI Content From Your Web Site",
     "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
-    "ChatGPT Showing Google's AI Referrer URLs In Search Results"
+    "ChatGPT Showing Google's AI Referrer URLs In Search Results",
+    "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+    "Google's John Mueller Working On New Year's Day 2027, Again"
    ],
-   "ts": "2027-01-01T08:10:31.156368+00:00"
+   "ts": "2027-01-02T07:41:39.868168+00:00"
   },
   "google-docs-rss": {
    "top": "Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms",
