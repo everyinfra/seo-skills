@@ -22,7 +22,7 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPTS = os.path.join(BASE, "scripts")
 # 扫描文件造的站没有真站可体检:第 4 环走逃生口(站点已上线时确认第 4 环要体检记录)
 NO_AUDIT = ["--no-audit", "测试用扫描文件造的站,没有真站可体检"]
-# onboard.py 用 UTC 日期盖「上次核对」戳;测试用同一个日期,否则 UTC 与本地跨日(如新加坡 00:00–08:00)会误红
+# onboard.py 用 UTC 日期盖「上次核对」戳;测试用同一个日期,否则 UTC 与本地跨日(如 UTC+8 00:00–08:00)会误红
 TODAY = dt.datetime.now(dt.timezone.utc).date()
 
 
