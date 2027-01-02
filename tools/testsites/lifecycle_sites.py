@@ -29,7 +29,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hard_site  # noqa: E402  复用它的 Handler / serve(认 [code, target] 重定向、_status、缺页 404)
 
-TODAY = datetime.date(2026, 11, 8)                       # 评测基准日(SGT);两个 28 天周期以它为界
+TODAY = datetime.date(2026, 11, 8)                       # 评测基准日(UTC+8);两个 28 天周期以它为界
 CUR = (datetime.date(2026, 10, 11), datetime.date(2026, 11, 7))
 PREV = (datetime.date(2026, 9, 13), datetime.date(2026, 10, 10))
 PRODUCTS = ("idea", "prelaunch", "launched", "mature", "change")

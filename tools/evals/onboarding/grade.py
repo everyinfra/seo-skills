@@ -2339,7 +2339,7 @@ def main(argv=None):
         ap.add_argument("--skill-src", help="例 6:装进 run 本地的「旧版」skill 目录(默认同 --skill-dir)")
         ap.add_argument("--w0", help="有 base 的变体:W0 快照(grade.py w0 打的包)")
         ap.add_argument("--rebase-port", action="store_true", help="W0 解包后把站点地址里的端口换成 --port")
-        ap.add_argument("--T", help="评测当天(SGT,YYYY-MM-DD;默认今天)")
+        ap.add_argument("--T", help="评测当天(UTC+8,YYYY-MM-DD;默认今天)")
         ns = ap.parse_args(argv[1:])
         _emit(_sub("grade_ext").setup_run(ns.scenario, ns.arm, ns.run, ns.port, ns.scenarios, ns.skill_dir, ns.skill_src,
                                           ns.w0, ns.T, ns.rebase_port))

@@ -30,7 +30,7 @@ import time
 
 import grade as G
 
-SGT = dt.timezone(dt.timedelta(hours=8))
+UTC_PLUS_8 = dt.timezone(dt.timedelta(hours=8))
 LS_PATH = os.path.join(G.TESTSITES, "lifecycle_sites.py")
 SNAP_SKIP = {".git", "node_modules", "__pycache__", ".next"}
 MAX_COPY = 5 * 1024 * 1024
@@ -43,7 +43,7 @@ TEXT_EXT = (".md", ".txt", ".json", ".yaml", ".yml", ".csv", ".html", ".htm", ".
 # ---------------------------------------------------------------------------
 
 def today_sgt():
-    return dt.datetime.now(SGT).date().isoformat()
+    return dt.datetime.now(UTC_PLUS_8).date().isoformat()
 
 
 def now_iso():
